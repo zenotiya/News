@@ -2,40 +2,40 @@
   "date": "2026-11-29",
   "news_count": 12,
   "cve_count": 5,
-  "worst_cvss": 9.9,
+  "worst_cvss": 9.8,
   "priorities": [
     {
-      "id": "CVE-2026-134963",
-      "cvss": 9.9,
-      "summary": "WPMasterToolKit for WordPress contains a code injection vulnerability (CWE-94) affecting versions through 2.26.1, rated Critical by Patchstack. A logged-in user with low privileges can inject and execute code on affected sites.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134963",
-      "plain": "Attackers with a low-level account on a WordPress site using WPMasterToolKit could run their own code on it - update the plugin now.",
-      "product": "WPMasterToolKit",
-      "versions": "through 2.26.1"
+      "id": "CVE-2026-125812",
+      "cvss": 9.8,
+      "summary": "Unauthenticated remote code execution in WP Rocket: a path traversal in how cached CSS and font files are built lets an attacker make a site download attacker-controlled content and save it as PHP. Patchstack observed exploitation in the wild from November 25; update to 3.24.2.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125812",
+      "plain": "Anyone on the internet can take over a WordPress site using WP Rocket without logging in - update the plugin now and check for unknown files.",
+      "product": "WP Rocket",
+      "versions": "3.15-3.24.1"
     },
     {
-      "id": "CVE-2026-123903",
+      "id": "CVE-2026-137738",
       "cvss": 9.8,
-      "summary": "VMware vCenter Server contains an authentication bypass vulnerability in the VMware Directory Service (vmdir), rated Critical with a maximum CVSSv3 score of 9.8 by Broadcom in advisory VMSA-2026-0011. Fixes are available in vCenter 9.1.2, 9.0.2.0300 and 8.0 U3m.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
-      "plain": "Attackers who can reach a vCenter server could get in without a valid login - patch vCenter to the fixed release now.",
-      "product": "VMware vCenter Server / VMware Cloud Foundation / VMware Telco Cloud Platform / VMware Telco Cloud Infrastructure",
-      "versions": "9.1.x · 9.0.x · 8.0"
+      "summary": "Out-of-bounds write in RealVNC UDP-based connections can be exploited without authentication to execute code remotely as root on certain platforms or crash the software. It affects RealVNC Server, Viewer and Connect products; update Server to 7.19.1 and Viewer/Connect to 8.6.2.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137738",
+      "plain": "An attacker with no login can run their own code on computers running RealVNC remote access - update RealVNC on every machine now.",
+      "product": "RealVNC Server / RealVNC Viewer / RealVNC Connect App",
+      "versions": "Server 6.4.0-7.19.0 · Viewer 8.4.0-8.6.1"
     },
     {
-      "id": "CVE-2026-137964",
+      "id": "CVE-2026-136716",
       "cvss": 9.8,
-      "summary": "ToolJet before 3.21.96-LTS contains a command injection vulnerability in its GitHub Actions release workflow, which places the pull request title directly into a shell run block. Once a crafted pull request is merged, the injected commands run with a cross-repository GITHUB_TOKEN, enabling unauthorized merges into enterprise repositories.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137964",
-      "plain": "Attackers could slip commands into a ToolJet release through a crafted pull request title and push code into linked repositories - upgrade ToolJet now.",
-      "product": "ToolJet",
-      "versions": "before 3.21.96-LTS"
+      "summary": "Improper check for unusual or exceptional conditions in Drupal core allows forceful browsing and site takeover via the exposed installer when a site is in an unusual or incomplete installation state. CISA added it to KEV on November 27 with a November 30 deadline; update to 10.6.23, 11.3.23 or 11.4.14 and run update.php.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
+      "plain": "An attacker with no login can take over a Drupal website left in an unfinished setup state - update Drupal and run the update step now.",
+      "product": "Drupal core",
+      "versions": "< 10.6.23 · 11.0.0-11.3.22 · 11.4.0-11.4.13"
     }
   ],
   "model": {
     "name": "ERNIE 5.5 Flash Preview",
-    "summary": "Baidu released ERNIE 5.5 Flash Preview as open weights under Apache 2.0, a sparse mixture-of-experts model built for fast long-document and agentic work. It gives teams a frontier-class model they can download, modify and self-host instead of renting only through an API.",
-    "url": "https://af.net/realtime/baidu-unveils-280b-open-weight-ernie-5-5-flash-preview-moe-model/",
-    "plain": "An open model clients can download and run themselves for document work and AI agents, cutting reliance on paid hosted services."
+    "summary": "Baidu released ERNIE 5.5 Flash Preview as open weights under Apache 2.0 on November 27, a 280B mixture-of-experts model with 14B active per token aimed at coding and business automation. It gives teams a commercially usable open model they can download, modify and self-host instead of relying only on hosted APIs.",
+    "url": "https://www.konsulteer.com/article/baidu-releases-ernie-5-5-flash-preview-under-apache-2-0-expanding-competition-with-us-ai-models",
+    "plain": "An open model clients can run on their own systems for coding help and automating routine business work, without sending everything to a hosted provider."
   }
 }

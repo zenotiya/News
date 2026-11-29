@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-29",
+  "items": [
+    {
+      "name": "ERNIE 5.5 Flash Preview",
+      "summary": "Baidu released ERNIE 5.5 Flash Preview as open weights under Apache 2.0 on November 27, a 280B mixture-of-experts model with 14B active per token aimed at coding and business automation. It gives teams a commercially usable open model they can download, modify and self-host instead of relying only on hosted APIs.",
+      "url": "https://www.konsulteer.com/article/baidu-releases-ernie-5-5-flash-preview-under-apache-2-0-expanding-competition-with-us-ai-models",
+      "image": "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/lovp_6zyd3yhke38a9888q30x65enba/9e03273d9a7af4f074af354ee62f2244_1793365171718.png",
+      "plain": "An open model clients can run on their own systems for coding help and automating routine business work, without sending everything to a hosted provider."
+    },
+    {
+      "name": "GigaChat 4",
+      "summary": "Sber released GigaChat 4 on November 26, an open-weight family with a 708B flagship under the MIT licence and a smaller 37B sibling, combining instant and reasoning modes in one checkpoint. It is one of the largest permissively licensed open models released this month.",
+      "url": "https://chainaiwire.com/sber-gigachat-4-open-weights-mit-licence/",
+      "image": "https://chainaiwire.com/wp-content/uploads/2026/11/gigachat4-featured-1280x720-1.webp",
+      "plain": "A very large open model clients can evaluate for long documents and office work, with a licence that allows commercial use of the flagship version."
+    },
+    {
+      "name": "Chariot-1",
+      "summary": "Chariot Artificial Intelligence launched Chariot-1 on November 26 under the IndiaAI Mission, a foundation suite pre-trained from scratch in India with an LLM and a text-to-speech model. Its IndicShift tokenizer unifies 1,012 characters across 12 Indian scripts to handle Indian languages more efficiently.",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2341725&lang=1&reg=1&utm_source=chatgpt.com",
+      "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/nov/image001_20261126112455_7dd8cb.jpg",
+      "plain": "A home-grown Indian model for language and speech in Indian languages, useful for clients who need services that work well for local users."
+    },
+    {
+      "name": "Ling-3.2-air",
+      "summary": "Ant Group's inclusionAI released Ling-3.2-air on November 23 as open weights under the MIT licence, a 124B multimodal mixture-of-experts model that takes text, images and video. It is aimed at workflow automation and professional document work rather than chat alone.",
+      "url": "https://technode.com/2026/11/25/ant-releases-ling-3-2-air-multimodal-model-under-mit-license/",
+      "image": "https://i0.wp.com/technode.com/wp-content/uploads/2026/11/feed-20261125-05.png?fit=2000%2C851&ssl=1",
+      "plain": "An open model for automating office workflows and working through long professional documents, which clients can host and adapt themselves."
+    },
+    {
+      "name": "Sarvam-105B-1711",
+      "summary": "Sarvam AI released Sarvam-105B-1711 on November 22, a new open-weight checkpoint of its 105B model built for customer support, voice agents and agentic tasks. It improves instruction following, tool calling and Indian-language handling over the February release.",
+      "url": "https://www.sarvam.ai/blogs/sarvam-105b-1711",
+      "image": "https://assets.sarvam.ai/tr:w-1600,q-90,f-auto,dpr-auto/images/03117ysv/production/b1752012f4e3537eccb7e0f39b2da75c5e0e411d-1672x941.png",
+      "plain": "A model built for high-volume customer support and voice agents in Indian languages, helping clients serve more customers at lower running cost."
+    }
+  ]
+}

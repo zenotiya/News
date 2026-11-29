@@ -1,55 +1,55 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "items": [
     {
-      "id": "CVE-2026-134963",
-      "summary": "WPMasterToolKit for WordPress contains a code injection vulnerability (CWE-94) affecting versions through 2.26.1, rated Critical by Patchstack. A logged-in user with low privileges can inject and execute code on affected sites.",
-      "cvss": 9.9,
-      "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134963",
-      "plain": "Attackers with a low-level account on a WordPress site using WPMasterToolKit could run their own code on it - update the plugin now.",
-      "product": "WPMasterToolKit",
-      "versions": "through 2.26.1"
-    },
-    {
-      "id": "CVE-2026-123903",
-      "summary": "VMware vCenter Server contains an authentication bypass vulnerability in the VMware Directory Service (vmdir), rated Critical with a maximum CVSSv3 score of 9.8 by Broadcom in advisory VMSA-2026-0011. Fixes are available in vCenter 9.1.2, 9.0.2.0300 and 8.0 U3m.",
+      "id": "CVE-2026-125812",
+      "summary": "Unauthenticated remote code execution in WP Rocket: a path traversal in how cached CSS and font files are built lets an attacker make a site download attacker-controlled content and save it as PHP. Patchstack observed exploitation in the wild from November 25; update to 3.24.2.",
       "cvss": 9.8,
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
-      "plain": "Attackers who can reach a vCenter server could get in without a valid login - patch vCenter to the fixed release now.",
-      "product": "VMware vCenter Server / VMware Cloud Foundation / VMware Telco Cloud Platform / VMware Telco Cloud Infrastructure",
-      "versions": "9.1.x · 9.0.x · 8.0"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125812",
+      "plain": "Anyone on the internet can take over a WordPress site using WP Rocket without logging in - update the plugin now and check for unknown files.",
+      "product": "WP Rocket",
+      "versions": "3.15-3.24.1"
     },
     {
-      "id": "CVE-2026-137964",
-      "summary": "ToolJet before 3.21.96-LTS contains a command injection vulnerability in its GitHub Actions release workflow, which places the pull request title directly into a shell run block. Once a crafted pull request is merged, the injected commands run with a cross-repository GITHUB_TOKEN, enabling unauthorized merges into enterprise repositories.",
+      "id": "CVE-2026-137738",
+      "summary": "Out-of-bounds write in RealVNC UDP-based connections can be exploited without authentication to execute code remotely as root on certain platforms or crash the software. It affects RealVNC Server, Viewer and Connect products; update Server to 7.19.1 and Viewer/Connect to 8.6.2.",
       "cvss": 9.8,
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137964",
-      "plain": "Attackers could slip commands into a ToolJet release through a crafted pull request title and push code into linked repositories - upgrade ToolJet now.",
-      "product": "ToolJet",
-      "versions": "before 3.21.96-LTS"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137738",
+      "plain": "An attacker with no login can run their own code on computers running RealVNC remote access - update RealVNC on every machine now.",
+      "product": "RealVNC Server / RealVNC Viewer / RealVNC Connect App",
+      "versions": "Server 6.4.0-7.19.0 · Viewer 8.4.0-8.6.1"
     },
     {
-      "id": "CVE-2026-135933",
-      "summary": "WebinarIgnition for WordPress contains an incorrect privilege assignment vulnerability affecting versions through 4.28.1, rated CVSS 9.8 by Patchstack. Unauthenticated attackers can escalate their privileges on affected sites.",
+      "id": "CVE-2026-136716",
+      "summary": "Improper check for unusual or exceptional conditions in Drupal core allows forceful browsing and site takeover via the exposed installer when a site is in an unusual or incomplete installation state. CISA added it to KEV on November 27 with a November 30 deadline; update to 10.6.23, 11.3.23 or 11.4.14 and run update.php.",
       "cvss": 9.8,
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135933",
-      "plain": "Attackers could gain administrator-level access to WordPress sites using WebinarIgnition without logging in - update the plugin now.",
-      "product": "WebinarIgnition",
-      "versions": "through 4.28.1"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
+      "plain": "An attacker with no login can take over a Drupal website left in an unfinished setup state - update Drupal and run the update step now.",
+      "product": "Drupal core",
+      "versions": "< 10.6.23 · 11.0.0-11.3.22 · 11.4.0-11.4.13"
     },
     {
-      "id": "CVE-2026-106125",
-      "summary": "The Sneeit Framework plugin for WordPress is vulnerable to remote code execution in versions up to and including 8.7 via the 'callback' parameter of the sneeit_compact_menu_mega_content AJAX action, rated CVSS 9.8 in the GitHub Security Advisory. No fixed release was confirmed on the record at publication.",
+      "id": "CVE-2026-103406",
+      "summary": "OS command injection in the AutomatedProvisioner of Juniper Session Smart Conductor allows a remote attacker to execute arbitrary commands as root via a specially crafted salt minion ID. CISA added it to KEV on November 25; upgrade to 7.0.5, 7.1.7 or 7.2.3 - there is no workaround.",
       "cvss": 9.8,
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-106125",
-      "plain": "Attackers could run their own code on WordPress sites using the Sneeit Framework plugin without logging in - update or remove the plugin now.",
-      "product": "Sneeit Framework",
-      "versions": "through 8.7"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103406",
+      "plain": "An attacker can gain full control of the system that manages Juniper network routers - upgrade the Conductor to a fixed version now.",
+      "product": "Juniper Session Smart Conductor",
+      "versions": "< 7.0.5 · 7.1.0-7.1.6 · 7.2.0-7.2.2"
+    },
+    {
+      "id": "CVE-2026-133469",
+      "summary": "Authentication bypass in Xen Orchestra: REST cookie parsing turns an empty-object token into an unfiltered lookup that returns the first token, letting an unauthenticated attacker authenticate as that token's owner and retrieve reusable login tokens. Actively exploited; fixed in 6.9.2 and 6.10.1.",
+      "cvss": 9.8,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133469",
+      "plain": "An attacker with no login can sign in as an administrator of the virtual-machine management console - upgrade Xen Orchestra now.",
+      "product": "Vates Xen Orchestra",
+      "versions": "< 6.9.2 · 6.10.0"
     }
   ]
 }
