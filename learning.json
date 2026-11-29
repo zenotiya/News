@@ -1,7 +1,14 @@
 {
-  "updated": "2026-11-28",
-  "count": 58,
+  "updated": "2026-11-29",
+  "count": 59,
   "items": [
+    {
+      "date": "2026-11-29",
+      "topic": "DFIR",
+      "title": "Kubernetes ephemeral-container forensics",
+      "what": "when a compromised pod is rescheduled the container filesystem and attacker binary vanish with it - live response has to use ephemeral debug containers (kubectl debug) and CRI-level snapshots to copy the pod's filesystem, /proc and memory maps before teardown, plus node-level audit logs and image-layer diffs; logs alone prove a command ran, not what the binary was;",
+      "takeaway": "add a pre-written \"pod capture before kill\" runbook to client K8s IR plans - snapshot first, cordon the node, then remediate"
+    },
     {
       "date": "2026-11-28",
       "topic": "Active Directory & identity",

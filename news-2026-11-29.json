@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-29",
+  "title": "Morning Cybersecurity Digest",
+  "subtitle": "Sunday, November 29 - Here's what's worth your attention today.",
+  "sections": [
+    {
+      "title": "Act on Today",
+      "items": [
+        {
+          "title": "WP Rocket RCE CVE-2026-125812 under mass attack, update to 3.24.2",
+          "severity": "Critical",
+          "summary": "Patchstack reports active exploitation since November 25 of an unauthenticated remote code execution flaw (CVE-2026-125812, CVSS 9.8) in the WP Rocket WordPress plugin, used on more than 5.5 million sites.",
+          "details": "Versions before 3.24.2 are affected where LazyLoad for CSS background images or Self-host Google Fonts is enabled. Attackers abuse the public rocket_beacon endpoint to make the site fetch attacker content and save it as a PHP file. Updating does not remove files already planted.",
+          "action": "Update WP Rocket to 3.24.2 or later on every site. If you cannot, turn off both LazyLoad for CSS background images and Self-host Google Fonts, then hunt for unfamiliar PHP files in wp-content, uploads and wp-rocket-config.",
+          "url": "https://patchstack.com/articles/critical-wp-rocket-rce-cve-2026-125812-under-active-attack/",
+          "image": "https://www.webmastered.com/wp-content/uploads/2026/06/ff9c54e8-783f-4597-8c3c-483a21c877e6.jpg"
+        },
+        {
+          "title": "RealVNC pre-auth RCE CVE-2026-137738 (9.8), update Server to 7.19.1",
+          "severity": "Critical",
+          "summary": "A pre-authentication flaw in RealVNC's UDP connection handling (CVE-2026-137738, CVSS 9.8) can let an unauthenticated attacker run code, as root on some platforms, or crash the software.",
+          "details": "RealVNC Server 6.4.0 to 7.19.0, Viewer 8.4.0 to 8.6.1, Classic Viewer, Connect App and the iOS/Android apps are affected; TCP-only direct connections are not exposed. RealVNC says it is not aware of active exploitation. Fixed builds are Server 7.19.1 and Viewer/Connect 8.6.2.",
+          "action": "Inventory every RealVNC component, including On-Demand Assist copies users downloaded, and update to the fixed builds. Where patching is delayed, restrict inbound UDP and consider TCP-only configuration.",
+          "url": "https://help.realvnc.com/hc/en-us/articles/360002478311-Are-there-any-known-security-vulnerabilities",
+          "image": "https://media.betanews.com/uploads/2016/11/realvnc6-768x528.png"
+        },
+        {
+          "title": "Public PoC now live for VMware vCenter auth bypass CVE-2026-123890",
+          "severity": "Critical",
+          "summary": "Rapid7 has published a technical breakdown and public proof-of-concept for the VMware vCenter authentication bypass CVE-2026-123890 (CVSS 9.8), which China-linked group Armory Castle exploited as a zero-day from early September.",
+          "details": "The flaw is an SRP-6a session-key disclosure in the VMware Directory Service over DCE/RPC (TCP 2012) that yields an administrator@vsphere.local session, from which attackers copied the directory database, took the SAML signing key and created rogue SSO admins. Broadcom patched it on November 19 in vCenter 8.0 U3m, Cloud Foundation 9.1.1.0200 / 9.0.2.0200 and 5.2.5.",
+          "action": "Patch vCenter to the fixed builds now that a PoC is public, and hunt for rogue SSO administrator accounts, unexpected admin sessions and access to port 2012 before the patch date.",
+          "url": "https://securityonline.info/cve-2026-123890-vmware-vcenter-authentication-bypass/",
+          "image": "https://www.aaronrombaut.com/wp-content/uploads/2023/05/Screenshot-2023-05-10-at-5.19.38-PM.png"
+        },
+        {
+          "title": "Cacti 4HTTP2SHELL fix merged, but still no packaged release",
+          "severity": "High",
+          "summary": "Cacti maintainers have merged a fix for the unauthenticated 4HTTP2SHELL remote code execution flaw into the 1.2.31 maintenance branch, but no new packaged release is available yet and the flaw still has no CVE.",
+          "details": "The flaw, disclosed with a public proof-of-concept, reaches RCE in a few HTTP requests from an unauthenticated guest session where the guest account is enabled. Until a release ships, the merged code fix does not protect standard installs.",
+          "action": "Keep the Cacti guest account disabled, restrict network access to Cacti servers, and watch for the first fixed release rather than assuming the merged branch fix covers you.",
+          "url": "https://carthageelectronics.com/november-28-2026-cve-threat-brief/",
+          "image": "https://www.teslasistem.com/wp-content/uploads/2025/01/network-slider-1.webp"
+        }
+      ]
+    },
+    {
+      "title": "Breaches & Ransomware",
+      "items": [
+        {
+          "title": "College Board confirms breach after unauthorised password changes",
+          "severity": "High",
+          "summary": "College Board, which administers the SAT, confirmed attackers accessed systems used to create new accounts and submit CSS Profile financial aid applications, exposing basic account information such as names and email addresses for some users.",
+          "details": "Students reported unexpected password-change emails on Thanksgiving. College Board told BleepingComputer attackers used AI-powered tools to find a flaw in the professional-account signup page, and a third-party vendor storing financial aid information suffered a linked breach at the same time. New registrations and CSS Profile access are temporarily off; test scores and exam questions were not accessed.",
+          "url": "https://www.reuters.com/world/us/cyberattack-sat-administrator-college-board-exposed-user-data-organization-says-2026-11-28/",
+          "image": "https://nycmuseumgallery.org/wp-content/uploads/2026/02/SAT-requierements-1200x800.jpg"
+        },
+        {
+          "title": "Kenya eCitizen hackers begin leaking data tied to 32 million records",
+          "severity": "Critical",
+          "summary": "Hackers who breached Kenya's eCitizen platform have begun leaking data on the dark web, with files reviewed by the Daily Nation showing access to records belonging to 32,128,394 Kenyans.",
+          "details": "The group ByteToBreach claims about 740 GB stolen - 600 GB of KYC documents, 100 GB of database content and 40 GB of source code - reportedly via a file-upload flaw that gave a web shell. Records seen include ID numbers, passport copies, dates of birth, fingerprints and tax PINs. Kenya's State Department for Immigration acknowledged reports of unauthorised access on November 24 and is investigating; it has not confirmed the total.",
+          "url": "https://cybersecuritynews.com/kenya-ecitizen-data-breach/",
+          "image": "https://i1.wp.com/uqudo.com/wp-content/uploads/2022/10/ig_Kenya.png?w=800&strip=all"
+        },
+        {
+          "title": "Pear ransomware claims US law firm McGlynn & McGlynn",
+          "severity": "High",
+          "summary": "The Pear ransomware group claimed responsibility on November 28 for an attack on McGlynn & McGlynn, a US law firm, threatening to publish stolen data unless the firm contacts it.",
+          "details": "The claim was posted on Pear's leak site, per DeXpose monitoring. Pear runs a double-extortion model - data is stolen before encryption so victims face both a recovery and a leak threat. The claim is the group's statement and has not been independently verified by the firm.",
+          "url": "https://malware.news/t/pear-ransomware-targets-mcglynn-mcglynn/127722",
+          "image": "https://www.techanicinfotech.com/_next/image?url=https%3A%2F%2Fd1dedewa7t70lf.cloudfront.net%2Flegal-app%2Fcta-mid.webp&w=1920&q=75"
+        },
+        {
+          "title": "Rhysida ransomware claims Chaparral Software",
+          "severity": "High",
+          "summary": "The Rhysida ransomware group claimed on November 28 that it attacked Chaparral Software, a US AI diagnostics and consulting firm, and threatened to release sensitive information unless the company negotiates.",
+          "details": "The claim appeared on Rhysida's leak site, per DeXpose monitoring of dark web sources. No statement from Chaparral Software confirming the attack or any data loss was reported alongside the claim, so treat the scope as unverified.",
+          "url": "https://www.dexpose.io/rhysida-ransomware-strikes-chaparral-software/",
+          "image": "https://officesnapshots.com/wp-content/uploads/2026/01/softwareone-offices-sao-paulo-700x467-compact.jpg"
+        }
+      ]
+    },
+    {
+      "title": "India",
+      "items": [
+        {
+          "title": "CERT-In warns of 'Shai-Hulud' npm worm targeting Indian startups",
+          "severity": "High",
+          "summary": "CERT-In has issued a high-severity warning about 'Shai-Hulud', a worm-like npm supply-chain campaign that starts with phishing emails spoofing npm to steal developer credentials.",
+          "details": "Once a maintainer account is compromised, the worm injects itself into the developer's packages - reporting on the campaign puts compromised packages in the hundreds - stealing npm, GitHub and cloud tokens and spreading to other packages the developer maintains. Indian startups and their CI pipelines are in the target set.",
+          "action": "Audit npm dependencies and maintainer accounts, rotate npm, GitHub and cloud tokens for any developer who installed suspect packages, and turn on phishing-resistant MFA for publishing accounts.",
+          "url": "https://www.techshotsapp.com/technology/cert-in-issues-urgent-warning-on-shai-hulud-malware-targeting-indian-startups",
+          "image": "https://www.trendmicro.com/content/dam/trendmicro/global/en/research/25/k/shai-hulud-2/shaihulud2-fig60.png"
+        },
+        {
+          "title": "Chennai: five more held in Rs 22.30 crore government health-grant fraud, total now 14",
+          "severity": "High",
+          "summary": "Chennai Police's Central Crime Branch arrested five more suspects from Thanjavur in a cyber fraud that siphoned Rs 22.30 crore through 46 online transactions from a Tamil Nadu government account meant for rural healthcare projects.",
+          "details": "The funds belonged to the 15th Finance Commission health grant scheme run by the Rural Development and Panchayat Raj department. Between October 12 and 30, attackers allegedly accessed online banking credentials of officials from panchayat unions in Nagapattinam, Ramanathapuram and Tirupur districts. Nine people were arrested earlier; police have seized phones, SIM cards, a cheque book and a bank passbook.",
+          "url": "https://www.dtnext.in/news/chennai/chennai-5-more-held-for-siphoning-off-rs-2230-crore-meant-for-govt-projects",
+          "image": "https://d2zfbyesi0qka0.cloudfront.net/wp-content/uploads/2026/07/Chennai-Crime.jpg"
+        },
+        {
+          "title": "Haryana panchayat heist widens: Rs 100.85 crore across 523 PNB accounts, 8 held",
+          "severity": "Critical",
+          "summary": "A fresh Haryana cyber heist allegedly siphoned Rs 100.85 crore from the development and panchayats department through 1,897 suspicious transactions across 523 Punjab National Bank accounts, with eight people arrested.",
+          "details": "The fraud surfaced after seven unauthorised transactions worth Rs 74.70 lakh were detected on November 14-15. Police have frozen Rs 26 crore and are trying to secure another Rs 10-15 crore; a bank official is among those arrested. The state chief secretary has ordered a cyber-security assessment of government disbursement schemes and daily transaction reconciliation. Figures differ from earlier reporting of the probe, so treat the total as the police's current count.",
+          "url": "https://timesofindia.indiatimes.com/city/chandigarh/haryana-fails-cyber-security-test-again-rs-100-85-cr-siphoned-from-panchayat-accounts-8-held/articleshow/136254467.cms",
+          "image": "https://play-lh.googleusercontent.com/Oax2wRMPJ8GxihoNRa-zITbarvAjpGbQfTwd9QTd6PJbqBngs9wKAM3yNxTgZiF1ugt0=rw-w1024-h640"
+        },
+        {
+          "title": "Fake SIM supply racket busted in Deoghar, seven held",
+          "severity": "Medium",
+          "summary": "Deoghar police arrested seven people in the Palajori area for allegedly supplying fraudulently procured SIM cards to cyber criminals in several states, seizing eight mobile phones and 32 SIM cards.",
+          "details": "Four of the accused are from Birbhum in West Bengal and three from Dumka district in Jharkhand. Police said the SIMs were procured using identities of West Bengal residents, and technical analysis of the seized numbers and IMEI details linked them to cyber fraud cases across states.",
+          "url": "https://timesofindia.indiatimes.com/city/ranchi/fake-sim-supply-racket-busted-7-held/articleshow/136245423.cms",
+          "image": "https://uttarbangasambad.com/wp-content/uploads/2025/04/Sim-Card.jpg"
+        }
+      ]
+    }
+  ]
+}
