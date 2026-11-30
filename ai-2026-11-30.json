@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-30",
+  "items": [
+    {
+      "name": "GLM-5.4",
+      "summary": "Z.ai introduced GLM-5.4 on November 23, its first flagship Loop Transformer model, available to GLM Coding Plan, ZCode and Z.ai Chat users with new vision capabilities and stronger coding. It loops 28 layers twice to aim for intelligence comparable to much larger models, with API access and open weights planned later.",
+      "url": "https://appfor.ai/news/glm-5-4-launch",
+      "image": "https://appfor.ai/og/en/news/glm-5-4-launch?v=2-1",
+      "plain": "A coding-focused AI assistant that can also work with images, helping teams build and review software faster."
+    },
+    {
+      "name": "Sarvam-105B-1711",
+      "summary": "Sarvam AI released Sarvam-105B-1711 on November 22, a new open-weight checkpoint built for high-volume customer support, voice agents and agentic tasks. It improves instruction following, tool calling and Indian languages while cutting its blended inference cost.",
+      "url": "https://www.sarvam.ai/blogs/sarvam-105b-1711",
+      "image": "https://assets.sarvam.ai/tr:w-1600,q-90,f-auto,dpr-auto/images/03117ysv/production/b1752012f4e3537eccb7e0f39b2da75c5e0e411d-1672x941.png",
+      "plain": "An India-focused AI model for customer support and voice assistants that can handle conversations in Indian languages at lower running cost."
+    },
+    {
+      "name": "Inkling 2 Mini",
+      "summary": "Thinking Machines Lab released Inkling 2 Mini on November 20, an open-weight looped transformer small enough to run on a laptop. It is aimed at local agentic coding and multimodal work, with weights available under Apache 2.0.",
+      "url": "https://thinkingmachines.ai/news/inkling-2-mini/",
+      "image": "https://thinkingmachines.ai/news/inkling-2-mini/images/cover-social.png",
+      "plain": "A capable AI model that can run on a company's own laptop, keeping sensitive work private without sending it to the cloud."
+    },
+    {
+      "name": "Gemini 4 Neon",
+      "summary": "Google introduced Gemini 4 Neon on November 18, positioned between Hydrogen and Carbon for complex software engineering, knowledge work and science workflows. It rolled out in the Gemini API, Gemini for business and the Gemini app for Pro and Ultra subscribers.",
+      "url": "https://blog.google/intl/en-in/products/introducing-gemini-4-neon/",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-neon__blog-header__sm.width-1300.png",
+      "plain": "A fast AI assistant for complex office, coding and research work that businesses can use through Google's existing tools."
+    },
+    {
+      "name": "GPT-6.2 Astra and Sol",
+      "summary": "OpenAI shipped GPT-6.2 Astra and Sol on November 17, with Astra for the hardest professional work and Sol as the everyday model. Both arrived in ChatGPT Work, Codex and the API, with Astra priced below its predecessor.",
+      "url": "https://explainx.ai/blog/openai-gpt-6-2-astra-sol-launch-pricing-benchmarks-november-2026",
+      "image": "https://explainx.ai/images/blog-library/two-model-dials-cost-power.webp",
+      "plain": "Two new AI assistants for demanding professional work and everyday tasks, helping teams produce documents, code and analysis more efficiently."
+    }
+  ]
+}

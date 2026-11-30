@@ -1,55 +1,54 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "items": [
     {
-      "id": "CVE-2026-125812",
-      "summary": "Unauthenticated remote code execution in WP Rocket: a path traversal in how cached CSS and font files are built lets an attacker make a site download attacker-controlled content and save it as PHP. Patchstack observed exploitation in the wild from November 25; update to 3.24.2.",
+      "id": "CVE-2026-123910",
+      "summary": "A heap out-of-bounds write in the I/O filter service of VMware ESX allows a malicious actor with network access to execute code on the host, without authentication. Broadcom fixed it in VMSA-2026-0011.",
       "cvss": 9.8,
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125812",
-      "plain": "Anyone on the internet can take over a WordPress site using WP Rocket without logging in - update the plugin now and check for unknown files.",
-      "product": "WP Rocket",
-      "versions": "3.15-3.24.1"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123910",
+      "plain": "Attackers can take over VMware ESX servers over the network without logging in - update ESX now.",
+      "product": "VMware ESX",
+      "versions": "9.1.x · 9.0.x"
     },
     {
-      "id": "CVE-2026-137738",
-      "summary": "Out-of-bounds write in RealVNC UDP-based connections can be exploited without authentication to execute code remotely as root on certain platforms or crash the software. It affects RealVNC Server, Viewer and Connect products; update Server to 7.19.1 and Viewer/Connect to 8.6.2.",
+      "id": "CVE-2026-123911",
+      "summary": "A use-after-free vulnerability in the I/O filter service of VMware ESX allows a malicious actor with network access to execute code on the host. Broadcom fixed it alongside the other VMSA-2026-0011 flaws.",
       "cvss": 9.8,
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137738",
-      "plain": "An attacker with no login can run their own code on computers running RealVNC remote access - update RealVNC on every machine now.",
-      "product": "RealVNC Server / RealVNC Viewer / RealVNC Connect App",
-      "versions": "Server 6.4.0-7.19.0 · Viewer 8.4.0-8.6.1"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123911",
+      "plain": "Attackers can run code on VMware ESX hosts over the network without logging in - apply the ESX update now.",
+      "product": "VMware ESX",
+      "versions": "9.1.x · 9.0.x"
+    },
+    {
+      "id": "CVE-2026-123903",
+      "summary": "An improper authentication vulnerability in VMware vCenter, in the VMware Directory Service, allows an attacker with network access to bypass authentication and gain unauthorised access to the system. Broadcom rated it CVSS 9.8 in VMSA-2026-0011.",
+      "cvss": 9.8,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
+      "plain": "Attackers can bypass logins on VMware vCenter and gain unauthorised access - patch vCenter urgently.",
+      "product": "VMware vCenter"
     },
     {
       "id": "CVE-2026-136716",
-      "summary": "Improper check for unusual or exceptional conditions in Drupal core allows forceful browsing and site takeover via the exposed installer when a site is in an unusual or incomplete installation state. CISA added it to KEV on November 27 with a November 30 deadline; update to 10.6.23, 11.3.23 or 11.4.14 and run update.php.",
+      "summary": "An improper check for unusual or exceptional conditions in Drupal core allows forceful browsing and can leave sites in incomplete install states open to takeover. CISA added it to the KEV catalog on November 27, with a November 30 remediation deadline.",
       "cvss": 9.8,
       "severity": "Critical",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
-      "plain": "An attacker with no login can take over a Drupal website left in an unfinished setup state - update Drupal and run the update step now.",
+      "plain": "Attackers can take over Drupal websites that were left part-installed - update Drupal core immediately.",
       "product": "Drupal core",
-      "versions": "< 10.6.23 · 11.0.0-11.3.22 · 11.4.0-11.4.13"
+      "versions": "Before 10.6.23 · 11.0.0-11.3.23 · 11.4.0-11.4.14"
     },
     {
-      "id": "CVE-2026-103406",
-      "summary": "OS command injection in the AutomatedProvisioner of Juniper Session Smart Conductor allows a remote attacker to execute arbitrary commands as root via a specially crafted salt minion ID. CISA added it to KEV on November 25; upgrade to 7.0.5, 7.1.7 or 7.2.3 - there is no workaround.",
+      "id": "CVE-2026-137567",
+      "summary": "An out-of-bounds write in the ggml RPC server of llama.cpp, in builds from b11450 before b12658, can let unauthenticated attackers crash the server or execute code. The fix is in build b12658.",
       "cvss": 9.8,
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103406",
-      "plain": "An attacker can gain full control of the system that manages Juniper network routers - upgrade the Conductor to a fixed version now.",
-      "product": "Juniper Session Smart Conductor",
-      "versions": "< 7.0.5 · 7.1.0-7.1.6 · 7.2.0-7.2.2"
-    },
-    {
-      "id": "CVE-2026-133469",
-      "summary": "Authentication bypass in Xen Orchestra: REST cookie parsing turns an empty-object token into an unfiltered lookup that returns the first token, letting an unauthenticated attacker authenticate as that token's owner and retrieve reusable login tokens. Actively exploited; fixed in 6.9.2 and 6.10.1.",
-      "cvss": 9.8,
-      "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133469",
-      "plain": "An attacker with no login can sign in as an administrator of the virtual-machine management console - upgrade Xen Orchestra now.",
-      "product": "Vates Xen Orchestra",
-      "versions": "< 6.9.2 · 6.10.0"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137567",
+      "plain": "Attackers can crash or take over exposed llama.cpp servers without logging in - upgrade to b12658 or later.",
+      "product": "llama.cpp",
+      "versions": "b11450-b12657"
     }
   ]
 }

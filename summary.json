@@ -5,37 +5,37 @@
   "worst_cvss": 9.8,
   "priorities": [
     {
-      "id": "CVE-2026-125812",
+      "id": "CVE-2026-123910",
       "cvss": 9.8,
-      "summary": "Unauthenticated remote code execution in WP Rocket: a path traversal in how cached CSS and font files are built lets an attacker make a site download attacker-controlled content and save it as PHP. Patchstack observed exploitation in the wild from November 25; update to 3.24.2.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125812",
-      "plain": "Anyone on the internet can take over a WordPress site using WP Rocket without logging in - update the plugin now and check for unknown files.",
-      "product": "WP Rocket",
-      "versions": "3.15-3.24.1"
+      "summary": "A heap out-of-bounds write in the I/O filter service of VMware ESX allows a malicious actor with network access to execute code on the host, without authentication. Broadcom fixed it in VMSA-2026-0011.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123910",
+      "plain": "Attackers can take over VMware ESX servers over the network without logging in - update ESX now.",
+      "product": "VMware ESX",
+      "versions": "9.1.x · 9.0.x"
     },
     {
-      "id": "CVE-2026-137738",
+      "id": "CVE-2026-123911",
       "cvss": 9.8,
-      "summary": "Out-of-bounds write in RealVNC UDP-based connections can be exploited without authentication to execute code remotely as root on certain platforms or crash the software. It affects RealVNC Server, Viewer and Connect products; update Server to 7.19.1 and Viewer/Connect to 8.6.2.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137738",
-      "plain": "An attacker with no login can run their own code on computers running RealVNC remote access - update RealVNC on every machine now.",
-      "product": "RealVNC Server / RealVNC Viewer / RealVNC Connect App",
-      "versions": "Server 6.4.0-7.19.0 · Viewer 8.4.0-8.6.1"
+      "summary": "A use-after-free vulnerability in the I/O filter service of VMware ESX allows a malicious actor with network access to execute code on the host. Broadcom fixed it alongside the other VMSA-2026-0011 flaws.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123911",
+      "plain": "Attackers can run code on VMware ESX hosts over the network without logging in - apply the ESX update now.",
+      "product": "VMware ESX",
+      "versions": "9.1.x · 9.0.x"
     },
     {
-      "id": "CVE-2026-136716",
+      "id": "CVE-2026-123903",
       "cvss": 9.8,
-      "summary": "Improper check for unusual or exceptional conditions in Drupal core allows forceful browsing and site takeover via the exposed installer when a site is in an unusual or incomplete installation state. CISA added it to KEV on November 27 with a November 30 deadline; update to 10.6.23, 11.3.23 or 11.4.14 and run update.php.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
-      "plain": "An attacker with no login can take over a Drupal website left in an unfinished setup state - update Drupal and run the update step now.",
-      "product": "Drupal core",
-      "versions": "< 10.6.23 · 11.0.0-11.3.22 · 11.4.0-11.4.13"
+      "summary": "An improper authentication vulnerability in VMware vCenter, in the VMware Directory Service, allows an attacker with network access to bypass authentication and gain unauthorised access to the system. Broadcom rated it CVSS 9.8 in VMSA-2026-0011.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
+      "plain": "Attackers can bypass logins on VMware vCenter and gain unauthorised access - patch vCenter urgently.",
+      "product": "VMware vCenter",
+      "versions": null
     }
   ],
   "model": {
-    "name": "ERNIE 5.5 Flash Preview",
-    "summary": "Baidu released ERNIE 5.5 Flash Preview as open weights under Apache 2.0 on November 27, a 280B mixture-of-experts model with 14B active per token aimed at coding and business automation. It gives teams a commercially usable open model they can download, modify and self-host instead of relying only on hosted APIs.",
-    "url": "https://www.konsulteer.com/article/baidu-releases-ernie-5-5-flash-preview-under-apache-2-0-expanding-competition-with-us-ai-models",
-    "plain": "An open model clients can run on their own systems for coding help and automating routine business work, without sending everything to a hosted provider."
+    "name": "GLM-5.4",
+    "summary": "Z.ai introduced GLM-5.4 on November 23, its first flagship Loop Transformer model, available to GLM Coding Plan, ZCode and Z.ai Chat users with new vision capabilities and stronger coding. It loops 28 layers twice to aim for intelligence comparable to much larger models, with API access and open weights planned later.",
+    "url": "https://appfor.ai/news/glm-5-4-launch",
+    "plain": "A coding-focused AI assistant that can also work with images, helping teams build and review software faster."
   }
 }
