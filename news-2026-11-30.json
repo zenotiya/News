@@ -1,0 +1,115 @@
+{
+  "date": "2026-11-30",
+  "title": "Morning Cybersecurity Digest",
+  "subtitle": "Monday, November 30 - Here's what's worth your attention today.",
+  "sections": [
+    {
+      "title": "Act on Today",
+      "items": [
+        {
+          "title": "KEV deadline today: exploited Drupal and GeoServer flaws",
+          "severity": "Critical",
+          "summary": "CISA added Drupal core CVE-2026-136716 (CVSS 9.8) and GeoServer CVE-2026-120705 and CVE-2026-129243 to the KEV catalog on November 27, with a federal remediation deadline of today, November 30.",
+          "details": "The Drupal flaw lets an unauthenticated attacker take over a site through an exposed installer in an unusual or incomplete installation state. The GeoServer flaws - XML injection in WFS 2.0 GetFeatureById and a service-level role check bypass - are exploited, can be chained toward unauthenticated remote code execution, and related GeoServer CVEs 129242, 129244 and 129245 are also listed as exploited.",
+          "action": "Patch Drupal and GeoServer now, check whether any Drupal installer or GeoServer instance is internet-exposed, and run forensic triage on exposed systems rather than assuming patching alone removes an intruder.",
+          "url": "https://cvetodo.com/threat-report",
+          "image": "https://cyber-afrik.com/storage/blog/content/6a8dafdac901d_1787670490.webp"
+        },
+        {
+          "title": "Erlang/OTP TLS flaw CVE-2026-124286 (9.1): clients accept no certificate",
+          "severity": "Critical",
+          "summary": "A critical flaw in Erlang/OTP's ssl application lets an on-path attacker impersonate any TLS 1.2 or DTLS server to an Erlang client, even when verify_peer is set, because the handshake can complete with no server certificate at all.",
+          "details": "Disclosed November 24 and rated 9.1 under CVSS 4.0. Certificate path validation, custom verify functions and hostname checks do not run on this path. TLS 1.3 clients and Erlang TLS servers are not affected, and no exploitation is confirmed. Fixed in OTP 27.3.4.14, 28.5.0.9 and 29.0.3.",
+          "action": "Upgrade Erlang/OTP to a fixed release on every branch in use, including copies bundled in container images and vendor packages. If an upgrade must wait, restrict affected clients to TLS 1.3 only.",
+          "url": "https://www.uptycs.com/resources/threat-bulletins/20261127/cve-2026-124286-erlang-otp-tls-1-2-client-completes-handshake-without-server-certificate",
+          "image": "https://bitfortress.co.il/wp-content/uploads/2026/05/TLS-1024x585.jpeg"
+        },
+        {
+          "title": "Q-Dir and DesktopOK official installers trojanized with a Python RAT",
+          "severity": "Critical",
+          "summary": "Installers for the Windows utilities Q-Dir and DesktopOK distributed through the official SoftwareOK site, including updates to existing installs, were tampered with to deliver a Python-based remote access trojan.",
+          "details": "AhnLab ASEC confirmed affected Q-Dir versions 12.83.0.0, 12.84.0.0 and 12.85.0.0 and DesktopOK 12.82.0.0 and 12.85.0.0, signed with the developer's certificate. The RAT persists via a scheduled task and supports shell and Python command execution, file transfer and screenshots. ASEC could not determine how the installers were replaced or the distribution window.",
+          "action": "Treat any recent Q-Dir or DesktopOK install or update as potentially compromised. Removing the app does not remove the RAT - hunt for unusual Python environments, scheduled tasks and external traffic, and compare installers against the hashes on the official download page.",
+          "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+          "image": "https://www.ionos.com/digitalguide/fileadmin/DigitalGuide/Screenshots/dateimanager-qdir.png"
+        },
+        {
+          "title": "Telegram warns iPhone users: update iOS, outdated versions are being hacked via websites",
+          "severity": "High",
+          "summary": "Telegram is showing an in-app warning to users on older iOS versions, and its founder said on November 27 that iPhones on outdated iOS are being hacked through websites.",
+          "details": "Telegram has not named a bug or campaign. Reporting linked the warning to exploit kits aimed at older iOS ranges, delivered through booby-trapped pages. The recommended fixes are iOS 27.2.1 or 26.7.3 for iPhone 11 and newer, and iOS 18.7.12 for iPhone XS, XS Max and XR.",
+          "action": "Update every iPhone to the latest iOS offered for that model today, and push the same check to family and staff devices still on older builds.",
+          "url": "https://carthageelectronics.com/november-29-2026-cve-threat-brief/",
+          "image": "https://freeamericanetwork.com/wp-content/uploads/2022/08/apple-security-issue-how-to-update-your-iphone-ipad-mac-1.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Breaches & Ransomware",
+      "items": [
+        {
+          "title": "New Balance Japan: 3.74 million records exposed in KARTE platform breach",
+          "severity": "High",
+          "summary": "New Balance Japan said a breach at PLAID's KARTE customer analytics platform exposed up to 3.74 million records from its official online store.",
+          "details": "Exposed fields include customer numbers, gender, dates of birth, purchased product names and about 120,000 hashed email addresses. Names, phone numbers, credit card data and passwords were not included. PLAID said the KARTE breach, which began November 13, affects 570 companies in Japan.",
+          "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+          "image": "https://a.eu.mktgcdn.com/f/100004563/_2RMuBccDC5JggDZmYWRtQT2KxHm5QHxF8nb5Yv8E5s.jpg"
+        },
+        {
+          "title": "WhiteArmor ransomware claims Foxconn, demands $15 million (unverified)",
+          "severity": "High",
+          "summary": "The WhiteArmor ransomware group listed Foxconn (Hon Hai Precision Industry) on its leak site on November 29, claiming theft of HR and recruitment data and demanding $15 million in Bitcoin.",
+          "details": "Per the leak-site listing tracked by Ransomware.live, the group claims 30,120 files totalling 12 GB, including 205,512 job candidate records and 1,546 employee identities. Foxconn has not confirmed the claim and no regulator filing was reported, so treat every figure as the group's own statement.",
+          "url": "https://ransomware.live/id/Rm94eGNvbkBXaGl0ZWFybW9y",
+          "image": "https://img.manufacturing.net/files/base/indm/all/image/2017/10/mnet_108917_foxconn_workers_ap_large.png?auto=format%2Ccompress&q=70&w=700"
+        },
+        {
+          "title": "Qilin ransomware claims High Rise Financial LLC (unverified)",
+          "severity": "High",
+          "summary": "The Qilin ransomware group claimed High Rise Financial LLC, a US financial services firm, as a victim on November 29, via its leak site.",
+          "details": "The claim was reported through the Ransomware.live tracker. No technical details on the entry vector or encryption extent were published, and the organisation has not confirmed the incident, so the claim remains unverified.",
+          "url": "https://qpulse.quasarcybertech.com/news/9370/qilin-ransomware-group-claims-attack-on-high-rise-financial-llc",
+          "image": "https://kwamebuildinggroup.com/wp-content/uploads/2017/09/8722072304bf6ac00808f0-1.jpg"
+        }
+      ]
+    },
+    {
+      "title": "India",
+      "items": [
+        {
+          "title": "Delhi Police bust global cyber fraud and trafficking racket, 164 foreign nationals rescued",
+          "severity": "Critical",
+          "summary": "Delhi Police's Crime Branch busted an international cyber fraud network that allegedly trafficked foreign nationals into forced cyber fraud work, rescuing 164 Indonesian and Malaysian nationals.",
+          "details": "The Inter State Cell operation recovered 549 digital devices - 355 mobile phones, 168 desktop computers and 26 laptops - plus 53 SIM cards and 174 passports. Police say fake investment and trading platforms, including apps named Zenttrix and Quantvoro, were used to cheat victims, with fictitious female profiles used for approaches. One Malaysian national was arrested; two Indian handlers were identified. A case was registered on November 26.",
+          "url": "https://sundayguardianlive.com/news/delhi-police-busts-global-cyber-fraud-and-trafficking-racket-329334/amp/",
+          "image": "https://vocaltv.in/static/c1e/client/111914/migrated_original/eb33e91cfbbca1ba0ba7d265646c3071.jpg"
+        },
+        {
+          "title": "Haryana panchayat heist update: arrests reach 15 in Rs 100 crore fraud",
+          "severity": "Critical",
+          "summary": "The Haryana panchayat cyber fraud investigation has widened, with 15 people now arrested over a loss of more than Rs 100 crore from the Development and Panchayats Department.",
+          "details": "Police put the fraud at 1,827 transactions across 523 bank accounts, with Rs 26 crore put on hold. About 70 personnel including cybercrime specialists are on the probe, CERT-In's help has been sought to establish how the breach happened, and investigators are examining possible lapses in the banking and payment software. The arrested accused are from Haryana, Rajasthan and Bihar. This updates earlier reporting that put arrests at eight.",
+          "url": "https://sundayguardianlive.com/news/top-5/haryana-panchayat-department-loses-over-rs-100-crore-in-cyber-fraud-329211/",
+          "image": "https://ulbharyana.gov.in/Website/Rajound/SLIDER/68895381-ad1e-460c-ad50-529db47cbd41.jpg"
+        },
+        {
+          "title": "Hyderabad student loses Rs 3.51 lakh in fake CBI digital-arrest scam",
+          "severity": "High",
+          "summary": "A 22-year-old Hyderabad student lost Rs 3.51 lakh after callers posing as CBI officers threatened her with arrest over a fabricated complaint, in a case reported November 29.",
+          "details": "Cyberabad Police say the fraudsters kept her frightened over several days and persuaded her to make 41 separate payments between November 23 and 26. The case was registered through the National Cybercrime Reporting Portal. No arrests or recovery have been confirmed. Telangana figures reported earlier this month put digital-arrest losses in the state at about Rs 50 crore between January and October 2026.",
+          "action": "There is no process called digital arrest in India, and police do not demand payment by phone or WhatsApp to cancel a case. End such calls and report them on 1930 or cybercrime.gov.in.",
+          "url": "https://the420.in/hyderabad-student-loses-lakhs-after-fake-cbi-officer-threatens-arrest/",
+          "image": "https://images.tv9telugu.com/wp-content/uploads/2026/02/online-fraud-warning.jpg"
+        },
+        {
+          "title": "Faridabad: three mule-account holders held in two cyber fraud cases",
+          "severity": "Medium",
+          "summary": "Faridabad Police arrested three suspected mule-account holders in two cyber fraud cases involving losses of Rs 1.32 lakh, reported November 29.",
+          "details": "The NIT Cyber Crime Police Station cases involve a Rs 56,000 loss through a suspicious link and a separate Rs 76,000 fraud. The arrests follow a wider Faridabad drive between November 21 and 27 in which police reported arresting 46 cybercrime suspects across 15 cases.",
+          "url": "https://the420.in/three-arrested-as-police-track-stolen-money-through-bank-accounts/",
+          "image": "https://vocaltv.in/static/c1e/client/111914/migrated_original/4f299d36d2b37fd4c6cb7da54c800d8e.jpeg"
+        }
+      ]
+    }
+  ]
+}
