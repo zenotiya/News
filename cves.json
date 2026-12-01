@@ -1,54 +1,54 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "items": [
     {
-      "id": "CVE-2026-123910",
-      "summary": "A heap out-of-bounds write in the I/O filter service of VMware ESX allows a malicious actor with network access to execute code on the host, without authentication. Broadcom fixed it in VMSA-2026-0011.",
+      "id": "CVE-2026-127148",
+      "summary": "An out-of-bounds write in the CmpChannelMgr components of CODESYS Control, from improper length checking of online service packets, lets an unauthenticated remote attacker execute arbitrary code. CERT@VDE advisory VDE-2026-169 and CODESYS Advisory 2026-17 were published November 30.",
       "cvss": 9.8,
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123910",
-      "plain": "Attackers can take over VMware ESX servers over the network without logging in - update ESX now.",
-      "product": "VMware ESX",
-      "versions": "9.1.x · 9.0.x"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127148",
+      "plain": "Attackers can take over CODESYS industrial controllers over the network without logging in - update and segment them now.",
+      "product": "CODESYS Control",
+      "versions": "3.0.0.0-<3.5.22.50 · 3.5.0.0-<4.24.0.0"
     },
     {
-      "id": "CVE-2026-123911",
-      "summary": "A use-after-free vulnerability in the I/O filter service of VMware ESX allows a malicious actor with network access to execute code on the host. Broadcom fixed it alongside the other VMSA-2026-0011 flaws.",
+      "id": "CVE-2026-125812",
+      "summary": "A path traversal flaw in the WP Rocket WordPress plugin lets an unauthenticated attacker write and execute malicious PHP code when LazyLoad for CSS background images or Host Fonts Locally is enabled. Patchstack recorded exploitation attempts from November 25; the fix is 3.24.2.",
       "cvss": 9.8,
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123911",
-      "plain": "Attackers can run code on VMware ESX hosts over the network without logging in - apply the ESX update now.",
-      "product": "VMware ESX",
-      "versions": "9.1.x · 9.0.x"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125812",
+      "plain": "Attackers can run their own code on WordPress sites using WP Rocket without logging in - update the plugin now.",
+      "product": "WP Rocket",
+      "versions": "3.15-3.24.1"
     },
     {
-      "id": "CVE-2026-123903",
-      "summary": "An improper authentication vulnerability in VMware vCenter, in the VMware Directory Service, allows an attacker with network access to bypass authentication and gain unauthorised access to the system. Broadcom rated it CVSS 9.8 in VMSA-2026-0011.",
+      "id": "CVE-2026-76466",
+      "summary": "A vulnerability in the database service of Cisco Expressway Series, due to hard-coded credentials, lets an unauthenticated remote attacker execute operating system commands as root on clustered devices. CISA added it to the KEV catalog on November 20; X15.5.20 fixes it.",
       "cvss": 9.8,
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
-      "plain": "Attackers can bypass logins on VMware vCenter and gain unauthorised access - patch vCenter urgently.",
-      "product": "VMware vCenter"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76466",
+      "plain": "Attackers can gain full control of clustered Cisco Expressway gateways without logging in - upgrade them urgently.",
+      "product": "Cisco Expressway Series",
+      "versions": "X15.5.3 and earlier · X14 and earlier"
     },
     {
-      "id": "CVE-2026-136716",
-      "summary": "An improper check for unusual or exceptional conditions in Drupal core allows forceful browsing and can leave sites in incomplete install states open to takeover. CISA added it to the KEV catalog on November 27, with a November 30 remediation deadline.",
+      "id": "CVE-2026-99814",
+      "summary": "An out-of-bounds read in the Linux kernel ntfs3 driver, in ntfs_insert_security handling of crafted NTFS security entries, can be triggered by an unprivileged setxattr call on a crafted NTFS image. Debian lists the issue as unpatched in its security tracker.",
       "cvss": 9.8,
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
-      "plain": "Attackers can take over Drupal websites that were left part-installed - update Drupal core immediately.",
-      "product": "Drupal core",
-      "versions": "Before 10.6.23 · 11.0.0-11.3.23 · 11.4.0-11.4.14"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99814",
+      "plain": "A crafted file system image can crash or expose Linux systems using the NTFS driver - restrict untrusted mounts and watch for a fix.",
+      "product": "Linux Kernel"
     },
     {
-      "id": "CVE-2026-137567",
-      "summary": "An out-of-bounds write in the ggml RPC server of llama.cpp, in builds from b11450 before b12658, can let unauthenticated attackers crash the server or execute code. The fix is in build b12658.",
-      "cvss": 9.8,
+      "id": "CVE-2026-134624",
+      "summary": "A server-side request forgery flaw in N-able MailAssure (SpamExperts), in the LDAP synchronisation connection check, lets an authenticated API user reach arbitrary internal hosts and ports and send crafted data to internal services. CISA added it to KEV on November 23 after a hosted server was compromised.",
+      "cvss": 9.3,
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137567",
-      "plain": "Attackers can crash or take over exposed llama.cpp servers without logging in - upgrade to b12658 or later.",
-      "product": "llama.cpp",
-      "versions": "b11450-b12657"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134624",
+      "plain": "Attackers can use MailAssure to probe and reach internal systems - update MailAssure to the fixed build now.",
+      "product": "N-able MailAssure",
+      "versions": "Before 20261121.1943"
     }
   ]
 }

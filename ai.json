@@ -1,40 +1,40 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "items": [
     {
-      "name": "GLM-5.4",
-      "summary": "Z.ai introduced GLM-5.4 on November 23, its first flagship Loop Transformer model, available to GLM Coding Plan, ZCode and Z.ai Chat users with new vision capabilities and stronger coding. It loops 28 layers twice to aim for intelligence comparable to much larger models, with API access and open weights planned later.",
-      "url": "https://appfor.ai/news/glm-5-4-launch",
-      "image": "https://appfor.ai/og/en/news/glm-5-4-launch?v=2-1",
-      "plain": "A coding-focused AI assistant that can also work with images, helping teams build and review software faster."
+      "name": "Step 5",
+      "summary": "StepFun released Step 5 on November 30, its new flagship model for agentic work such as coding, research and long reports, available through the StepFun API, OpenRouter and Vercel AI Gateway. It completes complex tasks with fewer tokens than Step 5 Preview and adds video input alongside text and images.",
+      "url": "https://vercel.com/changelog/step-5-now-available-on-ai-gateway",
+      "image": "https://f1.econotimes.com/article-media/articles/9616cdcee5aa65726161d0e3a2dbc1a90ac31ce6e923dd96d4092dd57215df81.webp",
+      "plain": "An AI assistant built for long, multi-step work like coding and research, helping teams finish complex tasks more efficiently."
     },
     {
-      "name": "Sarvam-105B-1711",
-      "summary": "Sarvam AI released Sarvam-105B-1711 on November 22, a new open-weight checkpoint built for high-volume customer support, voice agents and agentic tasks. It improves instruction following, tool calling and Indian languages while cutting its blended inference cost.",
-      "url": "https://www.sarvam.ai/blogs/sarvam-105b-1711",
-      "image": "https://assets.sarvam.ai/tr:w-1600,q-90,f-auto,dpr-auto/images/03117ysv/production/b1752012f4e3537eccb7e0f39b2da75c5e0e411d-1672x941.png",
-      "plain": "An India-focused AI model for customer support and voice assistants that can handle conversations in Indian languages at lower running cost."
+      "name": "Olmicro",
+      "summary": "Ai2 released Olmicro on November 30, five fully open base models from 275M to 2.7B parameters with training data, code and 1,707 intermediate checkpoints published. The suite is aimed at researchers who want to study and adapt modern models on modest hardware.",
+      "url": "https://techplugged.com/ai2-olmicro-small-open-hybrid-models/",
+      "image": "https://alphasignal.ai/api/news/preview/ai2-s-olmicro-doubles-math-accuracy-with-1-707-open-training-checkpoints/v2/card.jpg",
+      "plain": "A set of small, fully open AI models that companies and researchers can study, adapt and run on their own modest hardware."
     },
     {
-      "name": "Inkling 2 Mini",
-      "summary": "Thinking Machines Lab released Inkling 2 Mini on November 20, an open-weight looped transformer small enough to run on a laptop. It is aimed at local agentic coding and multimodal work, with weights available under Apache 2.0.",
-      "url": "https://thinkingmachines.ai/news/inkling-2-mini/",
-      "image": "https://thinkingmachines.ai/news/inkling-2-mini/images/cover-social.png",
-      "plain": "A capable AI model that can run on a company's own laptop, keeping sensitive work private without sending it to the cloud."
+      "name": "Mistral Multimodal Embed (Clipstral)",
+      "summary": "Mistral AI released Mistral Multimodal Embed, also called Clipstral, on November 30, an open-weight model that places images, short videos and multilingual text in one shared space. Weights and inference code are on Hugging Face under Apache 2.0.",
+      "url": "https://www.testingcatalog.com/mistral-releases-clipstral-open-multimodal-embedding-model/",
+      "image": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/11/banner-35.webp",
+      "plain": "An AI search tool that lets staff find photos and videos in company archives by describing them in plain words."
     },
     {
-      "name": "Gemini 4 Neon",
-      "summary": "Google introduced Gemini 4 Neon on November 18, positioned between Hydrogen and Carbon for complex software engineering, knowledge work and science workflows. It rolled out in the Gemini API, Gemini for business and the Gemini app for Pro and Ultra subscribers.",
-      "url": "https://blog.google/intl/en-in/products/introducing-gemini-4-neon/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-neon__blog-header__sm.width-1300.png",
-      "plain": "A fast AI assistant for complex office, coding and research work that businesses can use through Google's existing tools."
+      "name": "Granite Docling V2",
+      "summary": "IBM released Granite Docling V2 on November 30 in 500M and 2B sizes, alongside Granite Vision 5.0 and Granite Embedding Vision R2, all open under Apache 2.0. The models convert document pages into structured records, extract data from charts and forms, and make pages searchable for agents.",
+      "url": "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work",
+      "image": "https://research.ibm.com/_next/image?url=https%3A%2F%2Fresearch-website-prod-cms-uploads.s3.us.cloud-object-storage.appdomain.cloud%2F1_d9c759d10a.jpg&w=1200&q=75",
+      "plain": "AI tools that turn scanned documents and PDFs into clean, searchable data that staff and agents can actually work with."
     },
     {
-      "name": "GPT-6.2 Astra and Sol",
-      "summary": "OpenAI shipped GPT-6.2 Astra and Sol on November 17, with Astra for the hardest professional work and Sol as the everyday model. Both arrived in ChatGPT Work, Codex and the API, with Astra priced below its predecessor.",
-      "url": "https://explainx.ai/blog/openai-gpt-6-2-astra-sol-launch-pricing-benchmarks-november-2026",
-      "image": "https://explainx.ai/images/blog-library/two-model-dials-cost-power.webp",
-      "plain": "Two new AI assistants for demanding professional work and everyday tasks, helping teams produce documents, code and analysis more efficiently."
+      "name": "ERNIE 5.5 Flash Preview",
+      "summary": "Baidu published the open weights of ERNIE 5.5 Flash Preview on Hugging Face under Apache 2.0 in late November, after launching it on its Qianfan API. The preview model is aimed at coding, knowledge work and long agent runs, and Baidu notes post-training is still ongoing.",
+      "url": "https://hokai.io/hub/models/ernie-5.5-flash-preview",
+      "image": "https://hokai.io/og.png",
+      "plain": "A downloadable AI model for coding and knowledge work that businesses can run on their own systems instead of renting access."
     }
   ]
 }

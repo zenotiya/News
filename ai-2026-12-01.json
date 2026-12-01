@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-01",
+  "items": [
+    {
+      "name": "Step 5",
+      "summary": "StepFun released Step 5 on November 30, its new flagship model for agentic work such as coding, research and long reports, available through the StepFun API, OpenRouter and Vercel AI Gateway. It completes complex tasks with fewer tokens than Step 5 Preview and adds video input alongside text and images.",
+      "url": "https://vercel.com/changelog/step-5-now-available-on-ai-gateway",
+      "image": "https://f1.econotimes.com/article-media/articles/9616cdcee5aa65726161d0e3a2dbc1a90ac31ce6e923dd96d4092dd57215df81.webp",
+      "plain": "An AI assistant built for long, multi-step work like coding and research, helping teams finish complex tasks more efficiently."
+    },
+    {
+      "name": "Olmicro",
+      "summary": "Ai2 released Olmicro on November 30, five fully open base models from 275M to 2.7B parameters with training data, code and 1,707 intermediate checkpoints published. The suite is aimed at researchers who want to study and adapt modern models on modest hardware.",
+      "url": "https://techplugged.com/ai2-olmicro-small-open-hybrid-models/",
+      "image": "https://alphasignal.ai/api/news/preview/ai2-s-olmicro-doubles-math-accuracy-with-1-707-open-training-checkpoints/v2/card.jpg",
+      "plain": "A set of small, fully open AI models that companies and researchers can study, adapt and run on their own modest hardware."
+    },
+    {
+      "name": "Mistral Multimodal Embed (Clipstral)",
+      "summary": "Mistral AI released Mistral Multimodal Embed, also called Clipstral, on November 30, an open-weight model that places images, short videos and multilingual text in one shared space. Weights and inference code are on Hugging Face under Apache 2.0.",
+      "url": "https://www.testingcatalog.com/mistral-releases-clipstral-open-multimodal-embedding-model/",
+      "image": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/11/banner-35.webp",
+      "plain": "An AI search tool that lets staff find photos and videos in company archives by describing them in plain words."
+    },
+    {
+      "name": "Granite Docling V2",
+      "summary": "IBM released Granite Docling V2 on November 30 in 500M and 2B sizes, alongside Granite Vision 5.0 and Granite Embedding Vision R2, all open under Apache 2.0. The models convert document pages into structured records, extract data from charts and forms, and make pages searchable for agents.",
+      "url": "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work",
+      "image": "https://research.ibm.com/_next/image?url=https%3A%2F%2Fresearch-website-prod-cms-uploads.s3.us.cloud-object-storage.appdomain.cloud%2F1_d9c759d10a.jpg&w=1200&q=75",
+      "plain": "AI tools that turn scanned documents and PDFs into clean, searchable data that staff and agents can actually work with."
+    },
+    {
+      "name": "ERNIE 5.5 Flash Preview",
+      "summary": "Baidu published the open weights of ERNIE 5.5 Flash Preview on Hugging Face under Apache 2.0 in late November, after launching it on its Qianfan API. The preview model is aimed at coding, knowledge work and long agent runs, and Baidu notes post-training is still ongoing.",
+      "url": "https://hokai.io/hub/models/ernie-5.5-flash-preview",
+      "image": "https://hokai.io/og.png",
+      "plain": "A downloadable AI model for coding and knowledge work that businesses can run on their own systems instead of renting access."
+    }
+  ]
+}
