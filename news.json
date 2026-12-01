@@ -1,46 +1,46 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "title": "Morning Cybersecurity Digest",
-  "subtitle": "Monday, November 30 - Here's what's worth your attention today.",
+  "subtitle": "Tuesday, December 1 - a critical CODESYS flaw for OT, a USB-triggered Linux root exploit, and an unverified leak claim hitting Parliament.",
   "sections": [
     {
       "title": "Act on Today",
       "items": [
         {
-          "title": "KEV deadline today: exploited Drupal and GeoServer flaws",
+          "title": "CODESYS Control: unauthenticated RCE at CVSS 9.8 (CVE-2026-127148)",
           "severity": "Critical",
-          "summary": "CISA added Drupal core CVE-2026-136716 (CVSS 9.8) and GeoServer CVE-2026-120705 and CVE-2026-129243 to the KEV catalog on November 27, with a federal remediation deadline of today, November 30.",
-          "details": "The Drupal flaw lets an unauthenticated attacker take over a site through an exposed installer in an unusual or incomplete installation state. The GeoServer flaws - XML injection in WFS 2.0 GetFeatureById and a service-level role check bypass - are exploited, can be chained toward unauthenticated remote code execution, and related GeoServer CVEs 129242, 129244 and 129245 are also listed as exploited.",
-          "action": "Patch Drupal and GeoServer now, check whether any Drupal installer or GeoServer instance is internet-exposed, and run forensic triage on exposed systems rather than assuming patching alone removes an intruder.",
-          "url": "https://cvetodo.com/threat-report",
-          "image": "https://cyber-afrik.com/storage/blog/content/6a8dafdac901d_1787670490.webp"
+          "summary": "CERT@VDE advisory VDE-2026-169 and CODESYS Security Advisory 2026-17 (both Nov 30) disclose an out-of-bounds write in the CmpChannelMgr components of CODESYS Control that lets an unauthenticated remote attacker execute arbitrary code via a crafted online-service packet.",
+          "details": "Rated CVSS 3.1 9.8 (CVSS 4.0 9.3). The same advisory carries four further flaws, including CVE-2026-127149 (7.1, insufficient authorization in CmpRedundancy) and CVE-2026-127147 (6.5, integer underflow DoS).",
+          "action": "Inventory CODESYS Control runtimes, apply the fixed versions in Advisory 2026-17, and restrict network access to PLC online services until patched.",
+          "url": "https://www.valitron.se/lang/en/news/2026-11-30-codesys-control-cve-2026-127148-unauthenticated-remote-code-execution/",
+          "image": "https://images.yybcdn.com/sites/99500/99530/1781647234925629349303836672.jpg@!jw600"
         },
         {
-          "title": "Erlang/OTP TLS flaw CVE-2026-124286 (9.1): clients accept no certificate",
+          "title": "Linux kernel 'usb2shell': one-byte overwrite to root via malicious USB (CVE-2026-98232)",
           "severity": "Critical",
-          "summary": "A critical flaw in Erlang/OTP's ssl application lets an on-path attacker impersonate any TLS 1.2 or DTLS server to an Erlang client, even when verify_peer is set, because the handshake can complete with no server certificate at all.",
-          "details": "Disclosed November 24 and rated 9.1 under CVSS 4.0. Certificate path validation, custom verify functions and hostname checks do not run on this path. TLS 1.3 clients and Erlang TLS servers are not affected, and no exploitation is confirmed. Fixed in OTP 27.3.4.14, 28.5.0.9 and 29.0.3.",
-          "action": "Upgrade Erlang/OTP to a fixed release on every branch in use, including copies bundled in container images and vendor packages. If an upgrade must wait, restrict affected clients to TLS 1.3 only.",
-          "url": "https://www.uptycs.com/resources/threat-bulletins/20261127/cve-2026-124286-erlang-otp-tls-1-2-client-completes-handshake-without-server-certificate",
-          "image": "https://bitfortress.co.il/wp-content/uploads/2026/05/TLS-1024x585.jpeg"
+          "summary": "A missing input validation bug in the kernel's scsi_cdl_enable() lets a malicious USB device write a single byte at a chosen stack offset, breaking KASLR and enabling a full exploit chain to root-level command execution, demonstrated by Drivesec on stock Debian.",
+          "details": "Affects Linux systems with physically accessible USB ports - kiosks, point-of-sale terminals, EV chargers, car infotainment and in-flight entertainment are named as exposed classes. Android kernels 6.6+ carry compiler bounds checks that blocked the tested builds.",
+          "action": "Apply the upstream fix (commit 3d676e458fe0) or vendor backports, and treat unattended public USB ports on Linux endpoints as a physical attack surface.",
+          "url": "https://6ic.com/news/linux-kernel-usb2shell-vulnerability-exposes-root-access-via-malicious-usb-thousands-of-d",
+          "image": "https://infocity.tech/wp-content/uploads/2017/07/USB.jpg"
         },
         {
-          "title": "Q-Dir and DesktopOK official installers trojanized with a Python RAT",
-          "severity": "Critical",
-          "summary": "Installers for the Windows utilities Q-Dir and DesktopOK distributed through the official SoftwareOK site, including updates to existing installs, were tampered with to deliver a Python-based remote access trojan.",
-          "details": "AhnLab ASEC confirmed affected Q-Dir versions 12.83.0.0, 12.84.0.0 and 12.85.0.0 and DesktopOK 12.82.0.0 and 12.85.0.0, signed with the developer's certificate. The RAT persists via a scheduled task and supports shell and Python command execution, file transfer and screenshots. ASEC could not determine how the installers were replaced or the distribution window.",
-          "action": "Treat any recent Q-Dir or DesktopOK install or update as potentially compromised. Removing the app does not remove the RAT - hunt for unusual Python environments, scheduled tasks and external traffic, and compare installers against the hashes on the official download page.",
-          "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-          "image": "https://www.ionos.com/digitalguide/fileadmin/DigitalGuide/Screenshots/dateimanager-qdir.png"
-        },
-        {
-          "title": "Telegram warns iPhone users: update iOS, outdated versions are being hacked via websites",
+          "title": "Docker Sandboxes flaw lets malicious agent kits steal API keys (CVE-2026-136998)",
           "severity": "High",
-          "summary": "Telegram is showing an in-app warning to users on older iOS versions, and its founder said on November 27 that iPhones on outdated iOS are being hacked through websites.",
-          "details": "Telegram has not named a bug or campaign. Reporting linked the warning to exploit kits aimed at older iOS ranges, delivered through booby-trapped pages. The recommended fixes are iOS 27.2.1 or 26.7.3 for iPhone 11 and newer, and iOS 18.7.12 for iPhone XS, XS Max and XR.",
-          "action": "Update every iPhone to the latest iOS offered for that model today, and push the same check to family and staff devices still on older builds.",
-          "url": "https://carthageelectronics.com/november-29-2026-cve-threat-brief/",
-          "image": "https://freeamericanetwork.com/wp-content/uploads/2022/08/apple-security-issue-how-to-update-your-iphone-ipad-mac-1.jpg"
+          "summary": "Endor Labs reports that a third-party agent kit for Docker Sandboxes could win one honest credential approval, then push an update that silently exfiltrates the developer's real Anthropic, OpenAI or GitHub key - with no prompt and no log entry.",
+          "details": "CVSS 3.1 8.2 (CWE-863, incorrect authorization). Introduced in v0.43.0; credentials are stored globally by default, so one redirected key is the key every sandbox on the machine uses. Fixed in Docker Sandboxes v0.55.0, released Nov 30.",
+          "action": "Upgrade Docker Sandboxes to v0.55.0 and review credential approvals granted to third-party agent kits.",
+          "url": "https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes",
+          "image": "https://samir-derardja.welovedevs.com/_next/image?url=https%3A%2F%2Fprocess.filestackapi.com%2Foutput%3Dquality%3A80%2Fno_metadata%2Fauto_image%2Fcompress%2Fe1wA6stoRkqcCoLKHoog&w=1920&q=75"
+        },
+        {
+          "title": "cross-spawn command injection on Windows hits CVSS 9.2 (CVE-2026-137199)",
+          "severity": "Critical",
+          "summary": "Node.js library cross-spawn before 6.0.7 and 7.1.0 fails to account for the second cmd.exe parse when a batch file forwards arguments, so a crafted argument can break out of its quotes and execute arbitrary commands via npm.cmd or other shims.",
+          "details": "Published Nov 30. Affects Windows applications that pass untrusted arguments to commands routed through cmd.exe.",
+          "action": "Update cross-spawn to 6.0.7 or 7.1.0 across Node projects and audit tools that spawn batch files with user-controlled arguments.",
+          "url": "http://threatnote.com/wire/cve-2026-137199-cross-spawn-command-injection-on-windows-when-spawning-batch-files/",
+          "image": "https://us1.discourse-cdn.com/flex020/uploads/ipfs1/optimized/2X/c/ce777c4d0bdb5c8ec4ca984023f4a69c570c2984_2_1024x576.png"
         }
       ]
     },
@@ -48,28 +48,28 @@
       "title": "Breaches & Ransomware",
       "items": [
         {
-          "title": "New Balance Japan: 3.74 million records exposed in KARTE platform breach",
+          "title": "The Gentlemen claims NVIDIA Rubin and Vera chip data, opens auction (unconfirmed)",
           "severity": "High",
-          "summary": "New Balance Japan said a breach at PLAID's KARTE customer analytics platform exposed up to 3.74 million records from its official online store.",
-          "details": "Exposed fields include customer numbers, gender, dates of birth, purchased product names and about 120,000 hashed email addresses. Names, phone numbers, credit card data and passwords were not included. PLAID said the KARTE breach, which began November 13, affects 570 companies in Japan.",
-          "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-          "image": "https://a.eu.mktgcdn.com/f/100004563/_2RMuBccDC5JggDZmYWRtQT2KxHm5QHxF8nb5Yv8E5s.jpg"
+          "summary": "The Gentlemen ransomware group claims it stole confidential NVIDIA Rubin, Vera, Rubin Ultra and Bianca platform documents via a supplier breach extending into NVIDIA's network, and says it is now auctioning the dataset. NVIDIA has not confirmed any compromise of its own systems.",
+          "details": "Posts on Nov 29 referenced liquid-cooling specs, supplier qualification documents and pricing strategy material. NVIDIA's last public position (Nov 19) was that it is investigating an incident that may have affected a third-party partner. The documents have not been independently verified.",
+          "url": "https://breachnews.com/ransomware/nvidia-the-gentlemen-ransomware-leak-claim/",
+          "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2022/08/image3-8.png"
         },
         {
-          "title": "WhiteArmor ransomware claims Foxconn, demands $15 million (unverified)",
+          "title": "DireWolf claims 18 TB theft from Wolters Kluwer (unverified)",
           "severity": "High",
-          "summary": "The WhiteArmor ransomware group listed Foxconn (Hon Hai Precision Industry) on its leak site on November 29, claiming theft of HR and recruitment data and demanding $15 million in Bitcoin.",
-          "details": "Per the leak-site listing tracked by Ransomware.live, the group claims 30,120 files totalling 12 GB, including 205,512 job candidate records and 1,546 employee identities. Foxconn has not confirmed the claim and no regulator filing was reported, so treat every figure as the group's own statement.",
-          "url": "https://ransomware.live/id/Rm94eGNvbkBXaGl0ZWFybW9y",
-          "image": "https://img.manufacturing.net/files/base/indm/all/image/2017/10/mnet_108917_foxconn_workers_ap_large.png?auto=format%2Ccompress&q=70&w=700"
+          "summary": "Ransomware group DireWolf claims to have stolen about 18 TB from information-services firm Wolters Kluwer, including millions of student and teacher accounts, 17,000 Git repositories and production databases.",
+          "details": "Reported in Cyware's Nov 30 threat briefing. The claim is the group's own; treat exposed accounts and code as at risk of account takeover and follow-on leaks until Wolters Kluwer confirms or denies scope.",
+          "url": "https://www.cyware.com/resources/threat-briefings/daily-threat-briefing/cyware-daily-threat-intelligence-november-30-2026",
+          "image": "https://securitybrief.co.nz/uploads/story/2026/04/29/compatible_dark-lock-ransomware-extortion-leak-site-laptop-screens.jpg"
         },
         {
-          "title": "Qilin ransomware claims High Rise Financial LLC (unverified)",
-          "severity": "High",
-          "summary": "The Qilin ransomware group claimed High Rise Financial LLC, a US financial services firm, as a victim on November 29, via its leak site.",
-          "details": "The claim was reported through the Ransomware.live tracker. No technical details on the entry vector or encryption extent were published, and the organisation has not confirmed the incident, so the claim remains unverified.",
-          "url": "https://qpulse.quasarcybertech.com/news/9370/qilin-ransomware-group-claims-attack-on-high-rise-financial-llc",
-          "image": "https://kwamebuildinggroup.com/wp-content/uploads/2017/09/8722072304bf6ac00808f0-1.jpg"
+          "title": "Foxconn and Japanese manufacturers named in Monday leak-site flurry",
+          "severity": "Medium",
+          "summary": "On Nov 30, WhiteArmor reportedly listed Foxconn as a victim while Incransom named Koba Kensetsu and Arrows Corporation in Japan, plus US school-tech provider NeedThese and others. None of the claims has been independently confirmed as a breach.",
+          "details": "Listings carried no identified affected entity, compromised systems or stolen-data volume for Foxconn. A separate five-day Rhysida batch put multiple law firms on leak sites the same week.",
+          "url": "https://que.com/ransomwares-monday-morning-foxconn-japanese-manufacturers-and-a-dozen-law-firms-named-in-fresh-leak-site-claims/",
+          "image": "https://fed.laborinfocn3.com/content/images/2023/05/image-31.png"
         }
       ]
     },
@@ -77,37 +77,31 @@
       "title": "India",
       "items": [
         {
-          "title": "Delhi Police bust global cyber fraud and trafficking racket, 164 foreign nationals rescued",
-          "severity": "Critical",
-          "summary": "Delhi Police's Crime Branch busted an international cyber fraud network that allegedly trafficked foreign nationals into forced cyber fraud work, rescuing 164 Indonesian and Malaysian nationals.",
-          "details": "The Inter State Cell operation recovered 549 digital devices - 355 mobile phones, 168 desktop computers and 26 laptops - plus 53 SIM cards and 174 passports. Police say fake investment and trading platforms, including apps named Zenttrix and Quantvoro, were used to cheat victims, with fictitious female profiles used for approaches. One Malaysian national was arrested; two Indian handlers were identified. A case was registered on November 26.",
-          "url": "https://sundayguardianlive.com/news/delhi-police-busts-global-cyber-fraud-and-trafficking-racket-329334/amp/",
-          "image": "https://vocaltv.in/static/c1e/client/111914/migrated_original/eb33e91cfbbca1ba0ba7d265646c3071.jpg"
-        },
-        {
-          "title": "Haryana panchayat heist update: arrests reach 15 in Rs 100 crore fraud",
-          "severity": "Critical",
-          "summary": "The Haryana panchayat cyber fraud investigation has widened, with 15 people now arrested over a loss of more than Rs 100 crore from the Development and Panchayats Department.",
-          "details": "Police put the fraud at 1,827 transactions across 523 bank accounts, with Rs 26 crore put on hold. About 70 personnel including cybercrime specialists are on the probe, CERT-In's help has been sought to establish how the breach happened, and investigators are examining possible lapses in the banking and payment software. The arrested accused are from Haryana, Rajasthan and Bihar. This updates earlier reporting that put arrests at eight.",
-          "url": "https://sundayguardianlive.com/news/top-5/haryana-panchayat-department-loses-over-rs-100-crore-in-cyber-fraud-329211/",
-          "image": "https://ulbharyana.gov.in/Website/Rajound/SLIDER/68895381-ad1e-460c-ad50-529db47cbd41.jpg"
-        },
-        {
-          "title": "Hyderabad student loses Rs 3.51 lakh in fake CBI digital-arrest scam",
+          "title": "Evil Markhors claims 10 GB Rajya Sabha leak; Assam Rifles and GAIL also named (unverified)",
           "severity": "High",
-          "summary": "A 22-year-old Hyderabad student lost Rs 3.51 lakh after callers posing as CBI officers threatened her with arrest over a fabricated complaint, in a case reported November 29.",
-          "details": "Cyberabad Police say the fraudsters kept her frightened over several days and persuaded her to make 41 separate payments between November 23 and 26. The case was registered through the National Cybercrime Reporting Portal. No arrests or recovery have been confirmed. Telangana figures reported earlier this month put digital-arrest losses in the state at about Rs 50 crore between January and October 2026.",
-          "action": "There is no process called digital arrest in India, and police do not demand payment by phone or WhatsApp to cancel a case. End such calls and report them on 1930 or cybercrime.gov.in.",
-          "url": "https://the420.in/hyderabad-student-loses-lakhs-after-fake-cbi-officer-threatens-arrest/",
-          "image": "https://images.tv9telugu.com/wp-content/uploads/2026/02/online-fraud-warning.jpg"
+          "summary": "Hacktivist group Evil Markhors claims it leaked about 10 GB of Rajya Sabha data - MPs' attendance receipts, CGHS health card scans and committee papers - plus Assam Rifles personnel records and a GAIL Gas employee directory with 6,000+ vendor entries carrying PAN/GST details.",
+          "details": "Flagged Nov 30 by DailyDarkWeb on X and reported by NewsBytes, Mathrubhumi and Times Now. None of the three organisations has confirmed a breach, and analysts note the group has a record of loud claims and some data may be old or from exposed portals.",
+          "action": "Treat as an unverified claim: watch for targeted phishing of MPs, personnel and vendors, and wait for official confirmation before treating the datasets as genuine.",
+          "url": "https://www.newsbytesapp.com/news/science/hacker-group-leaks-alleged-rajya-sabha-database-online/story",
+          "image": "https://bodhiwire.com/wp-content/uploads/1786686482002.png"
         },
         {
-          "title": "Faridabad: three mule-account holders held in two cyber fraud cases",
-          "severity": "Medium",
-          "summary": "Faridabad Police arrested three suspected mule-account holders in two cyber fraud cases involving losses of Rs 1.32 lakh, reported November 29.",
-          "details": "The NIT Cyber Crime Police Station cases involve a Rs 56,000 loss through a suspicious link and a separate Rs 76,000 fraud. The arrests follow a wider Faridabad drive between November 21 and 27 in which police reported arresting 46 cybercrime suspects across 15 cases.",
-          "url": "https://the420.in/three-arrested-as-police-track-stolen-money-through-bank-accounts/",
-          "image": "https://vocaltv.in/static/c1e/client/111914/migrated_original/4f299d36d2b37fd4c6cb7da54c800d8e.jpeg"
+          "title": "Rhysida affiliate uses AI coding agent OpenCode in intrusions hitting India",
+          "severity": "High",
+          "summary": "Cyware's Nov 30 briefing ties a Rhysida ransomware affiliate to a wave of intrusions across the US, Europe, India, Brazil and Indonesia, using the OpenCode AI coding agent to keep attack sessions running, with education and healthcare organisations targeted for double extortion.",
+          "details": "Per CloudSEK reporting cited by Cyware, initial access commonly comes via leaked VPN credentials, default passwords and exploitation of Metabase (CVE-2026-72898), with infrastructure split across exposure, payload hosting, C2 and exfiltration nodes.",
+          "action": "Rotate and MFA-protect VPN credentials, kill default passwords on edge services, and patch Metabase instances.",
+          "url": "https://www.cyware.com/resources/threat-briefings/daily-threat-briefing/cyware-daily-threat-intelligence-november-30-2026",
+          "image": "https://securitybrief.co.nz/uploads/story/2026/04/29/compatible_dark-lock-ransomware-extortion-leak-site-laptop-screens.jpg"
+        },
+        {
+          "title": "CERT-In critical payment-workflow advisory CIAD-2026-0062 updated Nov 30",
+          "severity": "High",
+          "summary": "CERT-In's critical advisory on abuse of business payment workflows - attackers change beneficiary and approval records so legitimate payment runs pay them - was updated on Nov 30. It covers service providers handling government-linked and vendor payouts, not just banks.",
+          "details": "First issued Nov 20. CERT-In has not named affected organisations or amounts. The advisory also describes AI-driven agentic offensive frameworks used for automated recon and exploit preparation against Indian enterprises, government and academia.",
+          "action": "Map every account that can change beneficiaries or approvals, reconcile payment instructions against records the provider cannot alter, and report incidents to CERT-In within six hours.",
+          "url": "https://affixcenter.com/blog/cert-in-payment-workflow-fraud-advisory-november-2026",
+          "image": "https://www.raadworld.com/wp-content/uploads/2026/04/RBI-UPI-Delay-Rule-2026.jpg.webp"
         }
       ]
     }

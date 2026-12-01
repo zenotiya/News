@@ -1,7 +1,14 @@
 {
-  "updated": "2026-11-30",
-  "count": 60,
+  "updated": "2026-12-01",
+  "count": 61,
   "items": [
+    {
+      "date": "2026-12-01",
+      "topic": "AI/ML security",
+      "title": "Weight-space backdoors (TrojanMaxxing)",
+      "what": "training-free backdooring of vision-language models by directly editing weights - no poisoned training data, no retraining run to audit; a trojaned model file passes normal evals and fires only on a trigger input, turning model hubs and fine-tune marketplaces into a supply-chain vector like trojaned binaries;",
+      "takeaway": "in AI assessments treat model weights as executables - require signed artifacts / weight hashes from a trusted source, diff weights against the upstream base model, and run trigger-hunting evals before a client deploys a third-party fine-tune"
+    },
     {
       "date": "2026-11-30",
       "topic": "Bug bounty techniques",

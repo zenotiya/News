@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-01",
+  "title": "Morning Cybersecurity Digest",
+  "subtitle": "Tuesday, December 1 - a critical CODESYS flaw for OT, a USB-triggered Linux root exploit, and an unverified leak claim hitting Parliament.",
+  "sections": [
+    {
+      "title": "Act on Today",
+      "items": [
+        {
+          "title": "CODESYS Control: unauthenticated RCE at CVSS 9.8 (CVE-2026-127148)",
+          "severity": "Critical",
+          "summary": "CERT@VDE advisory VDE-2026-169 and CODESYS Security Advisory 2026-17 (both Nov 30) disclose an out-of-bounds write in the CmpChannelMgr components of CODESYS Control that lets an unauthenticated remote attacker execute arbitrary code via a crafted online-service packet.",
+          "details": "Rated CVSS 3.1 9.8 (CVSS 4.0 9.3). The same advisory carries four further flaws, including CVE-2026-127149 (7.1, insufficient authorization in CmpRedundancy) and CVE-2026-127147 (6.5, integer underflow DoS).",
+          "action": "Inventory CODESYS Control runtimes, apply the fixed versions in Advisory 2026-17, and restrict network access to PLC online services until patched.",
+          "url": "https://www.valitron.se/lang/en/news/2026-11-30-codesys-control-cve-2026-127148-unauthenticated-remote-code-execution/",
+          "image": "https://images.yybcdn.com/sites/99500/99530/1781647234925629349303836672.jpg@!jw600"
+        },
+        {
+          "title": "Linux kernel 'usb2shell': one-byte overwrite to root via malicious USB (CVE-2026-98232)",
+          "severity": "Critical",
+          "summary": "A missing input validation bug in the kernel's scsi_cdl_enable() lets a malicious USB device write a single byte at a chosen stack offset, breaking KASLR and enabling a full exploit chain to root-level command execution, demonstrated by Drivesec on stock Debian.",
+          "details": "Affects Linux systems with physically accessible USB ports - kiosks, point-of-sale terminals, EV chargers, car infotainment and in-flight entertainment are named as exposed classes. Android kernels 6.6+ carry compiler bounds checks that blocked the tested builds.",
+          "action": "Apply the upstream fix (commit 3d676e458fe0) or vendor backports, and treat unattended public USB ports on Linux endpoints as a physical attack surface.",
+          "url": "https://6ic.com/news/linux-kernel-usb2shell-vulnerability-exposes-root-access-via-malicious-usb-thousands-of-d",
+          "image": "https://infocity.tech/wp-content/uploads/2017/07/USB.jpg"
+        },
+        {
+          "title": "Docker Sandboxes flaw lets malicious agent kits steal API keys (CVE-2026-136998)",
+          "severity": "High",
+          "summary": "Endor Labs reports that a third-party agent kit for Docker Sandboxes could win one honest credential approval, then push an update that silently exfiltrates the developer's real Anthropic, OpenAI or GitHub key - with no prompt and no log entry.",
+          "details": "CVSS 3.1 8.2 (CWE-863, incorrect authorization). Introduced in v0.43.0; credentials are stored globally by default, so one redirected key is the key every sandbox on the machine uses. Fixed in Docker Sandboxes v0.55.0, released Nov 30.",
+          "action": "Upgrade Docker Sandboxes to v0.55.0 and review credential approvals granted to third-party agent kits.",
+          "url": "https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes",
+          "image": "https://samir-derardja.welovedevs.com/_next/image?url=https%3A%2F%2Fprocess.filestackapi.com%2Foutput%3Dquality%3A80%2Fno_metadata%2Fauto_image%2Fcompress%2Fe1wA6stoRkqcCoLKHoog&w=1920&q=75"
+        },
+        {
+          "title": "cross-spawn command injection on Windows hits CVSS 9.2 (CVE-2026-137199)",
+          "severity": "Critical",
+          "summary": "Node.js library cross-spawn before 6.0.7 and 7.1.0 fails to account for the second cmd.exe parse when a batch file forwards arguments, so a crafted argument can break out of its quotes and execute arbitrary commands via npm.cmd or other shims.",
+          "details": "Published Nov 30. Affects Windows applications that pass untrusted arguments to commands routed through cmd.exe.",
+          "action": "Update cross-spawn to 6.0.7 or 7.1.0 across Node projects and audit tools that spawn batch files with user-controlled arguments.",
+          "url": "http://threatnote.com/wire/cve-2026-137199-cross-spawn-command-injection-on-windows-when-spawning-batch-files/",
+          "image": "https://us1.discourse-cdn.com/flex020/uploads/ipfs1/optimized/2X/c/ce777c4d0bdb5c8ec4ca984023f4a69c570c2984_2_1024x576.png"
+        }
+      ]
+    },
+    {
+      "title": "Breaches & Ransomware",
+      "items": [
+        {
+          "title": "The Gentlemen claims NVIDIA Rubin and Vera chip data, opens auction (unconfirmed)",
+          "severity": "High",
+          "summary": "The Gentlemen ransomware group claims it stole confidential NVIDIA Rubin, Vera, Rubin Ultra and Bianca platform documents via a supplier breach extending into NVIDIA's network, and says it is now auctioning the dataset. NVIDIA has not confirmed any compromise of its own systems.",
+          "details": "Posts on Nov 29 referenced liquid-cooling specs, supplier qualification documents and pricing strategy material. NVIDIA's last public position (Nov 19) was that it is investigating an incident that may have affected a third-party partner. The documents have not been independently verified.",
+          "url": "https://breachnews.com/ransomware/nvidia-the-gentlemen-ransomware-leak-claim/",
+          "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2022/08/image3-8.png"
+        },
+        {
+          "title": "DireWolf claims 18 TB theft from Wolters Kluwer (unverified)",
+          "severity": "High",
+          "summary": "Ransomware group DireWolf claims to have stolen about 18 TB from information-services firm Wolters Kluwer, including millions of student and teacher accounts, 17,000 Git repositories and production databases.",
+          "details": "Reported in Cyware's Nov 30 threat briefing. The claim is the group's own; treat exposed accounts and code as at risk of account takeover and follow-on leaks until Wolters Kluwer confirms or denies scope.",
+          "url": "https://www.cyware.com/resources/threat-briefings/daily-threat-briefing/cyware-daily-threat-intelligence-november-30-2026",
+          "image": "https://securitybrief.co.nz/uploads/story/2026/04/29/compatible_dark-lock-ransomware-extortion-leak-site-laptop-screens.jpg"
+        },
+        {
+          "title": "Foxconn and Japanese manufacturers named in Monday leak-site flurry",
+          "severity": "Medium",
+          "summary": "On Nov 30, WhiteArmor reportedly listed Foxconn as a victim while Incransom named Koba Kensetsu and Arrows Corporation in Japan, plus US school-tech provider NeedThese and others. None of the claims has been independently confirmed as a breach.",
+          "details": "Listings carried no identified affected entity, compromised systems or stolen-data volume for Foxconn. A separate five-day Rhysida batch put multiple law firms on leak sites the same week.",
+          "url": "https://que.com/ransomwares-monday-morning-foxconn-japanese-manufacturers-and-a-dozen-law-firms-named-in-fresh-leak-site-claims/",
+          "image": "https://fed.laborinfocn3.com/content/images/2023/05/image-31.png"
+        }
+      ]
+    },
+    {
+      "title": "India",
+      "items": [
+        {
+          "title": "Evil Markhors claims 10 GB Rajya Sabha leak; Assam Rifles and GAIL also named (unverified)",
+          "severity": "High",
+          "summary": "Hacktivist group Evil Markhors claims it leaked about 10 GB of Rajya Sabha data - MPs' attendance receipts, CGHS health card scans and committee papers - plus Assam Rifles personnel records and a GAIL Gas employee directory with 6,000+ vendor entries carrying PAN/GST details.",
+          "details": "Flagged Nov 30 by DailyDarkWeb on X and reported by NewsBytes, Mathrubhumi and Times Now. None of the three organisations has confirmed a breach, and analysts note the group has a record of loud claims and some data may be old or from exposed portals.",
+          "action": "Treat as an unverified claim: watch for targeted phishing of MPs, personnel and vendors, and wait for official confirmation before treating the datasets as genuine.",
+          "url": "https://www.newsbytesapp.com/news/science/hacker-group-leaks-alleged-rajya-sabha-database-online/story",
+          "image": "https://bodhiwire.com/wp-content/uploads/1786686482002.png"
+        },
+        {
+          "title": "Rhysida affiliate uses AI coding agent OpenCode in intrusions hitting India",
+          "severity": "High",
+          "summary": "Cyware's Nov 30 briefing ties a Rhysida ransomware affiliate to a wave of intrusions across the US, Europe, India, Brazil and Indonesia, using the OpenCode AI coding agent to keep attack sessions running, with education and healthcare organisations targeted for double extortion.",
+          "details": "Per CloudSEK reporting cited by Cyware, initial access commonly comes via leaked VPN credentials, default passwords and exploitation of Metabase (CVE-2026-72898), with infrastructure split across exposure, payload hosting, C2 and exfiltration nodes.",
+          "action": "Rotate and MFA-protect VPN credentials, kill default passwords on edge services, and patch Metabase instances.",
+          "url": "https://www.cyware.com/resources/threat-briefings/daily-threat-briefing/cyware-daily-threat-intelligence-november-30-2026",
+          "image": "https://securitybrief.co.nz/uploads/story/2026/04/29/compatible_dark-lock-ransomware-extortion-leak-site-laptop-screens.jpg"
+        },
+        {
+          "title": "CERT-In critical payment-workflow advisory CIAD-2026-0062 updated Nov 30",
+          "severity": "High",
+          "summary": "CERT-In's critical advisory on abuse of business payment workflows - attackers change beneficiary and approval records so legitimate payment runs pay them - was updated on Nov 30. It covers service providers handling government-linked and vendor payouts, not just banks.",
+          "details": "First issued Nov 20. CERT-In has not named affected organisations or amounts. The advisory also describes AI-driven agentic offensive frameworks used for automated recon and exploit preparation against Indian enterprises, government and academia.",
+          "action": "Map every account that can change beneficiaries or approvals, reconcile payment instructions against records the provider cannot alter, and report incidents to CERT-In within six hours.",
+          "url": "https://affixcenter.com/blog/cert-in-payment-workflow-fraud-advisory-november-2026",
+          "image": "https://www.raadworld.com/wp-content/uploads/2026/04/RBI-UPI-Delay-Rule-2026.jpg.webp"
+        }
+      ]
+    }
+  ]
+}
