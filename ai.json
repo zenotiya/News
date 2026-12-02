@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "items": [
     {
-      "name": "Step 5",
-      "summary": "StepFun released Step 5 on November 30, its new flagship model for agentic work such as coding, research and long reports, available through the StepFun API, OpenRouter and Vercel AI Gateway. It completes complex tasks with fewer tokens than Step 5 Preview and adds video input alongside text and images.",
-      "url": "https://vercel.com/changelog/step-5-now-available-on-ai-gateway",
-      "image": "https://f1.econotimes.com/article-media/articles/9616cdcee5aa65726161d0e3a2dbc1a90ac31ce6e923dd96d4092dd57215df81.webp",
-      "plain": "An AI assistant built for long, multi-step work like coding and research, helping teams finish complex tasks more efficiently."
+      "name": "Amazon Ergo",
+      "summary": "Amazon introduced Ergo at re:Invent on December 1, its first fully open-weights frontier model, built for software engineering and long-running enterprise agent work. It is live on Amazon Bedrock and in Kiro, with weights on Hugging Face that organisations can run, fine-tune and build into commercial products.",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "image": "https://assets.aboutamazon.com/dims4/default/2949f79/2147483647/strip/true/crop/2000x1000+0+63/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F06%2F6f%2Ff4da98dd4557afc36ebf304929a7%2Fergo-hyphen.jpg",
+      "plain": "An open AI model for coding and multi-step office work that businesses can run and adapt on their own systems, keeping control of their data."
     },
     {
-      "name": "Olmicro",
-      "summary": "Ai2 released Olmicro on November 30, five fully open base models from 275M to 2.7B parameters with training data, code and 1,707 intermediate checkpoints published. The suite is aimed at researchers who want to study and adapt modern models on modest hardware.",
-      "url": "https://techplugged.com/ai2-olmicro-small-open-hybrid-models/",
-      "image": "https://alphasignal.ai/api/news/preview/ai2-s-olmicro-doubles-math-accuracy-with-1-707-open-training-checkpoints/v2/card.jpg",
-      "plain": "A set of small, fully open AI models that companies and researchers can study, adapt and run on their own modest hardware."
+      "name": "NVIDIA Nemotron 4",
+      "summary": "NVIDIA announced the Nemotron 4 open model family at GTC Washington on December 1, built for long-running coding and knowledge-work agents. Nemotron 4 Super debuts first in early 2027, followed by Ultra and Lightning, with the compact Nemotron 3.5 Decision model due in mid-December.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412678/0/en/nvidia-open-models-advance-frontier-for-enterprises-and-industries.html",
+      "image": "https://ml.globenewswire.com/media/YTc2MmUzOTgtYzBiZi00NWI4LWEzNTYtOTRlNmE3ZWU4NzAxLTEwMTg0ODUtMjAyNi0xMi0wMS1lbg==/tiny/NVIDIA-CORPORATION.png",
+      "plain": "A coming family of open AI models for long-running coding and knowledge-work assistants that companies can adapt with their own data."
     },
     {
-      "name": "Mistral Multimodal Embed (Clipstral)",
-      "summary": "Mistral AI released Mistral Multimodal Embed, also called Clipstral, on November 30, an open-weight model that places images, short videos and multilingual text in one shared space. Weights and inference code are on Hugging Face under Apache 2.0.",
-      "url": "https://www.testingcatalog.com/mistral-releases-clipstral-open-multimodal-embedding-model/",
-      "image": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/11/banner-35.webp",
-      "plain": "An AI search tool that lets staff find photos and videos in company archives by describing them in plain words."
+      "name": "CellGemma",
+      "summary": "Google DeepMind released CellGemma on December 1, an open foundation model that predicts how human cells respond to candidate treatments. Released under Apache 2.0 and small enough to run on a single workstation GPU, it already helped researchers find drugs that made resistant thyroid cancer cells vulnerable to CAR T therapy in lab tests.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
+      "plain": "An open AI tool that helps drug researchers test treatment ideas on a computer first, so promising cancer therapies reach the lab bench faster."
     },
     {
-      "name": "Granite Docling V2",
-      "summary": "IBM released Granite Docling V2 on November 30 in 500M and 2B sizes, alongside Granite Vision 5.0 and Granite Embedding Vision R2, all open under Apache 2.0. The models convert document pages into structured records, extract data from charts and forms, and make pages searchable for agents.",
-      "url": "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work",
-      "image": "https://research.ibm.com/_next/image?url=https%3A%2F%2Fresearch-website-prod-cms-uploads.s3.us.cloud-object-storage.appdomain.cloud%2F1_d9c759d10a.jpg&w=1200&q=75",
-      "plain": "AI tools that turn scanned documents and PDFs into clean, searchable data that staff and agents can actually work with."
+      "name": "Voxtral Transcribe 3",
+      "summary": "Mistral published the technical deep dive for Voxtral Transcribe 3 and Voxtral Transcribe Realtime 3 on December 1, its speech recognition family with support expanded to 53 languages. The models add stronger speaker diarization and context biasing for domain-specific vocabulary in production transcription.",
+      "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+      "image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+      "plain": "AI transcription for meetings and calls in many languages that can tell speakers apart and learn a company's own terms, turning audio into usable records."
     },
     {
-      "name": "ERNIE 5.5 Flash Preview",
-      "summary": "Baidu published the open weights of ERNIE 5.5 Flash Preview on Hugging Face under Apache 2.0 in late November, after launching it on its Qianfan API. The preview model is aimed at coding, knowledge work and long agent runs, and Baidu notes post-training is still ongoing.",
-      "url": "https://hokai.io/hub/models/ernie-5.5-flash-preview",
-      "image": "https://hokai.io/og.png",
-      "plain": "A downloadable AI model for coding and knowledge work that businesses can run on their own systems instead of renting access."
+      "name": "NVIDIA CodonFM 5B",
+      "summary": "NVIDIA expanded CodonFM to 5B as part of its December 1 open model release, an open BioNeMo model developed with the Arc Institute for RNA research. The larger model is aimed at uncovering hidden genetic drivers of disease and supporting precision medicine work such as CAR-T and antibody design.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412678/0/en/nvidia-open-models-advance-frontier-for-enterprises-and-industries.html",
+      "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2025/10/rna-analysis-design-660x370.png",
+      "plain": "An open AI model that helps life-science teams study RNA and design new therapies, speeding up early drug discovery work."
     }
   ]
 }

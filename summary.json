@@ -2,40 +2,40 @@
   "date": "2026-12-02",
   "news_count": 9,
   "cve_count": 5,
-  "worst_cvss": 9.8,
+  "worst_cvss": 10.0,
   "priorities": [
     {
-      "id": "CVE-2026-127148",
-      "cvss": 9.8,
-      "summary": "An out-of-bounds write in the CmpChannelMgr components of CODESYS Control, from improper length checking of online service packets, lets an unauthenticated remote attacker execute arbitrary code. CERT@VDE advisory VDE-2026-169 and CODESYS Advisory 2026-17 were published November 30.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127148",
-      "plain": "Attackers can take over CODESYS industrial controllers over the network without logging in - update and segment them now.",
-      "product": "CODESYS Control",
-      "versions": "3.0.0.0-<3.5.22.50 · 3.5.0.0-<4.24.0.0"
+      "id": "CVE-2026-138424",
+      "cvss": 10.0,
+      "summary": "A missing authentication flaw in the Web Management Interface of the TOTOLINK N350RT (cstecgi.cgi, via the action argument) can be exploited remotely without credentials, and a public exploit has been disclosed. No patched firmware was listed when the CVE was published on November 30.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138424",
+      "plain": "Attackers can get into these home routers over the internet without a password - take the management page offline and watch for a firmware fix.",
+      "product": "TOTOLINK N350RT",
+      "versions": "9.3.5u.6466 · 9.3.5u.6468"
     },
     {
-      "id": "CVE-2026-125812",
-      "cvss": 9.8,
-      "summary": "A path traversal flaw in the WP Rocket WordPress plugin lets an unauthenticated attacker write and execute malicious PHP code when LazyLoad for CSS background images or Host Fonts Locally is enabled. Patchstack recorded exploitation attempts from November 25; the fix is 3.24.2.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125812",
-      "plain": "Attackers can run their own code on WordPress sites using WP Rocket without logging in - update the plugin now.",
-      "product": "WP Rocket",
-      "versions": "3.15-3.24.1"
+      "id": "CVE-2026-140094",
+      "cvss": 9.9,
+      "summary": "Incomplete authorization checks in openshift-apiserver's TemplateInstance mechanism let an authenticated attacker with standard template creation permissions specify arbitrary group memberships. Because openshift-controller-manager trusts those groups, the attacker can gain elevated rights and potentially full administrative control of the cluster; published December 1.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140094",
+      "plain": "A low-level user account on OpenShift can claim admin rights and take over the whole cluster - apply the Red Hat fix now.",
+      "product": "Red Hat OpenShift Container Platform 4 / Red Hat OpenShift Container Platform 5",
+      "versions": null
     },
     {
-      "id": "CVE-2026-76466",
+      "id": "CVE-2026-129107",
       "cvss": 9.8,
-      "summary": "A vulnerability in the database service of Cisco Expressway Series, due to hard-coded credentials, lets an unauthenticated remote attacker execute operating system commands as root on clustered devices. CISA added it to the KEV catalog on November 20; X15.5.20 fixes it.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76466",
-      "plain": "Attackers can gain full control of clustered Cisco Expressway gateways without logging in - upgrade them urgently.",
-      "product": "Cisco Expressway Series",
-      "versions": "X15.5.3 and earlier · X14 and earlier"
+      "summary": "The firmware of the SevenExcellence pH meter line contains a hard-coded remote user account, and an unauthenticated remote attacker can obtain those credentials from exported device data to gain administrative access. CERT@VDE advisory VDE-2026-172 was published December 1; firmware 4.3.7 mitigates by not enabling the account by default in Standalone mode.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129107",
+      "plain": "Attackers can pull a built-in password from these lab meters and log in as admin - update the firmware and keep them off open networks.",
+      "product": "SevenExcellence pH meter line",
+      "versions": "2.2.1-4.3.7"
     }
   ],
   "model": {
-    "name": "Step 5",
-    "summary": "StepFun released Step 5 on November 30, its new flagship model for agentic work such as coding, research and long reports, available through the StepFun API, OpenRouter and Vercel AI Gateway. It completes complex tasks with fewer tokens than Step 5 Preview and adds video input alongside text and images.",
-    "url": "https://vercel.com/changelog/step-5-now-available-on-ai-gateway",
-    "plain": "An AI assistant built for long, multi-step work like coding and research, helping teams finish complex tasks more efficiently."
+    "name": "Amazon Ergo",
+    "summary": "Amazon introduced Ergo at re:Invent on December 1, its first fully open-weights frontier model, built for software engineering and long-running enterprise agent work. It is live on Amazon Bedrock and in Kiro, with weights on Hugging Face that organisations can run, fine-tune and build into commercial products.",
+    "url": "https://www.aboutamazon.com/amazon-ergo",
+    "plain": "An open AI model for coding and multi-step office work that businesses can run and adapt on their own systems, keeping control of their data."
   }
 }

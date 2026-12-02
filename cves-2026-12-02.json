@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-02",
+  "items": [
+    {
+      "id": "CVE-2026-138424",
+      "summary": "A missing authentication flaw in the Web Management Interface of the TOTOLINK N350RT (cstecgi.cgi, via the action argument) can be exploited remotely without credentials, and a public exploit has been disclosed. No patched firmware was listed when the CVE was published on November 30.",
+      "cvss": 10.0,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138424",
+      "plain": "Attackers can get into these home routers over the internet without a password - take the management page offline and watch for a firmware fix.",
+      "product": "TOTOLINK N350RT",
+      "versions": "9.3.5u.6466 · 9.3.5u.6468"
+    },
+    {
+      "id": "CVE-2026-140094",
+      "summary": "Incomplete authorization checks in openshift-apiserver's TemplateInstance mechanism let an authenticated attacker with standard template creation permissions specify arbitrary group memberships. Because openshift-controller-manager trusts those groups, the attacker can gain elevated rights and potentially full administrative control of the cluster; published December 1.",
+      "cvss": 9.9,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140094",
+      "plain": "A low-level user account on OpenShift can claim admin rights and take over the whole cluster - apply the Red Hat fix now.",
+      "product": "Red Hat OpenShift Container Platform 4 / Red Hat OpenShift Container Platform 5"
+    },
+    {
+      "id": "CVE-2026-129107",
+      "summary": "The firmware of the SevenExcellence pH meter line contains a hard-coded remote user account, and an unauthenticated remote attacker can obtain those credentials from exported device data to gain administrative access. CERT@VDE advisory VDE-2026-172 was published December 1; firmware 4.3.7 mitigates by not enabling the account by default in Standalone mode.",
+      "cvss": 9.8,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129107",
+      "plain": "Attackers can pull a built-in password from these lab meters and log in as admin - update the firmware and keep them off open networks.",
+      "product": "SevenExcellence pH meter line",
+      "versions": "2.2.1-4.3.7"
+    },
+    {
+      "id": "CVE-2026-108044",
+      "summary": "An unauthenticated remote attacker can use the routing service of the Weidmueller u-link VPN-Client, which runs with elevated privileges, to modify the Windows routing table because route validation is ineffective, allowing redirection of network traffic. Published December 1 in CERT@VDE advisory VDE-2026-120; fixed in 3.0.31.",
+      "cvss": 9.8,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108044",
+      "plain": "Attackers can silently redirect a Windows PC's network traffic through this VPN client without logging in - update it now.",
+      "product": "u-link VPN-Client",
+      "versions": "3.0.0-<3.0.31"
+    },
+    {
+      "id": "CVE-2026-61500",
+      "summary": "Rejetto HFS derives its session-cookie signing key from a weak Math.random() generator and leaks generator outputs at login, letting an unauthenticated attacker recover the key, forge an admin session and run code via server_code. CISA added it to KEV on November 30 with a December 3 federal deadline; fixed in 3.2.1.",
+      "cvss": 9.3,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
+      "plain": "Attackers are actively breaking into these file servers by forging an admin login - update or take them offline today.",
+      "product": "Rejetto HTTP File Server (HFS)",
+      "versions": "3.0.0-3.2.0"
+    }
+  ]
+}
