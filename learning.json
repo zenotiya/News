@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-01",
-  "count": 61,
+  "updated": "2026-12-02",
+  "count": 62,
   "items": [
+    {
+      "date": "2026-12-02",
+      "topic": "Web application security",
+      "title": "React Server Components Flight protocol insecure deserialization (React2Shell, CVE-2025-55",
+      "what": "React Server Components Flight protocol insecure deserialization (React2Shell, CVE-2025-55182): the RSC Flight protocol deserializes client-supplied payloads into server-side objects before auth, so a crafted request reaches code execution in the Node process - patching alone is insufficient after exposure because env secrets and SSH persistence survive; assessment",
+      "takeaway": "inventory RSC/Next.js App Router use, test Flight endpoints unauthenticated in scope, and treat any internet exposure during the window as credential compromise requiring rotation"
+    },
     {
       "date": "2026-12-01",
       "topic": "AI/ML security",
