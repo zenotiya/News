@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-02",
-  "count": 62,
+  "updated": "2026-12-03",
+  "count": 63,
   "items": [
+    {
+      "date": "2026-12-03",
+      "topic": "Hardware & firmware security",
+      "title": "ARM Memory Tagging Extension (MTE) in production",
+      "what": "probabilistic hardware memory safety - 4-bit tags on 16-byte granules turn heap use-after-free/overflow into tag-mismatch faults in synchronous mode on Pixel and ARM cloud silicon; bypass is probabilistic (1/16 per guessed tag) not absolute, and asymmetric/asynchronous modes trade precision for performance;",
+      "takeaway": "in mobile/cloud ARM assessments check whether MTE is actually enabled in sync mode (not just present in silicon), because most deployments ship async for speed and lose the precise crash/report that makes it a detection signal"
+    },
     {
       "date": "2026-12-02",
       "topic": "Web application security",

@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-03",
+  "sections": [
+    {
+      "items": [
+        {
+          "action": "Upgrade COP to 2.5.8.13 and restrict CLI and web management interfaces to a dedicated management VLAN or firewall-controlled segment.",
+          "details": "The bulletin HPESBNW05189 covers 21 CVEs in total, including privilege escalation (CVE-2026-137287, 9.9) and insecure deserialization (CVE-2026-137289, 9.8). Affected versions are 2.5.8.12 and below; HPE says it is not aware of exploitation in the wild.",
+          "image": "https://assets.ext.hpe.com/is/image/hpedam/s00013655?$zoom$#.png",
+          "severity": "Critical",
+          "summary": "HPE shipped fixes for CVE-2026-137285 and CVE-2026-137286, both CVSS 10.0 hard-coded credentials in Networking Central On-Premises (COP) that could let an unauthenticated attacker gain full admin control over SSH or read and modify sensitive data.",
+          "title": "HPE patches two 10.0 hard-coded credential flaws in Networking Central On-Premises",
+          "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html"
+        },
+        {
+          "action": "Upgrade HFS to 3.2.1 or later today, or take exposed instances offline, and hunt for forged admin sessions.",
+          "details": "GreyNoise reported a campaign in which an actor it tracks as GT13 compromised an HFS server using this flaw and used it as a relay to target Check Point Security Management servers. Affected versions are 3.0.0 to 3.2.0; fixed in 3.2.1.",
+          "image": "https://servicta.com/assets/images/insights/rejetto-hfs-active-scans-rce-flaw.jpg?v=f2bf2e399f2e93a5",
+          "severity": "Critical",
+          "summary": "CISA added Rejetto HFS CVE-2026-61500 (CVSS v4 9.3) to KEV citing active exploitation; an unauthenticated attacker can recover the session-cookie signing key, forge an admin session and execute code via server_code. The federal remediation deadline is December 3.",
+          "title": "Rejetto HFS flaw CVE-2026-61500: federal KEV deadline is today",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
+        },
+        {
+          "action": "Upgrade Django to 5.2.20, 6.0.11 or 6.1.4 and validate untrusted raster input assigned to RasterField.",
+          "details": "CVE-2026-124827 affects GeoDjango's RasterField on the PostGIS backend in Django before 5.2.20, 6.0.11 and 6.1.4. No in-the-wild exploitation was reported for either flaw at disclosure.",
+          "image": "https://smtp.valentinog.com/blog/pycharm-uvicorn/pycharm-debugger-django.png",
+          "severity": "High",
+          "summary": "Django 6.1.4, 6.0.11 and 5.2.20, released December 2, fix CVE-2026-124827 - a GeoDjango RasterField file-write that can lead to remote code execution - and CVE-2026-132092, a SQL injection in range and in lookups, among seven issues.",
+          "title": "Django security release fixes Django4Shell file-write and SQL injection",
+          "url": "https://orca.security/resources/research/django4shell-cve-2026-124827-critical-geodjango-rasterfield-flaw-enables-remote-code-execution/"
+        }
+      ],
+      "title": "Act on Today"
+    },
+    {
+      "items": [
+        {
+          "action": "Suppliers and partners should watch for phishing using alleged Foxconn HR, supplier and factory data and verify any changed payment details out of band.",
+          "details": "WhiteArmor claimed 30,120 files including recruitment and employee records, Chinese national ID numbers, supplier details and factory records - volumes and categories Foxconn did not confirm. Foxconn said operations and finances were not materially affected and the affected servers were secured and patched.",
+          "image": "https://img.manufacturing.net/files/base/indm/all/image/2017/10/mnet_108917_foxconn_workers_ap_large.png?auto=format%2Ccompress&q=70&w=700",
+          "severity": "Critical",
+          "summary": "Hon Hai (Foxconn) confirmed on December 2 that certain group systems were compromised and company-related data appeared on the dark web, after WhiteArmor claimed 55 GB stolen and demanded $15 million in Bitcoin. No encryption of host systems was detected.",
+          "title": "Foxconn confirms breach after WhiteArmor $15 million extortion claim",
+          "url": "https://www.scworld.com/brief/foxconn-confirms-security-breach-following-data-theft-claims"
+        },
+        {
+          "action": "Patients should treat Redwire and follow-on phishing emails as hostile, avoid links in them, and go directly to LifeStance channels.",
+          "details": "TechCrunch reported the claim covers 2.1 million people; Have I Been Pwned listed 1.7 million unique email addresses with names, phone numbers, healthcare providers, insurance carriers and appointment dates. LifeStance said it had no indication of data extraction from its own systems and its review is ongoing - treat the scale figures as attacker claims.",
+          "image": "https://getsavi.co.uk/wp-content/uploads/2026/10/Elliot-blog-2.png",
+          "severity": "High",
+          "summary": "LifeStance Health confirmed a breach via a third-party marketing vendor after the Redwire group mass-emailed patients claiming theft of personal data. The company said names, phone numbers and email addresses were accessed, and that SSNs, insurance, financial data and electronic health records were not affected.",
+          "title": "LifeStance Health breach: Redwire claims 2.1 million people, emails patients directly",
+          "url": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/"
+        },
+        {
+          "action": "Clients with sensitive matters at the firm should ask for its incident status directly rather than relying on leak-site claims.",
+          "details": "Leak-site listing date is the disclosure date and may differ from the date of initial compromise. No confirmed ransom figure or data categories were verified for this listing.",
+          "image": "https://cdn.prod.website-files.com/60dde6ff658d917f6e8be44c/632b749ba933637160c3b1b5_UH_Law_Building_081922-1.webp",
+          "severity": "High",
+          "summary": "US law firm Shook, Hardy & Bacon was listed on the Silentransomgroup leak site on December 2, 2026, according to ransomware.live tracking. The specific data allegedly stolen has not been independently verified.",
+          "title": "Shook, Hardy & Bacon listed by Silentransomgroup on December 2",
+          "url": "https://cyberthreatintelligence.net/ransomware-victim/shook-hardy-bacon-silentransomgroup-2026"
+        }
+      ],
+      "title": "Breaches & Ransomware"
+    },
+    {
+      "items": [
+        {
+          "action": "Treat any purported TV9 data or outreach referencing this claim as unverified until TV9 or CERT-In confirms it.",
+          "details": "This is a threat-actor claim reported from leak-site monitoring; TV9 had not confirmed the incident or any data categories in the reporting checked.",
+          "image": "https://pbs.twimg.com/media/EKZLoFuVUAEiGpj.jpg?name=small",
+          "severity": "High",
+          "summary": "On December 2, ransomware group TheGentlemen claimed responsibility for an attack on TV9 Network (Associated Broadcasting Company Private Limited, tv9.com), described as India's largest news network, threatening to leak data unless contact is made.",
+          "title": "TheGentlemen claims ransomware attack on TV9 Network",
+          "url": "https://malware.news/t/thegentlemen-strikes-tv9-network-in-india/127855"
+        },
+        {
+          "action": "Hospitals using Shivam's NeoSoft platform should seek a written incident update from the vendor and review access logs for their own tenants.",
+          "details": "The claim, flagged November 27, alleges 24.5 GB (100 GB+ uncompressed) from November 2026 covering 264+ hospitals, including about 230,000 PANs. Shivam said forensic and red-team review so far has not confirmed clinical data, and other figures remain unverified in its ongoing investigation.",
+          "image": "https://mamatamedicalcollege.com/wp-content/uploads/2020/05/RF6A8062.jpg",
+          "severity": "High",
+          "summary": "Hyderabad-based hospital software vendor Shivam Medisoft confirmed to MediaNama on December 1 that it received an extortion demand over a claim of 13.6 million patient records for sale, and that it reported the matter to CERT-In and law enforcement.",
+          "title": "Shivam Medisoft confirms extortion over alleged 13.6M patient-record breach",
+          "url": "https://www.medianama.com/2026/12/223-shivam-medisoft-extortion-data-breach/"
+        },
+        {
+          "action": "No action needed; a useful reminder to audit public-link and API access settings on government document systems.",
+          "details": "Officials said the documents cited were mostly public papers - Lists of Business, Questions, Debates and Annual Reports - plus routine administrative papers, with no MP medical records or classified material. As a precaution, access settings on the APIs and web links concerned were tightened.",
+          "image": "https://www.digitalmitra.org/wp-content/uploads/2025/08/Rajya-Sabha.webp",
+          "severity": "Medium",
+          "summary": "The Rajya Sabha Secretariat on December 1 rejected a hacker group's data breach claim, saying checks with CERT-In, NIC and the National Government Cloud found no hacking or intrusion and that its applications, databases and servers are safe and intact.",
+          "title": "Rajya Sabha Secretariat rejects breach claim, says no intrusion found",
+          "url": "https://www.telegraphindia.com/india/rajya-sabha-secretariat-rejects-hacker-groups-data-breach-claims-says-no-intrusion-found/cid/2192168"
+        }
+      ],
+      "title": "India"
+    }
+  ],
+  "subtitle": "Thursday, December 3 — HPE 10.0 appliance flaws, a KEV deadline today, and Foxconn confirms a breach.",
+  "title": "Morning Cybersecurity Digest"
+}
