@@ -5,37 +5,37 @@
   "worst_cvss": 10.0,
   "priorities": [
     {
-      "id": "CVE-2026-138424",
+      "id": "CVE-2026-137285",
       "cvss": 10.0,
-      "summary": "A missing authentication flaw in the Web Management Interface of the TOTOLINK N350RT (cstecgi.cgi, via the action argument) can be exploited remotely without credentials, and a public exploit has been disclosed. No patched firmware was listed when the CVE was published on November 30.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138424",
-      "plain": "Attackers can get into these home routers over the internet without a password - take the management page offline and watch for a firmware fix.",
-      "product": "TOTOLINK N350RT",
-      "versions": "9.3.5u.6466 · 9.3.5u.6468"
+      "summary": "Hard-coded credentials in HPE Networking Central On-Premises (COP) could allow an unauthenticated attacker with network access to log in to the appliance over SSH. Successful exploitation could allow an attacker to gain full administrative control of the affected appliance; fixed in COP 2.5.8.13.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137285",
+      "plain": "Central On-Premises (COP) ships with a built-in password that lets anyone on the network take full control - upgrade to the fixed release now.",
+      "product": "Central On-Premises (COP)",
+      "versions": "2.5.8.0–2.5.8.12"
     },
     {
-      "id": "CVE-2026-140094",
-      "cvss": 9.9,
-      "summary": "Incomplete authorization checks in openshift-apiserver's TemplateInstance mechanism let an authenticated attacker with standard template creation permissions specify arbitrary group memberships. Because openshift-controller-manager trusts those groups, the attacker can gain elevated rights and potentially full administrative control of the cluster; published December 1.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140094",
-      "plain": "A low-level user account on OpenShift can claim admin rights and take over the whole cluster - apply the Red Hat fix now.",
-      "product": "Red Hat OpenShift Container Platform 4 / Red Hat OpenShift Container Platform 5",
-      "versions": null
+      "id": "CVE-2026-137286",
+      "cvss": 10.0,
+      "summary": "A vulnerability due to the use of hard-coded credentials in HPE Networking Central On-Premises (COP) could allow an unauthenticated remote attacker to obtain and/or modify sensitive information from the affected system. Fixed in COP 2.5.8.13.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137286",
+      "plain": "Central On-Premises (COP) has a built-in password that lets a remote attacker read or change sensitive data - upgrade to the fixed release now.",
+      "product": "Central On-Premises (COP)",
+      "versions": "2.5.8.0–2.5.8.12"
     },
     {
-      "id": "CVE-2026-129107",
-      "cvss": 9.8,
-      "summary": "The firmware of the SevenExcellence pH meter line contains a hard-coded remote user account, and an unauthenticated remote attacker can obtain those credentials from exported device data to gain administrative access. CERT@VDE advisory VDE-2026-172 was published December 1; firmware 4.3.7 mitigates by not enabling the account by default in Standalone mode.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129107",
-      "plain": "Attackers can pull a built-in password from these lab meters and log in as admin - update the firmware and keep them off open networks.",
-      "product": "SevenExcellence pH meter line",
-      "versions": "2.2.1-4.3.7"
+      "id": "CVE-2026-85259",
+      "cvss": 10.0,
+      "summary": "A code injection vulnerability in automated triage workflows in Google Gemini CLI and run-gemini-cli GitHub Action versions prior to 2026-05-12 on GitHub Actions allows an unauthenticated remote attacker to execute arbitrary commands or read sensitive files using crafted GitHub issue inputs. Published December 1, 2026.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85259",
+      "plain": "Gemini CLI's GitHub triage workflows can be tricked by a crafted issue into running commands or leaking files - update copied workflows now.",
+      "product": "Gemini CLI / run-gemini-cli GitHub Action",
+      "versions": "before 2026-05-12"
     }
   ],
   "model": {
-    "name": "Amazon Ergo",
-    "summary": "Amazon introduced Ergo at re:Invent on December 1, its first fully open-weights frontier model, built for software engineering and long-running enterprise agent work. It is live on Amazon Bedrock and in Kiro, with weights on Hugging Face that organisations can run, fine-tune and build into commercial products.",
-    "url": "https://www.aboutamazon.com/amazon-ergo",
-    "plain": "An open AI model for coding and multi-step office work that businesses can run and adapt on their own systems, keeping control of their data."
+    "name": "Amazon Ergo 1.0",
+    "summary": "Amazon's first open-weight frontier model, unveiled December 1 at AWS re:Invent, built for software engineering and long-running agentic tasks. It is available on Amazon Bedrock and as downloadable weights on Hugging Face under the Amazon Ergo Open-Weights License.",
+    "url": "https://aws.amazon.com/products/ergo/",
+    "plain": "An open model businesses can run or host themselves to build coding assistants and agents that handle long, multi-step work under their own control."
   }
 }

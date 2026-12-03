@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "items": [
     {
-      "name": "Amazon Ergo",
-      "summary": "Amazon introduced Ergo at re:Invent on December 1, its first fully open-weights frontier model, built for software engineering and long-running enterprise agent work. It is live on Amazon Bedrock and in Kiro, with weights on Hugging Face that organisations can run, fine-tune and build into commercial products.",
-      "url": "https://www.aboutamazon.com/amazon-ergo",
-      "image": "https://assets.aboutamazon.com/dims4/default/2949f79/2147483647/strip/true/crop/2000x1000+0+63/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F06%2F6f%2Ff4da98dd4557afc36ebf304929a7%2Fergo-hyphen.jpg",
-      "plain": "An open AI model for coding and multi-step office work that businesses can run and adapt on their own systems, keeping control of their data."
+      "image": "https://btcwires.com/content/images/size/w1200/2026/12/aws_ergo_ai_signal_card_branded.jpg",
+      "name": "Amazon Ergo 1.0",
+      "plain": "An open model businesses can run or host themselves to build coding assistants and agents that handle long, multi-step work under their own control.",
+      "summary": "Amazon's first open-weight frontier model, unveiled December 1 at AWS re:Invent, built for software engineering and long-running agentic tasks. It is available on Amazon Bedrock and as downloadable weights on Hugging Face under the Amazon Ergo Open-Weights License.",
+      "url": "https://aws.amazon.com/products/ergo/"
     },
     {
-      "name": "NVIDIA Nemotron 4",
-      "summary": "NVIDIA announced the Nemotron 4 open model family at GTC Washington on December 1, built for long-running coding and knowledge-work agents. Nemotron 4 Super debuts first in early 2027, followed by Ultra and Lightning, with the compact Nemotron 3.5 Decision model due in mid-December.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412678/0/en/nvidia-open-models-advance-frontier-for-enterprises-and-industries.html",
-      "image": "https://ml.globenewswire.com/media/YTc2MmUzOTgtYzBiZi00NWI4LWEzNTYtOTRlNmE3ZWU4NzAxLTEwMTg0ODUtMjAyNi0xMi0wMS1lbg==/tiny/NVIDIA-CORPORATION.png",
-      "plain": "A coming family of open AI models for long-running coding and knowledge-work assistants that companies can adapt with their own data."
-    },
-    {
-      "name": "CellGemma",
-      "summary": "Google DeepMind released CellGemma on December 1, an open foundation model that predicts how human cells respond to candidate treatments. Released under Apache 2.0 and small enough to run on a single workstation GPU, it already helped researchers find drugs that made resistant thyroid cancer cells vulnerable to CAR T therapy in lab tests.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
-      "plain": "An open AI tool that helps drug researchers test treatment ideas on a computer first, so promising cancer therapies reach the lab bench faster."
+      "name": "CellGemma",
+      "plain": "A specialist model that helps drug researchers test treatment ideas on a computer first, so promising candidates reach the lab faster.",
+      "summary": "Google DeepMind's open foundation model, released December 1 under Apache 2.0, predicts how human cells respond to candidate treatments. Trained on more than 564 million cell states, it helped identify drugs that sensitised resistant tumour cells to CAR T immunotherapy in lab tests.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
     },
     {
-      "name": "Voxtral Transcribe 3",
-      "summary": "Mistral published the technical deep dive for Voxtral Transcribe 3 and Voxtral Transcribe Realtime 3 on December 1, its speech recognition family with support expanded to 53 languages. The models add stronger speaker diarization and context biasing for domain-specific vocabulary in production transcription.",
-      "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
-      "image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
-      "plain": "AI transcription for meetings and calls in many languages that can tell speakers apart and learn a company's own terms, turning audio into usable records."
+      "image": "https://www.datocms-assets.com/64837/1796102047-00_hero_yuvphcg1dbpa.png",
+      "name": "DR Tulu 2",
+      "plain": "An open research agent that can gather and summarise evidence from many sources, giving teams a transparent tool for deep research work.",
+      "summary": "Ai2's fully open deep research agent, released December 1, searches, reads and synthesises sources into cited answers and reports. It was trained in simulated search environments built by the new DR-Anything framework, with weights, training infrastructure and environments all released.",
+      "url": "https://allenai.org/blog/dr-tulu2"
     },
     {
-      "name": "NVIDIA CodonFM 5B",
-      "summary": "NVIDIA expanded CodonFM to 5B as part of its December 1 open model release, an open BioNeMo model developed with the Arc Institute for RNA research. The larger model is aimed at uncovering hidden genetic drivers of disease and supporting precision medicine work such as CAR-T and antibody design.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412678/0/en/nvidia-open-models-advance-frontier-for-enterprises-and-industries.html",
-      "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2025/10/rna-analysis-design-660x370.png",
-      "plain": "An open AI model that helps life-science teams study RNA and design new therapies, speeding up early drug discovery work."
+      "image": "https://clusters.media/wp-content/uploads/2026/12/nvidia-nemotron-4-open-models.jpg",
+      "name": "NVIDIA Nemotron 4",
+      "plain": "NVIDIA's next open model family for building workplace agents, letting businesses plan ahead for coding and knowledge-work automation they can run themselves.",
+      "summary": "NVIDIA announced the Nemotron 4 family of open models for long-running coding and knowledge-work agents at GTC Washington on December 1. The family spans Ultra for advanced planning, Super for agents and Lightning for high-volume routine tasks, with Super due first in early 2027.",
+      "url": "https://clusters.media/nvidia-nemotron-4-open-models/"
+    },
+    {
+      "image": "https://i10x.ai/news/wp-content/uploads/2026/12/baidu-unlimited-svg-title.webp",
+      "name": "Unlimited-SVG",
+      "plain": "A model that turns flat images into editable vector files, so design teams can reuse and edit existing artwork instead of redrawing it.",
+      "summary": "Baidu's ERNIE multimodal team open-sourced Unlimited-SVG on December 1 under the MIT licence, a model built on DeepSeek-OCR that converts raster images into structured, editable SVG graphics. Weights are available on Hugging Face and GitHub.",
+      "url": "http://i10x.ai/news/baidu-ernie-unlimited-svg-open-source-image-to-svg-model-tested"
     }
   ]
 }
