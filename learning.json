@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-03",
-  "count": 63,
+  "updated": "2026-12-04",
+  "count": 64,
   "items": [
+    {
+      "date": "2026-12-04",
+      "topic": "Cryptography & post-quantum",
+      "title": "Threshold signatures (FROST, RFC 9591)",
+      "what": "splitting a Schnorr signing key into shares so a quorum (e.g. 2-of-3) must co-sign and no single device ever holds the full key - the full private key is never reconstructed, each signer produces a partial signature;",
+      "takeaway": "in code-signing / wallet / HSM reviews ask whether signing is single-key on one box or threshold - a single stolen code-signing key is total compromise, a threshold scheme turns it into needing quorum compromise, and verify share storage separation and the nonce-generation implementation (nonce reuse across sessions leaks shares just as ECDSA nonce reuse leaks keys)"
+    },
     {
       "date": "2026-12-03",
       "topic": "Hardware & firmware security",
