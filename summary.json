@@ -2,40 +2,40 @@
   "date": "2026-12-04",
   "news_count": 10,
   "cve_count": 5,
-  "worst_cvss": 10.0,
+  "worst_cvss": 9.8,
   "priorities": [
     {
-      "id": "CVE-2026-137285",
-      "cvss": 10.0,
-      "summary": "Hard-coded credentials in HPE Networking Central On-Premises (COP) could allow an unauthenticated attacker with network access to log in to the appliance over SSH. Successful exploitation could allow an attacker to gain full administrative control of the affected appliance; fixed in COP 2.5.8.13.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137285",
-      "plain": "Central On-Premises (COP) ships with a built-in password that lets anyone on the network take full control - upgrade to the fixed release now.",
-      "product": "Central On-Premises (COP)",
-      "versions": "2.5.8.0–2.5.8.12"
+      "id": "CVE-2026-125615",
+      "cvss": 9.8,
+      "summary": "An unauthenticated OS command injection flaw (CWE-78) in Movable Type's installation wizard (mt-wizard.cgi) lets a remote attacker execute arbitrary operating system commands. Six Apart confirmed exploitation in the wild and released Movable Type 9.3.2, 9.0.12 and 8.8.8 on 1 December 2026.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+      "plain": "Movable Type: an attacker with no login can take over the website server; upgrade now or delete the installer file.",
+      "product": "Movable Type",
+      "versions": "3.3 onward · 9.3.1 and earlier · 9.0.11 and earlier"
     },
     {
-      "id": "CVE-2026-137286",
-      "cvss": 10.0,
-      "summary": "A vulnerability due to the use of hard-coded credentials in HPE Networking Central On-Premises (COP) could allow an unauthenticated remote attacker to obtain and/or modify sensitive information from the affected system. Fixed in COP 2.5.8.13.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137286",
-      "plain": "Central On-Premises (COP) has a built-in password that lets a remote attacker read or change sensitive data - upgrade to the fixed release now.",
-      "product": "Central On-Premises (COP)",
-      "versions": "2.5.8.0–2.5.8.12"
+      "id": "CVE-2026-18168",
+      "cvss": 9.8,
+      "summary": "A code injection flaw (CWE-94) in IBM FTM for Red Hat OpenShift, arising from improper neutralisation of user input during JavaScript evaluation, lets a remote attacker execute arbitrary code. IBM disclosed it on 2 December 2026 alongside three related FTM flaws; the fix is FTM 4.0.11.2 and no exploitation has been confirmed.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18168",
+      "plain": "IBM FTM for Red Hat OpenShift: a remote attacker can run their own code on the payments platform; upgrade to the fixed release.",
+      "product": "IBM FTM for Red Hat OpenShift",
+      "versions": "4.0.6.0–4.0.11.1"
     },
     {
-      "id": "CVE-2026-85259",
-      "cvss": 10.0,
-      "summary": "A code injection vulnerability in automated triage workflows in Google Gemini CLI and run-gemini-cli GitHub Action versions prior to 2026-05-12 on GitHub Actions allows an unauthenticated remote attacker to execute arbitrary commands or read sensitive files using crafted GitHub issue inputs. Published December 1, 2026.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85259",
-      "plain": "Gemini CLI's GitHub triage workflows can be tricked by a crafted issue into running commands or leaking files - update copied workflows now.",
-      "product": "Gemini CLI / run-gemini-cli GitHub Action",
-      "versions": "before 2026-05-12"
+      "id": "CVE-2026-127148",
+      "cvss": 9.8,
+      "summary": "An out-of-bounds write (CWE-787) in the CODESYS Control runtime's online services lets an unauthenticated attacker send a crafted packet to write out of bounds and run code on industrial controllers. CERT@VDE advisory VDE-2026-169 covers 26 products; the V3.5 line is fixed in 3.5.22.50 while the Linux/PLC SL fix in 4.24.0.0 is still pending.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127148",
+      "plain": "CODESYS Control: an attacker who can reach a factory controller can run code on it; patch it and keep controllers off the internet.",
+      "product": "CODESYS Control runtime",
+      "versions": "before 3.5.22.50 · Linux/PLC SL before 4.24.0.0"
     }
   ],
   "model": {
-    "name": "Amazon Ergo 1.0",
-    "summary": "Amazon's first open-weight frontier model, unveiled December 1 at AWS re:Invent, built for software engineering and long-running agentic tasks. It is available on Amazon Bedrock and as downloadable weights on Hugging Face under the Amazon Ergo Open-Weights License.",
-    "url": "https://aws.amazon.com/products/ergo/",
-    "plain": "An open model businesses can run or host themselves to build coding assistants and agents that handle long, multi-step work under their own control."
+    "name": "Qwen4-35B-A3B",
+    "summary": "Alibaba released Qwen4-35B-A3B on 4 December, its first open-weight Qwen4 model: a multimodal mixture-of-experts model under Apache 2.0 that reads text, images and video, with day-0 support in vLLM, SGLang and llama.cpp. It gives developers Qwen4 weights they can run themselves instead of relying only on the closed Qwen4-Max API.",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "plain": "A self-hostable AI model clients can run on their own systems to handle long documents, images and agent work without sending data to a closed service."
   }
 }

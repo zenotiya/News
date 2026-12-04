@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "items": [
     {
-      "image": "https://btcwires.com/content/images/size/w1200/2026/12/aws_ergo_ai_signal_card_branded.jpg",
-      "name": "Amazon Ergo 1.0",
-      "plain": "An open model businesses can run or host themselves to build coding assistants and agents that handle long, multi-step work under their own control.",
-      "summary": "Amazon's first open-weight frontier model, unveiled December 1 at AWS re:Invent, built for software engineering and long-running agentic tasks. It is available on Amazon Bedrock and as downloadable weights on Hugging Face under the Amazon Ergo Open-Weights License.",
-      "url": "https://aws.amazon.com/products/ergo/"
+      "image": "https://ai-tldr.dev/feed-media/qwen-qwen4-35b-a3b-2ed8dcea-480.webp",
+      "name": "Qwen4-35B-A3B",
+      "plain": "A self-hostable AI model clients can run on their own systems to handle long documents, images and agent work without sending data to a closed service.",
+      "summary": "Alibaba released Qwen4-35B-A3B on 4 December, its first open-weight Qwen4 model: a multimodal mixture-of-experts model under Apache 2.0 that reads text, images and video, with day-0 support in vLLM, SGLang and llama.cpp. It gives developers Qwen4 weights they can run themselves instead of relying only on the closed Qwen4-Max API.",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
     {
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
-      "name": "CellGemma",
-      "plain": "A specialist model that helps drug researchers test treatment ideas on a computer first, so promising candidates reach the lab faster.",
-      "summary": "Google DeepMind's open foundation model, released December 1 under Apache 2.0, predicts how human cells respond to candidate treatments. Trained on more than 564 million cell states, it helped identify drugs that sensitised resistant tumour cells to CAR T immunotherapy in lab tests.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+      "image": "https://ai-tldr.dev/feed-media/minimax-m4-dd0513db-480.webp",
+      "name": "MiniMax M4",
+      "plain": "A very large open model for long coding and agent jobs that clients will be able to run on a wider range of AI hardware.",
+      "summary": "MiniMax launched M4 on 3 December, a 2.74-trillion-parameter natively multimodal mixture-of-experts model aimed at long-horizon coding and agent tasks and tuned for Huawei Ascend chips. It is available through the MiniMax API and MiniMax Code, with the open weights promised soon.",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4"
     },
     {
-      "image": "https://www.datocms-assets.com/64837/1796102047-00_hero_yuvphcg1dbpa.png",
-      "name": "DR Tulu 2",
-      "plain": "An open research agent that can gather and summarise evidence from many sources, giving teams a transparent tool for deep research work.",
-      "summary": "Ai2's fully open deep research agent, released December 1, searches, reads and synthesises sources into cited answers and reports. It was trained in simulated search environments built by the new DR-Anything framework, with weights, training infrastructure and environments all released.",
-      "url": "https://allenai.org/blog/dr-tulu2"
+      "image": "https://ai-tldr.dev/feed-media/ai2-molmo-3-e0eaee54-480.webp",
+      "name": "Molmo 3",
+      "plain": "An open vision model that helps robots, inspection and AR tools understand depth and where objects are in space, not just what they are.",
+      "summary": "Ai2 released Molmo 3 on 3 December, an open vision-language family in 4B and 8B sizes that adds depth, surface orientation, 3D grounding and segmentation to image and video understanding. Weights, training data and code are all open under Apache 2.0.",
+      "url": "https://huggingface.co/blog/allenai/molmo3"
     },
     {
-      "image": "https://clusters.media/wp-content/uploads/2026/12/nvidia-nemotron-4-open-models.jpg",
-      "name": "NVIDIA Nemotron 4",
-      "plain": "NVIDIA's next open model family for building workplace agents, letting businesses plan ahead for coding and knowledge-work automation they can run themselves.",
-      "summary": "NVIDIA announced the Nemotron 4 family of open models for long-running coding and knowledge-work agents at GTC Washington on December 1. The family spans Ultra for advanced planning, Super for agents and Lightning for high-volume routine tasks, with Super due first in early 2027.",
-      "url": "https://clusters.media/nvidia-nemotron-4-open-models/"
+      "image": "https://ai-tldr.dev/feed-media/google-gemini-4-live-83aa0fc0-480.webp",
+      "name": "Gemini 4 Live",
+      "plain": "A fast voice AI for customer calls, assistants and live translation that clients can use to make spoken services feel natural and responsive.",
+      "summary": "Google announced Gemini 4 Live and Gemini 4 Live Translate on 2 December, real-time audio models that answer more than three times faster than the previous generation and translate live speech across 70+ languages. Both are rolling out through the Gemini Live API, Google AI Studio, the Gemini app, Translate and Meet.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
     },
     {
-      "image": "https://i10x.ai/news/wp-content/uploads/2026/12/baidu-unlimited-svg-title.webp",
-      "name": "Unlimited-SVG",
-      "plain": "A model that turns flat images into editable vector files, so design teams can reuse and edit existing artwork instead of redrawing it.",
-      "summary": "Baidu's ERNIE multimodal team open-sourced Unlimited-SVG on December 1 under the MIT licence, a model built on DeepSeek-OCR that converts raster images into structured, editable SVG graphics. Weights are available on Hugging Face and GitHub.",
-      "url": "http://i10x.ai/news/baidu-ernie-unlimited-svg-open-source-image-to-svg-model-tested"
+      "image": "https://ai-tldr.dev/feed-media/amazon-ergo-9b7f358c-480.webp",
+      "name": "Amazon Ergo",
+      "plain": "An open coding and agent model businesses can run on their own servers or on AWS to automate software and office tasks under their own control.",
+      "summary": "Amazon introduced Ergo on 1 December, its first in-house open-weight model: a 1.1-trillion-parameter mixture-of-experts model built for software engineering and long-running enterprise agent tasks. Companies can download and run the weights themselves or use it on Amazon Bedrock.",
+      "url": "https://www.aboutamazon.com/amazon-ergo"
     }
   ]
 }

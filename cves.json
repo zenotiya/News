@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "items": [
     {
-      "cvss": 10.0,
-      "id": "CVE-2026-137285",
-      "plain": "Central On-Premises (COP) ships with a built-in password that lets anyone on the network take full control - upgrade to the fixed release now.",
-      "product": "Central On-Premises (COP)",
+      "cvss": 9.8,
+      "id": "CVE-2026-125615",
+      "plain": "Movable Type: an attacker with no login can take over the website server; upgrade now or delete the installer file.",
+      "product": "Movable Type",
       "severity": "Critical",
-      "summary": "Hard-coded credentials in HPE Networking Central On-Premises (COP) could allow an unauthenticated attacker with network access to log in to the appliance over SSH. Successful exploitation could allow an attacker to gain full administrative control of the affected appliance; fixed in COP 2.5.8.13.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137285",
-      "versions": "2.5.8.0–2.5.8.12"
-    },
-    {
-      "cvss": 10.0,
-      "id": "CVE-2026-137286",
-      "plain": "Central On-Premises (COP) has a built-in password that lets a remote attacker read or change sensitive data - upgrade to the fixed release now.",
-      "product": "Central On-Premises (COP)",
-      "severity": "Critical",
-      "summary": "A vulnerability due to the use of hard-coded credentials in HPE Networking Central On-Premises (COP) could allow an unauthenticated remote attacker to obtain and/or modify sensitive information from the affected system. Fixed in COP 2.5.8.13.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137286",
-      "versions": "2.5.8.0–2.5.8.12"
-    },
-    {
-      "cvss": 10.0,
-      "id": "CVE-2026-85259",
-      "plain": "Gemini CLI's GitHub triage workflows can be tricked by a crafted issue into running commands or leaking files - update copied workflows now.",
-      "product": "Gemini CLI / run-gemini-cli GitHub Action",
-      "severity": "Critical",
-      "summary": "A code injection vulnerability in automated triage workflows in Google Gemini CLI and run-gemini-cli GitHub Action versions prior to 2026-05-12 on GitHub Actions allows an unauthenticated remote attacker to execute arbitrary commands or read sensitive files using crafted GitHub issue inputs. Published December 1, 2026.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85259",
-      "versions": "before 2026-05-12"
+      "summary": "An unauthenticated OS command injection flaw (CWE-78) in Movable Type's installation wizard (mt-wizard.cgi) lets a remote attacker execute arbitrary operating system commands. Six Apart confirmed exploitation in the wild and released Movable Type 9.3.2, 9.0.12 and 8.8.8 on 1 December 2026.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+      "versions": "3.3 onward · 9.3.1 and earlier · 9.0.11 and earlier"
     },
     {
       "cvss": 9.8,
-      "id": "CVE-2026-141380",
-      "plain": "The Telnet server on affected Linux systems can let a remote attacker log in as root without a password - disable Telnet or restrict it now.",
-      "product": "netkit telnetd",
+      "id": "CVE-2026-18168",
+      "plain": "IBM FTM for Red Hat OpenShift: a remote attacker can run their own code on the payments platform; upgrade to the fixed release.",
+      "product": "IBM FTM for Red Hat OpenShift",
       "severity": "Critical",
-      "summary": "A pre-authentication environment injection vulnerability in netkit telnetd, disclosed December 2, can allow a remote unauthenticated attacker to gain root access on affected Debian, Ubuntu and Kali Linux systems. No patch was released at disclosure; disable Telnet or restrict access and apply distribution updates when available.",
-      "url": "https://seclists.org/oss-sec/2026/q4/975",
-      "versions": "0.17"
+      "summary": "A code injection flaw (CWE-94) in IBM FTM for Red Hat OpenShift, arising from improper neutralisation of user input during JavaScript evaluation, lets a remote attacker execute arbitrary code. IBM disclosed it on 2 December 2026 alongside three related FTM flaws; the fix is FTM 4.0.11.2 and no exploitation has been confirmed.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18168",
+      "versions": "4.0.6.0–4.0.11.1"
     },
     {
       "cvss": 9.8,
-      "id": "CVE-2026-125812",
-      "plain": "WP Rocket can let a visitor with no account run code on a WordPress site - update the plugin to the fixed version now.",
-      "product": "WP Rocket",
+      "id": "CVE-2026-127148",
+      "plain": "CODESYS Control: an attacker who can reach a factory controller can run code on it; patch it and keep controllers off the internet.",
+      "product": "CODESYS Control runtime",
       "severity": "Critical",
-      "summary": "A path traversal vulnerability in WP Rocket allows unauthenticated remote code execution, and exploitation attempts have been reported since November 25, 2026. Fixed in WP Rocket 3.24.2.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125812",
-      "versions": "< 3.24.2"
+      "summary": "An out-of-bounds write (CWE-787) in the CODESYS Control runtime's online services lets an unauthenticated attacker send a crafted packet to write out of bounds and run code on industrial controllers. CERT@VDE advisory VDE-2026-169 covers 26 products; the V3.5 line is fixed in 3.5.22.50 while the Linux/PLC SL fix in 4.24.0.0 is still pending.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127148",
+      "versions": "before 3.5.22.50 · Linux/PLC SL before 4.24.0.0"
+    },
+    {
+      "cvss": 9.6,
+      "id": "CVE-2026-13660",
+      "plain": "Synology Central Management System: a signed-in attacker can write files and knock managed NAS devices offline; upgrade the package now.",
+      "product": "Synology Central Management System",
+      "severity": "Critical",
+      "summary": "A missing authorization vulnerability (CWE-862) in Synology Central Management System lets remote authenticated users write arbitrary files and carry out denial-of-service attacks against managed NAS devices. Synology disclosed it on 3 December 2026 in advisory SA-26:24; it is fixed in Central Management System 3.2.0-1257.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13660",
+      "versions": "before 3.2.0-1257"
+    },
+    {
+      "cvss": 9.5,
+      "id": "CVE-2026-138715",
+      "plain": "WatchGuard Endpoint Security on Windows: a remote attacker can run code on a company PC through scanned email; update the agent now.",
+      "product": "WatchGuard Endpoint Security",
+      "severity": "Critical",
+      "summary": "A use-after-free flaw in WatchGuard Endpoint Security's POP3 email-scanning parser lets a remote attacker run code on a corporate Windows PC without any login (CVSS v4.0 9.5). WatchGuard published the advisory on 2 December 2026 as part of a 29-flaw batch, all fixed in version 8.00.26.00013, with no confirmed exploitation.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138715",
+      "versions": "before 8.00.26.00013"
     }
   ]
 }
