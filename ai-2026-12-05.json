@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-05",
+  "items": [
+    {
+      "image": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
+      "name": "Qwen4-35B-A3B",
+      "plain": "An open model clients can run on their own hardware for coding and document work, keeping sensitive data in-house instead of sending it to a cloud service.",
+      "summary": "Alibaba's Qwen team released Qwen4-35B-A3B on December 4, its first open-weight Qwen4 model under Apache 2.0. The multimodal MoE accepts text, image and video, runs locally when quantized, and is positioned for coding and longer agent tasks.",
+      "url": "https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/"
+    },
+    {
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.width-1300.png",
+      "name": "MedGemma 2",
+      "plain": "A healthcare model hospitals can run inside their own systems to help clinicians find patient information and check guidelines without patient data leaving the building.",
+      "summary": "Google released MedGemma 2 on December 3, its most advanced open model for healthcare, built on Gemma 4. It can query patient records, run clinical calculations and cite hospital guidelines, with a small version that runs entirely offline on phones and laptops.",
+      "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+    },
+    {
+      "image": "https://www.datocms-assets.com/64837/1796287726-image4.png",
+      "name": "Molmo 3",
+      "plain": "An open vision model that understands where objects are in 3D space, useful for clients building robotics, inspection or augmented-reality tools they can run themselves.",
+      "summary": "Ai2 released Molmo 3 on December 3, an open-weight vision-language family in 4B and 8B sizes with weights, data and code. It adds 3D understanding, depth and surface estimation, and pointing and segmentation for robotics, augmented reality and 3D reconstruction.",
+      "url": "https://allenai.org/blog/molmo3"
+    },
+    {
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-4-Live-cover.webp?w=1600",
+      "name": "Gemini 4 Live",
+      "plain": "A voice model for natural spoken assistants and live translation, useful for clients who want customers or staff to talk to services instead of typing.",
+      "summary": "Google launched Gemini 4 Live and Gemini 4 Live Translate on December 2 for faster, more natural real-time voice interaction. Live Translate cuts the start of live speech translation across more than 70 languages, and the models power Gemini Live, Search Live, Meet and Translate.",
+      "url": "https://9to5google.com/2026/12/02/gemini-4-live/"
+    },
+    {
+      "image": "https://llm-stats.com/blog/amazon-ergo-1-0-launch/banner.webp",
+      "name": "Amazon Ergo 1.0",
+      "plain": "An open coding and agent model from Amazon that clients can run on AWS or their own systems, giving them more control over cost and data for automated software work.",
+      "summary": "Amazon released Ergo on December 1 at re:Invent, its first frontier open-weights model for software engineering and long-running agentic work. It is generally available on Amazon Bedrock with weights on Hugging Face, giving enterprises a downloadable alternative for coding agents.",
+      "url": "https://llm-stats.com/blog/research/amazon-ergo-1-0-launch"
+    }
+  ]
+}

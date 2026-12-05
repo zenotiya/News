@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "items": [
     {
       "cvss": 9.8,
-      "id": "CVE-2026-125615",
-      "plain": "Movable Type: an attacker with no login can take over the website server; upgrade now or delete the installer file.",
-      "product": "Movable Type",
+      "id": "CVE-2026-139934",
+      "plain": "Microsoft Azure API Management lets an outsider with no account take admin control and read stored secrets - rotate those secrets now.",
+      "product": "Microsoft Azure API Management",
       "severity": "Critical",
-      "summary": "An unauthenticated OS command injection flaw (CWE-78) in Movable Type's installation wizard (mt-wizard.cgi) lets a remote attacker execute arbitrary operating system commands. Six Apart confirmed exploitation in the wild and released Movable Type 9.3.2, 9.0.12 and 8.8.8 on 1 December 2026.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
-      "versions": "3.3 onward · 9.3.1 and earlier · 9.0.11 and earlier"
-    },
-    {
-      "cvss": 9.8,
-      "id": "CVE-2026-18168",
-      "plain": "IBM FTM for Red Hat OpenShift: a remote attacker can run their own code on the payments platform; upgrade to the fixed release.",
-      "product": "IBM FTM for Red Hat OpenShift",
-      "severity": "Critical",
-      "summary": "A code injection flaw (CWE-94) in IBM FTM for Red Hat OpenShift, arising from improper neutralisation of user input during JavaScript evaluation, lets a remote attacker execute arbitrary code. IBM disclosed it on 2 December 2026 alongside three related FTM flaws; the fix is FTM 4.0.11.2 and no exploitation has been confirmed.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18168",
-      "versions": "4.0.6.0–4.0.11.1"
+      "summary": "Incorrect authorization in Azure API Management allows an unauthenticated attacker to elevate privileges over the network and perform administrative operations, including secrets management. Microsoft fixed the platform on November 19, CISA added it to KEV on December 4 as exploited, and affected customers must rotate exposed secrets.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
+      "versions": "Classic Developer · Basic · Standard · Premium tiers"
     },
     {
       "cvss": 9.8,
       "id": "CVE-2026-127148",
-      "plain": "CODESYS Control: an attacker who can reach a factory controller can run code on it; patch it and keep controllers off the internet.",
-      "product": "CODESYS Control runtime",
+      "plain": "CODESYS Control lets an outsider with no account run their own code on industrial controllers - update and wall off controllers now.",
+      "product": "CODESYS Control",
       "severity": "Critical",
-      "summary": "An out-of-bounds write (CWE-787) in the CODESYS Control runtime's online services lets an unauthenticated attacker send a crafted packet to write out of bounds and run code on industrial controllers. CERT@VDE advisory VDE-2026-169 covers 26 products; the V3.5 line is fixed in 3.5.22.50 while the Linux/PLC SL fix in 4.24.0.0 is still pending.",
+      "summary": "An out-of-bounds write in the CmpChannelMgr and CmpChannelMgrEmbedded components of the CODESYS Control runtime allows an unauthenticated remote attacker to execute arbitrary code. It affects 26 product lines embedded in PLCs from vendors including Beckhoff, WAGO and Schneider Electric; 3.5.22.50 fixes one family, with 4.24.0.0 planned for the Linux family.",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127148",
-      "versions": "before 3.5.22.50 · Linux/PLC SL before 4.24.0.0"
+      "versions": "Before 3.5.22.50 · Before 4.24.0.0"
     },
     {
-      "cvss": 9.6,
-      "id": "CVE-2026-13660",
-      "plain": "Synology Central Management System: a signed-in attacker can write files and knock managed NAS devices offline; upgrade the package now.",
-      "product": "Synology Central Management System",
+      "cvss": 9.3,
+      "id": "CVE-2026-80325",
+      "plain": "PingIDM lets a low-level signed-in user run scripts and take control of the identity system - upgrade and apply the config update now.",
+      "product": "PingIDM",
       "severity": "Critical",
-      "summary": "A missing authorization vulnerability (CWE-862) in Synology Central Management System lets remote authenticated users write arbitrary files and carry out denial-of-service attacks against managed NAS devices. Synology disclosed it on 3 December 2026 in advisory SA-26:24; it is fixed in Central Management System 3.2.0-1257.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13660",
-      "versions": "before 3.2.0-1257"
+      "summary": "PingIDM incorrectly assigns permissions for policy objects, allowing an authenticated low-privileged user to execute arbitrary scripts and gain control of the application. CISA added it to KEV on December 4 as exploited; upgrade to 8.1.2, 8.0.3 or 7.5.4 and apply the required configuration update.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
+      "versions": "8.1.0–8.1.1 · 8.0.0–8.0.2 · 7.5.0–7.5.3 · 7.4.0–7.4.3 · 7.3.0–7.3.3"
     },
     {
-      "cvss": 9.5,
-      "id": "CVE-2026-138715",
-      "plain": "WatchGuard Endpoint Security on Windows: a remote attacker can run code on a company PC through scanned email; update the agent now.",
-      "product": "WatchGuard Endpoint Security",
+      "cvss": 9.3,
+      "id": "CVE-2026-80326",
+      "plain": "PingIDM lets a low-level signed-in user bypass field checks and gain higher privileges - upgrade and apply the config update now.",
+      "product": "PingIDM",
       "severity": "Critical",
-      "summary": "A use-after-free flaw in WatchGuard Endpoint Security's POP3 email-scanning parser lets a remote attacker run code on a corporate Windows PC without any login (CVSS v4.0 9.5). WatchGuard published the advisory on 2 December 2026 as part of a 29-flaw batch, all fixed in version 8.00.26.00013, with no confirmed exploitation.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138715",
-      "versions": "before 8.00.26.00013"
+      "summary": "Improper preservation of permissions in PingIDM allows a lower-privileged user to bypass field-level access controls through managed object copying, obtaining elevated privileges or control of the application. CISA added it to KEV on December 4 as exploited; the same fixed releases and configuration update apply as for CVE-2026-80325.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
+      "versions": "8.1.0–8.1.1 · 8.0.0–8.0.2 · 7.5.0–7.5.3 · 7.4.0–7.4.3 · 7.3.0–7.3.3 · 7.2.0–7.2.2 · 7.1.0–7.1.6 · 7.0.0–7.0.4"
+    },
+    {
+      "cvss": 9.1,
+      "id": "CVE-2026-144956",
+      "plain": "SpectoLabs Hoverfly can fail to check secure connections properly, exposing traffic to interception - upgrade to the fixed release now.",
+      "product": "SpectoLabs Hoverfly",
+      "severity": "Critical",
+      "summary": "Hoverfly before 1.12.17 contains improper certificate validation in GetHttpClient that disables upstream TLS verification when the client authentication CA certificate is unset. Version 1.12.17 fixes the issue, published December 4.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144956",
+      "versions": "Before 1.12.17"
     }
   ]
 }

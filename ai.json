@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "items": [
     {
-      "image": "https://ai-tldr.dev/feed-media/qwen-qwen4-35b-a3b-2ed8dcea-480.webp",
+      "image": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
       "name": "Qwen4-35B-A3B",
-      "plain": "A self-hostable AI model clients can run on their own systems to handle long documents, images and agent work without sending data to a closed service.",
-      "summary": "Alibaba released Qwen4-35B-A3B on 4 December, its first open-weight Qwen4 model: a multimodal mixture-of-experts model under Apache 2.0 that reads text, images and video, with day-0 support in vLLM, SGLang and llama.cpp. It gives developers Qwen4 weights they can run themselves instead of relying only on the closed Qwen4-Max API.",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+      "plain": "An open model clients can run on their own hardware for coding and document work, keeping sensitive data in-house instead of sending it to a cloud service.",
+      "summary": "Alibaba's Qwen team released Qwen4-35B-A3B on December 4, its first open-weight Qwen4 model under Apache 2.0. The multimodal MoE accepts text, image and video, runs locally when quantized, and is positioned for coding and longer agent tasks.",
+      "url": "https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/"
     },
     {
-      "image": "https://ai-tldr.dev/feed-media/minimax-m4-dd0513db-480.webp",
-      "name": "MiniMax M4",
-      "plain": "A very large open model for long coding and agent jobs that clients will be able to run on a wider range of AI hardware.",
-      "summary": "MiniMax launched M4 on 3 December, a 2.74-trillion-parameter natively multimodal mixture-of-experts model aimed at long-horizon coding and agent tasks and tuned for Huawei Ascend chips. It is available through the MiniMax API and MiniMax Code, with the open weights promised soon.",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.width-1300.png",
+      "name": "MedGemma 2",
+      "plain": "A healthcare model hospitals can run inside their own systems to help clinicians find patient information and check guidelines without patient data leaving the building.",
+      "summary": "Google released MedGemma 2 on December 3, its most advanced open model for healthcare, built on Gemma 4. It can query patient records, run clinical calculations and cite hospital guidelines, with a small version that runs entirely offline on phones and laptops.",
+      "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
     },
     {
-      "image": "https://ai-tldr.dev/feed-media/ai2-molmo-3-e0eaee54-480.webp",
+      "image": "https://www.datocms-assets.com/64837/1796287726-image4.png",
       "name": "Molmo 3",
-      "plain": "An open vision model that helps robots, inspection and AR tools understand depth and where objects are in space, not just what they are.",
-      "summary": "Ai2 released Molmo 3 on 3 December, an open vision-language family in 4B and 8B sizes that adds depth, surface orientation, 3D grounding and segmentation to image and video understanding. Weights, training data and code are all open under Apache 2.0.",
-      "url": "https://huggingface.co/blog/allenai/molmo3"
+      "plain": "An open vision model that understands where objects are in 3D space, useful for clients building robotics, inspection or augmented-reality tools they can run themselves.",
+      "summary": "Ai2 released Molmo 3 on December 3, an open-weight vision-language family in 4B and 8B sizes with weights, data and code. It adds 3D understanding, depth and surface estimation, and pointing and segmentation for robotics, augmented reality and 3D reconstruction.",
+      "url": "https://allenai.org/blog/molmo3"
     },
     {
-      "image": "https://ai-tldr.dev/feed-media/google-gemini-4-live-83aa0fc0-480.webp",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-4-Live-cover.webp?w=1600",
       "name": "Gemini 4 Live",
-      "plain": "A fast voice AI for customer calls, assistants and live translation that clients can use to make spoken services feel natural and responsive.",
-      "summary": "Google announced Gemini 4 Live and Gemini 4 Live Translate on 2 December, real-time audio models that answer more than three times faster than the previous generation and translate live speech across 70+ languages. Both are rolling out through the Gemini Live API, Google AI Studio, the Gemini app, Translate and Meet.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+      "plain": "A voice model for natural spoken assistants and live translation, useful for clients who want customers or staff to talk to services instead of typing.",
+      "summary": "Google launched Gemini 4 Live and Gemini 4 Live Translate on December 2 for faster, more natural real-time voice interaction. Live Translate cuts the start of live speech translation across more than 70 languages, and the models power Gemini Live, Search Live, Meet and Translate.",
+      "url": "https://9to5google.com/2026/12/02/gemini-4-live/"
     },
     {
-      "image": "https://ai-tldr.dev/feed-media/amazon-ergo-9b7f358c-480.webp",
-      "name": "Amazon Ergo",
-      "plain": "An open coding and agent model businesses can run on their own servers or on AWS to automate software and office tasks under their own control.",
-      "summary": "Amazon introduced Ergo on 1 December, its first in-house open-weight model: a 1.1-trillion-parameter mixture-of-experts model built for software engineering and long-running enterprise agent tasks. Companies can download and run the weights themselves or use it on Amazon Bedrock.",
-      "url": "https://www.aboutamazon.com/amazon-ergo"
+      "image": "https://llm-stats.com/blog/amazon-ergo-1-0-launch/banner.webp",
+      "name": "Amazon Ergo 1.0",
+      "plain": "An open coding and agent model from Amazon that clients can run on AWS or their own systems, giving them more control over cost and data for automated software work.",
+      "summary": "Amazon released Ergo on December 1 at re:Invent, its first frontier open-weights model for software engineering and long-running agentic work. It is generally available on Amazon Bedrock with weights on Hugging Face, giving enterprises a downloadable alternative for coding agents.",
+      "url": "https://llm-stats.com/blog/research/amazon-ergo-1-0-launch"
     }
   ]
 }
