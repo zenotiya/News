@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-05",
+  "sections": [
+    {
+      "items": [
+        {
+          "action": "For every exposed Classic APIM instance, rotate subscription keys, secret Named Values, backend and OAuth/OIDC client secrets, and the Azure Key Vault secrets APIM references - the platform fix does not cancel secrets already taken.",
+          "details": "Microsoft fixed the platform side on November 19 and notified Classic-tier customers under tracking ID MZK9-GH0. The v2 and Consumption tiers are not affected. Norway's NSM linked exploitation to attacks on access tokens and secrets at organisations including Equinor and Skagerak Energi. Federal agencies must remediate by December 7.",
+          "image": "https://www.datocms-assets.com/75231/1716176918-architecture-using-azure-api-management.png?fm=webp",
+          "severity": "Critical",
+          "summary": "CISA added CVE-2026-139934 to its Known Exploited Vulnerabilities catalog on December 4, an incorrect-authorization flaw in Microsoft Azure API Management Classic tiers that lets an unauthenticated attacker perform administrative operations, including secrets management.",
+          "title": "CISA adds Azure APIM flaw CVE-2026-139934 (9.8) to KEV, due December 7",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "action": "Upgrade PingIDM to 8.1.2, 8.0.3 or 7.5.4 and apply the configuration change in Ping's advisory; review IDM logs for script execution and privilege changes.",
+          "details": "Reporting on the pair says one lets a logged-in user abuse policy object validation to run scripts on the IDM server, while the other lets a lower-privileged user bypass permission controls. Upgrading alone does not close them - Ping's advisory also requires a configuration change.",
+          "image": "https://www.synetis.com/wp-content/uploads/2025/07/PingIdentity.png",
+          "severity": "Critical",
+          "summary": "CISA also added two Ping Identity PingIDM vulnerabilities to KEV on December 4, both rated 9.3 by Ping and due for federal remediation on December 7: CVE-2026-80325, an incorrect permission assignment, and CVE-2026-80326, an improper preservation of permissions.",
+          "title": "PingIDM flaws CVE-2026-80325 and CVE-2026-80326 added to KEV",
+          "url": "https://securityonline.info/cisa-kev-exploited-flaws-azure-apim-pingidm/"
+        },
+        {
+          "action": "Apply Mitel's KB000129466 hardening scripts now, keep MiCollab and MiVB SVI off untrusted networks where possible, and hunt for web shells and unexpected requests on exposed systems.",
+          "details": "Even MiCollab builds carrying the November MISA-2026-0012 patch are listed as affected. Mitel says security updates are in development and offers hardening guidance and scripts in KB000129466, warning the mitigations are service-impacting.",
+          "image": "https://bondoro.com/content/images/2025/03/MiCollab_Hero.png",
+          "severity": "Critical",
+          "summary": "Mitel's December 2 advisory MISA-2026-0015 says vulnerabilities in MiCollab 10.3 (10.3.0.18) and earlier and MiVoice Business Solution Virtual Instance R2.1.0.9-2 and earlier are being actively exploited, rated critical overall, with no CVE IDs assigned and no patch yet.",
+          "title": "Mitel MiCollab and MiVB SVI actively exploited, no patch yet (MISA-2026-0015)",
+          "url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
+        },
+        {
+          "action": "Install fixed kernel updates, prioritising hosts whose own firewall is the only barrier to a sensitive service; where patching must wait, Red Hat suggests disabling IPv6 on systems that do not need it.",
+          "details": "In the fix's example, a packet is recorded as UDP to port 53 while its payload is delivered to UDP port 9999. Fixed kernels include 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.119, 6.18.65 and 7.3.6; Debian bookworm and trixie were still listed vulnerable, and no confirmed exploitation was reported.",
+          "image": "https://dabaohuang.github.io/img/logo/Linux.png",
+          "severity": "Critical",
+          "summary": "CVE-2026-139281, rated 9.1 by Red Hat, is a flaw in the Linux kernel's Netfilter conntrack IPv6 fragment reassembly - present since kernel 2.6.15 in 2006 - that lets a remote, unauthenticated attacker send crafted IPv6 packets that conntrack misclassifies, so traffic reaches services firewall rules meant to block.",
+          "title": "21-year-old Linux Netfilter flaw CVE-2026-139281 (9.1) bypasses firewalls via IPv6",
+          "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
+        }
+      ],
+      "title": "Act on Today"
+    },
+    {
+      "items": [
+        {
+          "action": "Nvidia partners and suppliers should watch for leaked project documents and for phishing using genuine project details; treat the claim as unverified until Nvidia or independent verification confirms it.",
+          "details": "The group posted 25 screenshots and threatened to publish the material in about 20 days. The Register and Cybernews both note Nvidia has not confirmed the claim and the data has not been independently verified. It follows a separate Nvidia claim last month by The Gentlemen.",
+          "image": "https://scx2.b-cdn.net/gfx/news/2026/nvidias-headquarters-i.jpg",
+          "severity": "High",
+          "summary": "Inc Ransomware has listed Nvidia on its leak site claiming theft of about 650GB of confidential data covering projects from 2019 to 2026, including chip software, technology roadmaps, joint projects with Oracle and Meta, and details tied to the Vera Rubin platform.",
+          "title": "Inc Ransomware claims 650GB stolen from Nvidia (unverified)",
+          "url": "https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398"
+        },
+        {
+          "action": "Review developer and IT estates for GitDoor/GraphDoor indicators and for implants taking commands from public code-hosting services - allowed developer traffic can be a C2 channel.",
+          "details": "Kaspersky first documented the campaign and tracks the Chinese-speaking actor as Bronze Sandcastle; investigators tied 104 repositories to the operation, 92 linked to victim machines, with 87 GitDoor implant versions. Commands were deleted after execution but remained visible in commit history, and activity continued after disclosure, including a November 23 attack on the Philippines' National Nutrition Council.",
+          "image": "https://cdn.prod.website-files.com/6432cde31ddcb0cecee526e8/65ec546af11104be9ad681b7_cr-2-p-1080.png",
+          "severity": "High",
+          "summary": "Apiiro's December 2 analysis reconstructed 80,409 espionage commands sent over two years via public GitHub repositories in Operation ShadowCloud, a campaign using the GitDoor and GraphDoor backdoors against victims in 23 countries.",
+          "title": "Operation ShadowCloud: GitHub commit history exposes 80,409 espionage commands",
+          "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
+        },
+        {
+          "action": "Treat as an unverified claim to monitor; Bringhen customers and partners should be alert to phishing using genuine order or payroll details if data surfaces.",
+          "details": "The listing gives an estimated attack date of December 2. Ransomware.live notes leak-site listings reflect claims by criminal groups and have not been verified, and Bringhen has not confirmed a breach in the reporting.",
+          "image": "https://dailydarkweb.net/wp-content/uploads/2025/10/spidernewsitecropped.webp",
+          "severity": "High",
+          "summary": "Ransomware.live reported on December 4 that Thegentlemen listed Swiss building-services firm Bringhen Group, claiming 1.8TB and about 1.75 million sensitive files including customer orders, quotations, payroll and head-office accounting.",
+          "title": "Thegentlemen claims 1.8TB from Swiss Bringhen Group (unverified)",
+          "url": "https://www.ransomware.live/id/QnJpbmdoZW4gR3JvdXBAdGhlZ2VudGxlbWVu"
+        }
+      ],
+      "title": "Breaches & Ransomware"
+    },
+    {
+      "items": [
+        {
+          "action": "Indian organisations handling sensitive data should build a cryptographic asset inventory now, prioritise long-lived sensitive data for PQC migration, and test hybrid PQC implementations before large-scale deployment.",
+          "details": "The advisory names RSA, Diffie-Hellman and ECC as quantum-vulnerable, recommends TLS 1.3 with the hybrid X25519MLKEM768 group, and standards including ML-KEM-1024 and ML-DSA-87. Separately, Moneycontrol reported the Centre has put UIDAI (Aadhaar) and NPCI (UPI) on alert and is engaging them to raise encryption standards, with a quantum-resistant upgrade target of 2029 for banking, telecom and defence networks.",
+          "image": "https://imgs.etvbharat.com/etvbharat/prod-images/12-10-2025/25193230_quatum-randomness-3_aspera.jpg",
+          "severity": "Critical",
+          "summary": "CERT-In issued advisory CIAD-2026-0063 on December 4, 'Advancing Cryptographic Security in the Era of AI and Quantum Computing', urging organisations to inventory cryptographic assets and accelerate migration to post-quantum cryptography against Harvest Now, Decrypt Later attacks.",
+          "title": "CERT-In issues critical PQC advisory CIAD-2026-0063; Aadhaar and UPI put on alert",
+          "url": "https://www.moneycontrol.com/news/business/cert-in-asks-organisations-to-map-cryptographic-assets-fast-track-shift-to-quantum-safe-encryption-14096480.html/amp"
+        },
+        {
+          "action": "Treat as an unverified claim to monitor; Bauer's clients and partners should watch for genuine project or commercial documents surfacing and for targeted phishing.",
+          "details": "HookPhish and Dark Eye both indexed the leak-site listing on December 4; Dark Eye notes the status as leaked with disclosure not yet made. The claim has not been confirmed by Bauer Engineering India, and a leak-site listing alone is not proof of the volume claimed.",
+          "image": "https://images.news18.com/ibnlive/uploads/2023/03/real-estate-in-gurugram.jpg",
+          "severity": "High",
+          "summary": "Threat-intelligence feeds reported on December 4 that the Global Secret Group ransomware group listed Bauer Engineering India Private, based in Gurgaon, claiming 704GB across 743,349 files.",
+          "title": "Global Secret Group claims Bauer Engineering India, Gurgaon (unverified)",
+          "url": "https://www.hookphish.com/blog/ransomware-group-global-secret-group-hits-bauer-engineering-india-private/"
+        },
+        {
+          "action": "Defenders in the region should hunt for BADNEWS indicators and the LNK/PowerShell/DLL side-loading chain in Group-IB's report, and treat genuine internal documents arriving from compromised partner mailboxes as a phishing vector.",
+          "details": "The workspaces contained hundreds of reconnaissance, credential-attack and exploitation scripts and password lists. The 2026 campaigns mainly targeted government agencies, telecommunications companies and internet service providers in Pakistan, with linked activity aimed at China and Sri Lanka, using compromised mailboxes, genuine internal documents as decoys, and DLL side-loading. More than 100 Pakistani organisations appeared in the workspace, though Group-IB said confirmed access was limited.",
+          "image": "https://dailydarkweb.net/wp-content/uploads/2025/10/spidernewsitecropped.webp",
+          "severity": "High",
+          "summary": "Group-IB reported on December 3 that two publicly accessible workspaces attributed with high confidence to Patchwork, the India-nexus espionage group, exposed its tooling and linked phishing campaigns delivering the BADNEWS backdoor.",
+          "title": "Group-IB exposes Patchwork: India-nexus APT's BADNEWS campaigns laid bare",
+          "url": "https://www.group-ib.com/blog/patchwork-exposed/"
+        }
+      ],
+      "title": "India"
+    }
+  ],
+  "subtitle": "Saturday, December 5 — Azure APIM and PingIDM land on KEV with a Monday deadline, Mitel is exploited with no patch, and CERT-In pushes India toward quantum-safe crypto.",
+  "title": "Morning Cybersecurity Digest"
+}

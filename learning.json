@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-04",
-  "count": 64,
+  "updated": "2026-12-05",
+  "count": 65,
   "items": [
+    {
+      "date": "2026-12-05",
+      "topic": "Mobile security",
+      "title": "Direct-to-satellite NTN as a new mobile trust surface",
+      "what": "3GPP Non-Terrestrial Networks (NR NTN / NB-IoT NTN) let unmodified phones connect via satellite when terrestrial coverage drops, shifting identity, location and intercept assumptions from the local carrier to the satellite operator and its gateway country; fallback is automatic, so a device can leave the home network's controls without roaming in the classic sense"
+    },
     {
       "date": "2026-12-04",
       "topic": "Cryptography & post-quantum",
