@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-05",
-  "count": 65,
+  "updated": "2026-12-06",
+  "count": 66,
   "items": [
+    {
+      "date": "2026-12-06",
+      "topic": "Active Directory & identity",
+      "title": "Device-code phishing persistence in Entra ID",
+      "what": "an attacker-registered device survives password resets because the device object + PRT, not the password, is the session - remediation is delete the device, revoke refresh tokens, and audit Entra device registrations, not just reset credentials"
+    },
     {
       "date": "2026-12-05",
       "topic": "Mobile security",
