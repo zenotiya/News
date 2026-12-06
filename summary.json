@@ -2,40 +2,40 @@
   "date": "2026-12-06",
   "news_count": 10,
   "cve_count": 5,
-  "worst_cvss": 9.8,
+  "worst_cvss": 10.0,
   "priorities": [
     {
-      "id": "CVE-2026-139934",
-      "cvss": 9.8,
-      "summary": "Incorrect authorization in Azure API Management allows an unauthenticated attacker to elevate privileges over the network and perform administrative operations, including secrets management. Microsoft fixed the platform on November 19, CISA added it to KEV on December 4 as exploited, and affected customers must rotate exposed secrets.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
-      "plain": "Microsoft Azure API Management lets an outsider with no account take admin control and read stored secrets - rotate those secrets now.",
-      "product": "Microsoft Azure API Management",
-      "versions": "Classic Developer · Basic · Standard · Premium tiers"
+      "id": "CVE-2026-138716",
+      "cvss": 10.0,
+      "summary": "A stack-based buffer overflow in the POP3 protocol parser used by WatchGuard Endpoint Security allows a remote, unauthenticated attacker to execute arbitrary code or crash the kernel driver with a crafted POP3 RETR command. Fixed in 8.00.26.00013, published December 2.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138716",
+      "plain": "WatchGuard Endpoint Security lets an outsider with no account run their own code on a protected computer - update to the fixed release now.",
+      "product": "WatchGuard Endpoint Security",
+      "versions": "Before 8.00.26.00013"
     },
     {
-      "id": "CVE-2026-127148",
-      "cvss": 9.8,
-      "summary": "An out-of-bounds write in the CmpChannelMgr and CmpChannelMgrEmbedded components of the CODESYS Control runtime allows an unauthenticated remote attacker to execute arbitrary code. It affects 26 product lines embedded in PLCs from vendors including Beckhoff, WAGO and Schneider Electric; 3.5.22.50 fixes one family, with 4.24.0.0 planned for the Linux family.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127148",
-      "plain": "CODESYS Control lets an outsider with no account run their own code on industrial controllers - update and wall off controllers now.",
-      "product": "CODESYS Control",
-      "versions": "Before 3.5.22.50 · Before 4.24.0.0"
+      "id": "CVE-2026-140094",
+      "cvss": 9.9,
+      "summary": "Incomplete authorization checks in openshift-apiserver's TemplateInstance mechanism allow an authenticated attacker with standard template creation permissions to specify forged administrative groups such as system:cluster-admins. The attacker can gain elevated rights and potentially full administrative control over the cluster.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140094",
+      "plain": "OpenShift lets a regular signed-in user claim admin rights and potentially take over the whole cluster - patch and review template permissions now.",
+      "product": "openshift-apiserver",
+      "versions": null
     },
     {
-      "id": "CVE-2026-80325",
-      "cvss": 9.3,
-      "summary": "PingIDM incorrectly assigns permissions for policy objects, allowing an authenticated low-privileged user to execute arbitrary scripts and gain control of the application. CISA added it to KEV on December 4 as exploited; upgrade to 8.1.2, 8.0.3 or 7.5.4 and apply the required configuration update.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
-      "plain": "PingIDM lets a low-level signed-in user run scripts and take control of the identity system - upgrade and apply the config update now.",
-      "product": "PingIDM",
-      "versions": "8.1.0–8.1.1 · 8.0.0–8.0.2 · 7.5.0–7.5.3 · 7.4.0–7.4.3 · 7.3.0–7.3.3"
+      "id": "CVE-2026-121827",
+      "cvss": 9.8,
+      "summary": "Zoho ManageEngine Applications Manager versions 182800 and below are affected by a remote command execution vulnerability in the management socket, which processed requests without authentication. Fixed in 182900 and above, and in 182006 to 182009; published December 4.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121827",
+      "plain": "ManageEngine Applications Manager lets an outsider with no account run commands on the monitoring server and read stored credentials - upgrade now.",
+      "product": "ManageEngine Applications Manager",
+      "versions": "182800 and below"
     }
   ],
   "model": {
-    "name": "Qwen4-35B-A3B",
-    "summary": "Alibaba's Qwen team released Qwen4-35B-A3B on December 4, its first open-weight Qwen4 model under Apache 2.0. The multimodal MoE accepts text, image and video, runs locally when quantized, and is positioned for coding and longer agent tasks.",
-    "url": "https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/",
-    "plain": "An open model clients can run on their own hardware for coding and document work, keeping sensitive data in-house instead of sending it to a cloud service."
+    "name": "MiniMax M4",
+    "summary": "MiniMax released M4 on December 3, a natively multimodal flagship for coding, computer use and long-running agent work, available now through the MiniMax API and MiniMax Code. Open weights are promised after internal and third-party safety evaluations, expected within the next few weeks.",
+    "url": "https://gigazine.net/gsc_news/en/20261204-minimax-m4",
+    "plain": "A powerful model for coding and office agents that clients can use through an API today to automate longer software and analysis tasks."
   }
 }

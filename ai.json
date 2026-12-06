@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "items": [
     {
-      "image": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
-      "name": "Qwen4-35B-A3B",
-      "plain": "An open model clients can run on their own hardware for coding and document work, keeping sensitive data in-house instead of sending it to a cloud service.",
-      "summary": "Alibaba's Qwen team released Qwen4-35B-A3B on December 4, its first open-weight Qwen4 model under Apache 2.0. The multimodal MoE accepts text, image and video, runs locally when quantized, and is positioned for coding and longer agent tasks.",
-      "url": "https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/"
+      "name": "MiniMax M4",
+      "summary": "MiniMax released M4 on December 3, a natively multimodal flagship for coding, computer use and long-running agent work, available now through the MiniMax API and MiniMax Code. Open weights are promised after internal and third-party safety evaluations, expected within the next few weeks.",
+      "url": "https://gigazine.net/gsc_news/en/20261204-minimax-m4",
+      "image": "https://i.gzn.jp/img/2026/12/04/minimax-m4/00.png",
+      "plain": "A powerful model for coding and office agents that clients can use through an API today to automate longer software and analysis tasks."
     },
     {
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.width-1300.png",
-      "name": "MedGemma 2",
-      "plain": "A healthcare model hospitals can run inside their own systems to help clinicians find patient information and check guidelines without patient data leaving the building.",
-      "summary": "Google released MedGemma 2 on December 3, its most advanced open model for healthcare, built on Gemma 4. It can query patient records, run clinical calculations and cite hospital guidelines, with a small version that runs entirely offline on phones and laptops.",
-      "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+      "name": "GLM-5.4",
+      "summary": "Z.ai opened the GLM-5.4 API on December 2, its first flagship built on a Loop Transformer that runs 28 layers of the GLM-5 base twice for deeper reasoning, with native vision added to the flagship tier. Open weights are promised only after safety hardening, with no date given.",
+      "url": "https://kie.ai/blog/glm-5-4-loop-transformer-release-analysis",
+      "image": "https://asset.redpandaai.co/x-signal/glm-5-4-release-sku2/cover-6b2h90.jpg",
+      "plain": "A coding and agent model clients can try through an API for harder software tasks that need deeper reasoning and screenshot understanding."
     },
     {
-      "image": "https://www.datocms-assets.com/64837/1796287726-image4.png",
-      "name": "Molmo 3",
-      "plain": "An open vision model that understands where objects are in 3D space, useful for clients building robotics, inspection or augmented-reality tools they can run themselves.",
-      "summary": "Ai2 released Molmo 3 on December 3, an open-weight vision-language family in 4B and 8B sizes with weights, data and code. It adds 3D understanding, depth and surface estimation, and pointing and segmentation for robotics, augmented reality and 3D reconstruction.",
-      "url": "https://allenai.org/blog/molmo3"
+      "name": "NVIDIA Nemotron 4 Super",
+      "summary": "NVIDIA announced Nemotron 4 Super on December 1 at GTC Washington, the first model in its new open Nemotron 4 family for long-running coding and enterprise knowledge-work agents, expected in early 2027. NVIDIA says the new architecture serves more users per GPU as context grows, with Ultra and Lightning models to follow.",
+      "url": "https://www.morningstar.com/news/globe-newswire/9887519/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+      "image": "https://ml.globenewswire.com/media/e111fb43-1331-41d8-bf6b-38377d5fefb7/medium/nvidia-open-models-for-enterprises-and-industries.png",
+      "plain": "An upcoming open model family for company agents that clients could run on their own systems for coding and knowledge work, keeping data in-house."
     },
     {
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-4-Live-cover.webp?w=1600",
-      "name": "Gemini 4 Live",
-      "plain": "A voice model for natural spoken assistants and live translation, useful for clients who want customers or staff to talk to services instead of typing.",
-      "summary": "Google launched Gemini 4 Live and Gemini 4 Live Translate on December 2 for faster, more natural real-time voice interaction. Live Translate cuts the start of live speech translation across more than 70 languages, and the models power Gemini Live, Search Live, Meet and Translate.",
-      "url": "https://9to5google.com/2026/12/02/gemini-4-live/"
+      "name": "FLUX 3.1 Image",
+      "summary": "Black Forest Labs released FLUX 3.1 Image on December 3, generally available through its API and Image Studio for text-to-image generation and editing, with fast and quality modes, multi-reference composition, painted masks and structured layout control up to 4K. No open weights were released for 3.1.",
+      "url": "https://dev.to/yeekal/flux-31-image-whats-new-what-it-can-do-and-where-it-still-breaks-4bkl",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhf10ix1b7zw18sjyoxhv.png",
+      "plain": "A fast image generation and editing service clients can use for marketing, product and design work without building their own imaging pipeline."
     },
     {
-      "image": "https://llm-stats.com/blog/amazon-ergo-1-0-launch/banner.webp",
-      "name": "Amazon Ergo 1.0",
-      "plain": "An open coding and agent model from Amazon that clients can run on AWS or their own systems, giving them more control over cost and data for automated software work.",
-      "summary": "Amazon released Ergo on December 1 at re:Invent, its first frontier open-weights model for software engineering and long-running agentic work. It is generally available on Amazon Bedrock with weights on Hugging Face, giving enterprises a downloadable alternative for coding agents.",
-      "url": "https://llm-stats.com/blog/research/amazon-ergo-1-0-launch"
+      "name": "GPT-6.2 Astra and Sol",
+      "summary": "OpenAI's GPT-6.2 Astra and Sol expanded across ChatGPT Work and Codex, the OpenAI API, Framer and Perplexity in early December, following their November 17 release. Astra is positioned for demanding professional and scientific work, while Sol is the more efficient model for everyday tasks and multistep agent workflows.",
+      "url": "https://createwith.com/tool/chatgpt/updates/gpt-62-astra-and-sol-reach-chatgpt-and-builder-tools",
+      "image": "https://wellnessavenues.com/wp-content/uploads/2026/11/cover-4.png",
+      "plain": "Two ready-to-use models for client teams - a stronger one for hard professional work and a cheaper, faster one for everyday tasks and agents."
     }
   ]
 }

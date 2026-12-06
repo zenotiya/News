@@ -1,55 +1,54 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "items": [
     {
+      "id": "CVE-2026-138716",
+      "summary": "A stack-based buffer overflow in the POP3 protocol parser used by WatchGuard Endpoint Security allows a remote, unauthenticated attacker to execute arbitrary code or crash the kernel driver with a crafted POP3 RETR command. Fixed in 8.00.26.00013, published December 2.",
+      "cvss": 10.0,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138716",
+      "plain": "WatchGuard Endpoint Security lets an outsider with no account run their own code on a protected computer - update to the fixed release now.",
+      "product": "WatchGuard Endpoint Security",
+      "versions": "Before 8.00.26.00013"
+    },
+    {
+      "id": "CVE-2026-140094",
+      "summary": "Incomplete authorization checks in openshift-apiserver's TemplateInstance mechanism allow an authenticated attacker with standard template creation permissions to specify forged administrative groups such as system:cluster-admins. The attacker can gain elevated rights and potentially full administrative control over the cluster.",
+      "cvss": 9.9,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140094",
+      "plain": "OpenShift lets a regular signed-in user claim admin rights and potentially take over the whole cluster - patch and review template permissions now.",
+      "product": "openshift-apiserver"
+    },
+    {
+      "id": "CVE-2026-121827",
+      "summary": "Zoho ManageEngine Applications Manager versions 182800 and below are affected by a remote command execution vulnerability in the management socket, which processed requests without authentication. Fixed in 182900 and above, and in 182006 to 182009; published December 4.",
       "cvss": 9.8,
-      "id": "CVE-2026-139934",
-      "plain": "Microsoft Azure API Management lets an outsider with no account take admin control and read stored secrets - rotate those secrets now.",
-      "product": "Microsoft Azure API Management",
       "severity": "Critical",
-      "summary": "Incorrect authorization in Azure API Management allows an unauthenticated attacker to elevate privileges over the network and perform administrative operations, including secrets management. Microsoft fixed the platform on November 19, CISA added it to KEV on December 4 as exploited, and affected customers must rotate exposed secrets.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
-      "versions": "Classic Developer · Basic · Standard · Premium tiers"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121827",
+      "plain": "ManageEngine Applications Manager lets an outsider with no account run commands on the monitoring server and read stored credentials - upgrade now.",
+      "product": "ManageEngine Applications Manager",
+      "versions": "182800 and below"
     },
     {
-      "cvss": 9.8,
-      "id": "CVE-2026-127148",
-      "plain": "CODESYS Control lets an outsider with no account run their own code on industrial controllers - update and wall off controllers now.",
-      "product": "CODESYS Control",
-      "severity": "Critical",
-      "summary": "An out-of-bounds write in the CmpChannelMgr and CmpChannelMgrEmbedded components of the CODESYS Control runtime allows an unauthenticated remote attacker to execute arbitrary code. It affects 26 product lines embedded in PLCs from vendors including Beckhoff, WAGO and Schneider Electric; 3.5.22.50 fixes one family, with 4.24.0.0 planned for the Linux family.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127148",
-      "versions": "Before 3.5.22.50 · Before 4.24.0.0"
-    },
-    {
+      "id": "CVE-2026-137330",
+      "summary": "vBulletin before Patch Level 1 of 6.2.2, 6.2.3 and 6.2.4 contains a PHP object injection vulnerability in BBCode attachment settings parsed via the contententry_editor endpoint, allowing unauthenticated attackers to run operating system commands. A public proof of concept is available and exploitation has been reported.",
       "cvss": 9.3,
-      "id": "CVE-2026-80325",
-      "plain": "PingIDM lets a low-level signed-in user run scripts and take control of the identity system - upgrade and apply the config update now.",
-      "product": "PingIDM",
       "severity": "Critical",
-      "summary": "PingIDM incorrectly assigns permissions for policy objects, allowing an authenticated low-privileged user to execute arbitrary scripts and gain control of the application. CISA added it to KEV on December 4 as exploited; upgrade to 8.1.2, 8.0.3 or 7.5.4 and apply the required configuration update.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
-      "versions": "8.1.0–8.1.1 · 8.0.0–8.0.2 · 7.5.0–7.5.3 · 7.4.0–7.4.3 · 7.3.0–7.3.3"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137330",
+      "plain": "vBulletin lets a visitor with no account run commands on the forum server - install the Patch Level 1 build now.",
+      "product": "vBulletin",
+      "versions": "6.2.2 · 6.2.3 · 6.2.4 before Patch Level 1"
     },
     {
-      "cvss": 9.3,
-      "id": "CVE-2026-80326",
-      "plain": "PingIDM lets a low-level signed-in user bypass field checks and gain higher privileges - upgrade and apply the config update now.",
-      "product": "PingIDM",
-      "severity": "Critical",
-      "summary": "Improper preservation of permissions in PingIDM allows a lower-privileged user to bypass field-level access controls through managed object copying, obtaining elevated privileges or control of the application. CISA added it to KEV on December 4 as exploited; the same fixed releases and configuration update apply as for CVE-2026-80325.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
-      "versions": "8.1.0–8.1.1 · 8.0.0–8.0.2 · 7.5.0–7.5.3 · 7.4.0–7.4.3 · 7.3.0–7.3.3 · 7.2.0–7.2.2 · 7.1.0–7.1.6 · 7.0.0–7.0.4"
-    },
-    {
+      "id": "CVE-2026-136858",
+      "summary": "In JetBrains TeamCity before 2026.3, 2026.2.3 and 2026.1.7, an authentication bypass during build agent registration allowed an unauthenticated attacker to take over authorized build agents. Fixed in 2026.1.7, 2026.2.3 and 2026.3, or with JetBrains' security patch plugin.",
       "cvss": 9.1,
-      "id": "CVE-2026-144956",
-      "plain": "SpectoLabs Hoverfly can fail to check secure connections properly, exposing traffic to interception - upgrade to the fixed release now.",
-      "product": "SpectoLabs Hoverfly",
       "severity": "Critical",
-      "summary": "Hoverfly before 1.12.17 contains improper certificate validation in GetHttpClient that disables upstream TLS verification when the client authentication CA certificate is unset. Version 1.12.17 fixes the issue, published December 4.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144956",
-      "versions": "Before 1.12.17"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
+      "plain": "JetBrains TeamCity lets an outsider with no account hijack build machines and steal build secrets - upgrade or install the patch plugin now.",
+      "product": "JetBrains TeamCity",
+      "versions": "Before 2026.1.7 · Before 2026.2.3 · Before 2026.3"
     }
   ]
 }

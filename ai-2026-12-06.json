@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-06",
+  "items": [
+    {
+      "name": "MiniMax M4",
+      "summary": "MiniMax released M4 on December 3, a natively multimodal flagship for coding, computer use and long-running agent work, available now through the MiniMax API and MiniMax Code. Open weights are promised after internal and third-party safety evaluations, expected within the next few weeks.",
+      "url": "https://gigazine.net/gsc_news/en/20261204-minimax-m4",
+      "image": "https://i.gzn.jp/img/2026/12/04/minimax-m4/00.png",
+      "plain": "A powerful model for coding and office agents that clients can use through an API today to automate longer software and analysis tasks."
+    },
+    {
+      "name": "GLM-5.4",
+      "summary": "Z.ai opened the GLM-5.4 API on December 2, its first flagship built on a Loop Transformer that runs 28 layers of the GLM-5 base twice for deeper reasoning, with native vision added to the flagship tier. Open weights are promised only after safety hardening, with no date given.",
+      "url": "https://kie.ai/blog/glm-5-4-loop-transformer-release-analysis",
+      "image": "https://asset.redpandaai.co/x-signal/glm-5-4-release-sku2/cover-6b2h90.jpg",
+      "plain": "A coding and agent model clients can try through an API for harder software tasks that need deeper reasoning and screenshot understanding."
+    },
+    {
+      "name": "NVIDIA Nemotron 4 Super",
+      "summary": "NVIDIA announced Nemotron 4 Super on December 1 at GTC Washington, the first model in its new open Nemotron 4 family for long-running coding and enterprise knowledge-work agents, expected in early 2027. NVIDIA says the new architecture serves more users per GPU as context grows, with Ultra and Lightning models to follow.",
+      "url": "https://www.morningstar.com/news/globe-newswire/9887519/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+      "image": "https://ml.globenewswire.com/media/e111fb43-1331-41d8-bf6b-38377d5fefb7/medium/nvidia-open-models-for-enterprises-and-industries.png",
+      "plain": "An upcoming open model family for company agents that clients could run on their own systems for coding and knowledge work, keeping data in-house."
+    },
+    {
+      "name": "FLUX 3.1 Image",
+      "summary": "Black Forest Labs released FLUX 3.1 Image on December 3, generally available through its API and Image Studio for text-to-image generation and editing, with fast and quality modes, multi-reference composition, painted masks and structured layout control up to 4K. No open weights were released for 3.1.",
+      "url": "https://dev.to/yeekal/flux-31-image-whats-new-what-it-can-do-and-where-it-still-breaks-4bkl",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhf10ix1b7zw18sjyoxhv.png",
+      "plain": "A fast image generation and editing service clients can use for marketing, product and design work without building their own imaging pipeline."
+    },
+    {
+      "name": "GPT-6.2 Astra and Sol",
+      "summary": "OpenAI's GPT-6.2 Astra and Sol expanded across ChatGPT Work and Codex, the OpenAI API, Framer and Perplexity in early December, following their November 17 release. Astra is positioned for demanding professional and scientific work, while Sol is the more efficient model for everyday tasks and multistep agent workflows.",
+      "url": "https://createwith.com/tool/chatgpt/updates/gpt-62-astra-and-sol-reach-chatgpt-and-builder-tools",
+      "image": "https://wellnessavenues.com/wp-content/uploads/2026/11/cover-4.png",
+      "plain": "Two ready-to-use models for client teams - a stronger one for hard professional work and a cheaper, faster one for everyday tasks and agents."
+    }
+  ]
+}
