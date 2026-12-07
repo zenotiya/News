@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-07",
+  "items": [
+    {
+      "name": "Chronos-3",
+      "summary": "Amazon released Chronos-3 on December 4, the third generation of its open time series forecasting family, in five sizes under Apache 2.0. Its new feature is steering: plain-text notes about holidays, policy changes or deployments can be folded into a forecast instead of being hand-built as numerical data.",
+      "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-8922-8-scaled.png",
+      "plain": "An open forecasting model clients can use to predict demand, sales or workloads, and adjust those forecasts using plain-English notes about upcoming events."
+    },
+    {
+      "name": "Qwen4-35B-A3B",
+      "summary": "Alibaba's Qwen team released Qwen4-35B-A3B on December 4, the first open-weight model in the Qwen4 family, under Apache 2.0 on Hugging Face and ModelScope. The multimodal model reads text, images and video and is aimed at agentic work, long-document analysis and enterprise knowledge bases, with day-one support in vLLM, SGLang, Ollama and other runtimes.",
+      "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
+      "image": "https://www.intelligentliving.co/wp-content/uploads/2026/12/qwen-4-35b-hybrid-moe-diagram.jpg",
+      "plain": "A free open model clients can run on their own hardware to analyse long documents, images and video without sending that data to a cloud provider."
+    },
+    {
+      "name": "MedGemma 2",
+      "summary": "Google released MedGemma 2 on December 3, its most capable open model for health AI developers, built on Gemma 4 in server and on-device sizes. It adds native medical tool calling, so clinical apps can query authorised patient records, run clinical calculations and cite hospital guidelines, including fully offline.",
+      "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+      "image": "https://i.gzn.jp/img/2026/12/04/google-deepmind-medgemma-2/00.png",
+      "plain": "An open model for building healthcare tools that help clinicians find patient information and check guidelines, while patient data stays inside the hospital's own systems."
+    },
+    {
+      "name": "Molmo 3",
+      "summary": "Ai2 released Molmo 3 on December 3, an open vision-language family in 4B and 8B sizes with weights, training data and code published under Apache 2.0. It adds 3D understanding to image and video skills - estimating depth and surface orientation, matching points across camera views and grounding objects - aimed at robotics, augmented reality and 3D reconstruction.",
+      "url": "https://allenai.org/blog/molmo3",
+      "image": "https://gpujournal.ai/assets/img/molmo-3-dec-3.png",
+      "plain": "An open vision model clients can use to build systems that understand where things are in a scene, for uses such as warehouse robots, inspections and augmented reality."
+    },
+    {
+      "name": "Amazon Ergo",
+      "summary": "Amazon introduced Ergo at re:Invent on December 1, its first open-weights foundation model, built for software engineering and long-running agent work. The weights are downloadable for self-hosting or fine-tuning, and the model is also generally available on Amazon Bedrock, served on AWS Trainium3 chips.",
+      "url": "https://appdevelopermagazine.com/Amazon-Unveils-Ergo-an-Open-Weights-Model-for-Coding-Agents/",
+      "image": "https://news-cdn.moonbeam.co/stargate/?q=25&w=750&p=%2Fabstract%2Dglowing%2Dneural%2Dnetwork%2Dai%2Dmodel%2Dconcept%5Feus5slxe%2Ejpg",
+      "plain": "A coding and agent model clients can run on AWS or on their own systems to automate software work while keeping control of their code and data."
+    }
+  ]
+}
