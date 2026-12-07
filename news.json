@@ -1,43 +1,34 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "sections": [
     {
       "items": [
         {
-          "action": "Confirm Azure APIM Classic exposure and rotate any secrets that may have been exposed before November 19; upgrade PingIDM to a fixed release and apply the required configuration update before Monday's deadline.",
-          "details": "The Azure flaw is an incorrect-authorization issue in APIM Classic tiers (Developer, Basic, Standard, Premium) allowing unauthenticated administrative operations including secrets management; Microsoft remediated the platform on November 19, but credentials exposed before then may still need rotation. The PingIDM flaws allow authenticated low-privileged users to execute arbitrary scripts or bypass field-level access controls; fixed releases are 8.1.2, 8.0.3 and 7.5.4.",
+          "action": "Rotate all APIM-stored credentials and secrets and referenced Key Vault secrets today; review APIM logs for unauthorised admin operations.",
+          "details": "Microsoft fixed the platform issue on November 19, but that does not close the incident: credentials and secrets stored in APIM, and Key Vault secrets it references, may already have been exposed and must be rotated. CISA's entry also calls for forensic triage.",
           "image": "https://i0.wp.com/clouddailywire.com/wp-content/uploads/2024/10/image-17.png?w=1024&ssl=1",
           "severity": "Critical",
-          "summary": "CISA added CVE-2026-139934 (Azure API Management, CVSS 9.8) and PingIDM flaws CVE-2026-80325 and CVE-2026-80326 (both 9.3) to the Known Exploited Vulnerabilities catalog on December 4, with a December 7 remediation deadline for federal agencies.",
-          "title": "CISA KEV deadline Monday: Azure API Management and PingIDM flaws exploited",
+          "summary": "CISA added CVE-2026-139934 (CVSS 9.8) to the KEV catalog on December 4 with a December 7 remediation deadline. An unauthenticated attacker can perform administrative and secrets-management operations on Azure API Management Classic instances.",
+          "title": "Azure API Management Classic flaw in KEV - rotate secrets today (CVE-2026-139934)",
           "url": "https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability/"
         },
         {
-          "action": "Upgrade TeamCity On-Premises or install the patch plugin, and search teamcity-server.log for entries containing 'of the existing agent, but different authorization token'.",
-          "details": "JetBrains disclosed the flaw on December 2 and said it had seen no exploitation at that time. Fixed versions are TeamCity 2026.1.7, 2026.2.3 and 2026.3; a security patch plugin is available for version 2021.2 or later without a server restart.",
-          "image": "https://assets.testmuai.com/resources/images/JetBrainsTeamCity.png",
+          "action": "Upgrade every VSPC console to 9.3.0.35057 or later and hunt agent-authorisation logs for impersonation sequences.",
+          "details": "The flaws were fixed in August in VSPC 9.3.0.35057; every version 9 build at or before 9.2.1.33875 remains exposed. The two bugs can be chained from no access to code execution on the MSP console.",
+          "image": "https://cdn.prod.website-files.com/6529e10afaacc46ca7410ee3/6559659bcb1ae6c081fde3e9_Veeam-logo-p-1080.png",
           "severity": "Critical",
-          "summary": "Attackers began exploiting CVE-2026-136858 in JetBrains TeamCity On-Premises on December 3, one day after disclosure, according to watchTowr detections. The flaw lets an attacker without a TeamCity account impersonate an authorized build agent.",
-          "title": "JetBrains TeamCity flaw exploited a day after disclosure",
-          "url": "https://cybersecuritynews.com/teamcity-vulnerability-exploited/"
+          "summary": "The Canadian Centre for Cyber Security reported on December 2 that CVE-2026-58073 (CVSS 9.5, unauthenticated agent impersonation and credential theft) and CVE-2026-58072 (CVSS 9.0, file write to RCE) in Veeam Service Provider Console are being exploited in the wild.",
+          "title": "Veeam Service Provider Console flaws now exploited in the wild (CVE-2026-58073 / CVE-2026-58072)",
+          "url": "https://www.n-able.com/blog/reported-exploitation-of-unpatched-veeam-service-provider-console-servers-heres-what-to-know"
         },
         {
-          "action": "Install 3.5.22.50 where available, chase device manufacturers for firmware on embedded controllers, and restrict CODESYS online services to trusted engineering systems until 4.24.0.0 ships.",
-          "details": "Twenty-six CODESYS products are affected. Thirteen Windows-based products are fixed in 3.5.22.50; thirteen Linux and embedded products wait for 4.24.0.0, planned later this month. Public proof-of-concept code was published on December 1 and 4; no in-the-wild exploitation was reported as of December 5, and the CVE is not in CISA KEV.",
-          "image": "https://www.cincinnatistate.edu/wp-content/uploads/2020/11/Here_PLC.jpg",
+          "action": "Upgrade pnpm to 12.10.0 everywhere, including CI; if you cannot, set enable-global-virtual-store to false.",
+          "details": "Exploitation requires enable-global-virtual-store to be on and a fresh or resolving install pulling the malicious package. No confirmed exploitation in the wild has been reported.",
+          "image": "https://oharu121.com/_astro/pnpm-generic.hg0HVgkF_1FI6yf.webp",
           "severity": "Critical",
-          "summary": "An out-of-bounds write in the CODESYS Control runtime's CmpChannelMgr components lets an unauthenticated remote attacker execute arbitrary code on affected PLCs and soft controllers, rated 9.8 by CERT@VDE.",
-          "title": "CODESYS Control pre-auth RCE (CVE-2026-127148, 9.8) - Linux fix still pending",
-          "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127148"
-        },
-        {
-          "action": "Do not download from gskill.com until G.SKILL confirms it is clean. Anyone who installed G.SKILL lighting or control software in the past week should treat the PC as compromised.",
-          "details": "BleepingComputer independently confirmed the modified links. The malicious ZIP contains an unsigned MSI that abuses a digitally signed Twake Desktop executable with a trojanized app.asar archive; the malware persists at startup, contacts privatel11ayer[.]com about every three minutes, and can run JavaScript and download further malware. G.SKILL had not responded at the time of reporting, and how many users downloaded the installers is unknown.",
-          "image": "https://d4s9b1yah7r0c.cloudfront.net/wp-content/uploads/2019/09/GSKILL-CS-Thumbnail_914x714.jpg",
-          "severity": "Critical",
-          "summary": "Software download links on G.SKILL's official website were modified to point to a lookalike domain, gskill[.]cfd (registered December 1), serving installers that install a Windows backdoor instead of G.SKILL software.",
-          "title": "G.SKILL website hacked - downloads served a Windows backdoor",
-          "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
+          "summary": "CVE-2026-145650, published December 6, is a CVSS 10.0 path traversal in pnpm 12.0.0 before 12.10.0: a crafted package version string escapes the Global Virtual Store and can overwrite files such as Git hooks, leading to code execution on developer machines and CI runners.",
+          "title": "Critical pnpm flaw lets malicious packages write outside the store (CVE-2026-145650, CVSS 10.0)",
+          "url": "https://www.abijita.com/critical-pnpm-path-traversal-vulnerability-cve-2026-145650/"
         }
       ],
       "title": "Act on Today"
@@ -45,26 +36,31 @@
     {
       "items": [
         {
-          "details": "The group shared roughly 130 GB of sample data with Reuters, including photos, nearly 1,000 inmate message transcripts and nearly 1,300 video and audio recordings. Jail officials in Texas, Iowa and Oklahoma confirmed the threat wording appeared on devices in three jails. Prodigy Solutions told officials on November 16 of a cybersecurity incident; it told Reuters it could neither confirm nor deny a breach. Reuters verified two inmate communications but could not verify the entire tranche.",
-          "severity": "High",
-          "summary": "Reuters reported that the Iran-linked Handala Team stole inmate data from several US states and used inmate computer tablets to send bomb threats to multiple jails, in what the group described as a supply-chain attack on jail technology providers including Prodigy Solutions.",
-          "title": "Iran-linked Handala claims US jail data theft; bomb threats sent via inmate tablets",
-          "url": "https://www.haaretz.com/us-news/2026-12-05/ty-article/iran-linked-hackers-steal-u-s-inmate-data-send-bomb-threats-to-jails/000001a2-43c2-dd1f-a9a3-cfe732b60000"
+          "action": "Suppliers and customers should plan for phased-restart delays; treat any LG-themed phishing referencing the incident with suspicion.",
+          "details": "The company, a supplier to Tesla, GM and Hyundai, has set up a 24-hour emergency response, says it has deployed a response solution across its systems, and plans a phased restart after safety checks at each facility. No resumption timeline was given; an analyst estimated a revenue hit of about 44 billion won ($33 million) a day from ESS batteries alone. The company assessed the likelihood of data leakage as low.",
+          "image": "https://www.assemblymag.com/ext/resources/images/LGEnergyLansing.jpg?height=635&t=1787180234&width=1200",
+          "severity": "Critical",
+          "summary": "South Korean battery maker LG Energy Solution said on Monday it has suspended all plants at home and abroad after detecting an external cyberattack early on Sunday, pre-emptively shutting down its network systems to prevent further damage.",
+          "title": "LG Energy Solution suspends all plants worldwide after cyberattack",
+          "url": "https://www.reuters.com/world/asia-pacific/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack-2026-12-07/"
         },
         {
-          "details": "This is a threat-intelligence listing of the group's claim, sourced from public leak-site monitoring. No independent confirmation or victim statement was available in the reporting.",
+          "action": "Watch for targeted phishing impersonating Woolworths or Everyday Rewards using the exposed contact details.",
+          "details": "The Dec 4 disclosure said names, dates of birth, addresses, emails, phone numbers and Everyday Rewards card numbers were accessed; credit card information, bank details and passwords were not affected, and New Zealand customers were not affected. Woolworths is working with external experts and Australian authorities.",
+          "image": "https://i0.wp.com/wizarno.com/wp-content/uploads/2026/03/Woolowrths-Australia-Supermarket-STore-Entrance-1024x768.jpg?resize=1024%2C768&ssl=1",
           "severity": "High",
-          "summary": "The Qilin ransomware group has claimed Enteracloud, a US technology organisation, as a victim, in a claim discovered on December 5, 2026.",
-          "title": "Qilin ransomware claim against Enteracloud (unverified claim)",
-          "url": "https://www.hookphish.com/blog/ransomware-group-qilin-hits-enteracloud/"
+          "summary": "Woolworths said on Monday (Dec 7) that a sample of data claimed to relate to the 14 million customers affected by its recent cyber breach had been published online, days after it disclosed unauthorised access to its customer database.",
+          "title": "Woolworths: sample of breached customer data published online",
+          "url": "https://www.channelnewsasia.com/business/australia-woolworths-customer-data-published-online-cyber-attack-6608581"
         },
         {
-          "details": "The listing is captured from the operator's own leak site and had not been publicly disclosed or confirmed by Ochsner at the time it was indexed; the evidence noted was proofs and samples only, with no dump download link.",
-          "image": "https://cdn.securitylab.ru/upload/iblock/d16/09lmtsjvq8sw283hx629q4srf7ft82ng.jpg",
+          "action": "Treat the claim as unverified; research participants should watch for phishing using study-enrolment details ahead of the Dec 8 deadline.",
+          "details": "The group claims the records include names, emails, phone numbers, dates of birth, medical histories, diagnoses, medications and clinical trial data. Mount Sinai has not confirmed the claim, and no regulator or independent party has verified it.",
+          "image": "https://d1fakw34cbtrm5.cloudfront.net/5.1.x-Fellowships/_2000xAUTO_crop_center-center_75_none/Mount-Sinai-Center-for-Headache.webp",
           "severity": "High",
-          "summary": "Ochsner Health, the Louisiana nonprofit health system, was listed on December 5 as a ransomware victim claimed by the Redwire group, based on the operator's leak site.",
-          "title": "REDWIRE ransomware claim against Ochsner Health (unverified claim)",
-          "url": "https://breach.house/ransomware-victim/redwire-ochsner-health-GqzHqkjh4BWU"
+          "summary": "On December 6, the Redwire ransomware group listed Mount Sinai Health System on its leak site, claiming about 2.4 million research and survey records across 141 medical research projects, with a publication deadline of December 8.",
+          "title": "Redwire ransomware group claims Mount Sinai Health System breach (unverified)",
+          "url": "https://www.hookphish.com/blog/ransomware-group-redwire-hits-mount-sinai-health-system/"
         }
       ],
       "title": "Breaches & Ransomware"
@@ -72,33 +68,36 @@
     {
       "items": [
         {
-          "action": "Never install a bank app from a link in an SMS, WhatsApp message or ad - use only the official Play Store listing or the bank's own site, and treat any app asking to read SMS or forward calls as malicious.",
-          "details": "The trojan collects card number, expiry, CVV, holder name, date of birth and mobile number on fake bank screens, copies the SMS inbox including every new OTP, and can forward the victim's calls to the attacker so card-not-present payments can be approved. Builds were created between November 5 and 13, 2026 and were still being updated as of November 23; download and data destinations are set in GitHub-hosted configuration files and Firebase databases, so a removed download can be replaced by editing a single file. Four linked GitHub accounts have been removed and three more reported.",
-          "severity": "Critical",
-          "summary": "CloudSEK uncovered an active campaign targeting customers of Indian banks and card issuers with fake 'card service' Android apps pushed from bank-branded phishing pages offering card protection cancellation, limit upgrades, reward redemption or PIN generation.",
-          "title": "Fake card-service Android apps steal Indian bank customers' cards, OTPs and calls",
-          "url": "https://www.cloudsek.com/blog/fake-card-service-android-apps-target-indian-bank-customers"
-        },
-        {
-          "details": "The leak-site listing claims 704 GB across 743,349 files. This is the group's own claim from public threat-intelligence feeds; no victim statement or independent confirmation was available in the reporting.",
-          "image": "https://easycivil.com/_next/image?url=%2Fimages%2Fcategories%2Fsite-execution.webp&w=3840&q=75",
+          "action": "Treat as an unverified leak-site claim; watch for phishing impersonating Kotak using any circulating email addresses.",
+          "details": "The claim comes only from the group's leak-site listing as tracked by threat-intelligence feeds; Kotak has not confirmed any breach, and no data sample or scale beyond the 474-email claim has been verified.",
+          "image": "https://msmunifyportal.blob.core.windows.net/msmunifyportal/2026/08/Kotak_Mahindra_Bank_logo-scaled.png",
           "severity": "High",
-          "summary": "Bauer Engineering India Private, the Gurgaon-based civil engineering and construction firm, was claimed as a ransomware victim by the Global Secret Group in a claim discovered on December 4, 2026.",
-          "title": "Global Secret Group ransomware claim against Bauer Engineering India (unverified claim)",
-          "url": "https://www.hookphish.com/blog/ransomware-group-global-secret-group-hits-bauer-engineering-india-private/"
+          "summary": "The MedusaLocker ransomware group added kotak.com to its leak site on December 6, claiming roughly 474 extracted emails from the Indian financial services organisation.",
+          "title": "MedusaLocker lists Kotak on its leak site (unverified claim)",
+          "url": "https://www.hookphish.com/blog/ransomware-group-medusalocker-hits-kotak/"
         },
         {
-          "details": "Police said accounts linked to the main accused and his firms were tied through the National Cyber Crime Reporting Portal to fraud complaints totalling Rs 21.78 crore, with victims also in Maharashtra, Kerala, Gujarat, Telangana, Delhi and Karnataka. The raid seized 16 computer sets, nine laptops, 1,555 SIM cards, nine mobile phones, 16 bank chequebooks and six fingerprint scanners. An FIR was registered on December 5 under the BNS and IT Act.",
-          "image": "https://the420.in/wp-content/uploads/2026/03/ngp.webp",
+          "action": "Indian banks and NBFCs should expect auditor-verification demands on known gaps, with third-party access oversight a named focus.",
+          "details": "Deputy Governor J Swaminathan said at the post-monetary-policy press conference on Friday that the vulnerability in question is known and entities must verify and confirm through auditors that it does not exist in their systems. The RBI said it is closely watching recent cybersecurity incidents and issuing advisories based on emerging threats.",
+          "image": "https://media.fortuneindia.com/fortune-india/2025-08-13/dtmuvjuz/shutterstock1219445143776788799016.jpeg?w=640&auto=format,compress&q=80",
+          "severity": "High",
+          "summary": "The Reserve Bank of India has asked banks and non-bank lenders to get their systems independently verified by auditors to immediately plug known cybersecurity gaps, particularly around inadequate safeguards and weak oversight of third-party access.",
+          "title": "RBI asks banks and lenders to plug known cybersecurity gaps",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-asks-banks-lenders-to-plug-cybersecurity-gaps/articleshow/136469449.cms"
+        },
+        {
+          "action": "Toll operators and contractors should audit plaza-server hardening and watch for toll-dues phishing, the realistic user-facing risk identified in the analysis.",
+          "details": "Researchers at Apiiro recovered the commands from public GitHub repositories used as command channels. The files were requested, not proven taken - exfiltrated data went to private servers researchers did not access. The machine could not be tied to a named victim organisation, and no Indian agency, bank or toll operator has commented publicly. Tag balances and trip records do not live on a toll-plaza computer.",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNDzfSWdg6-NYtDR8ENDZ8TWkY_epRlvXGB4OwuogecFODyMlVqDznzXQLbuOp5MLPqm9vcwmUynH0fQkJbuY_XOO-j0nEbS2DcoAn_FHgiKnmDcUEGuC-8fU6rkIwGHDtHlR1-ff5_PtoiBFFPJE0ENrZ-7_ZtoU1k-ICTZLOvd27KLAzDkAlk2ACakPQ/w1200-h630-p-k-no-nu/tol.jfif",
           "severity": "Medium",
-          "summary": "Nagpur Cyber Police raided an office in Juni Bagadganj on December 5 and busted a cyber fraud operation involving transactions of Rs 21.78 crore, targeting American citizens through fake loan applications; two people were arrested.",
-          "title": "Nagpur cyber police bust Rs 21.78 crore fraud ring targeting US citizens",
-          "url": "https://www.rediff.com/news/report/major-cyber-fraud-busted-in-nagpur-rs-2178-crore/20261205.htm"
+          "summary": "Analysis published December 4 of the Operation ShadowCloud espionage campaign found one Indian asset among 80,409 decoded operator commands: the configuration files of a toll-plaza server in the national electronic toll collection (NETC/FASTag) system were requested by the operators.",
+          "title": "Operation ShadowCloud: toll-plaza server in India's NETC chain was targeted for its config files",
+          "url": "https://cyber.cashlessconsumer.in/pages/netc-shadowcloud.html"
         }
       ],
       "title": "India"
     }
   ],
-  "subtitle": "Sunday, December 6 - Here's what's worth your attention today.",
+  "subtitle": "Monday, December 7 — KEV deadlines land today, a battery giant halts worldwide, and a sample of Woolworths data surfaces.",
   "title": "Morning Cybersecurity Digest"
 }

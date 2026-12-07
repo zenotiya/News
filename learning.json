@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-06",
-  "count": 66,
+  "updated": "2026-12-07",
+  "count": 67,
   "items": [
+    {
+      "date": "2026-12-07",
+      "topic": "DFIR",
+      "title": "Timestomp-resistant NTFS timelines",
+      "what": "$STANDARD_INFORMATION timestamps are user-writable (SetFileTime / timestomp tools), $FILE_NAME timestamps are kernel-updated only on rename/move - divergence between the two, plus USN Journal and $LogFile sequence triangulation, exposes backdated drops even when the file's displayed times look clean"
+    },
     {
       "date": "2026-12-06",
       "topic": "Active Directory & identity",
