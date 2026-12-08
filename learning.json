@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-07",
-  "count": 67,
+  "updated": "2026-12-08",
+  "count": 68,
   "items": [
+    {
+      "date": "2026-12-08",
+      "topic": "Red team operations & C2",
+      "title": "Sleep obfuscation / sleep masking",
+      "what": "beacons encrypt their own memory while idle (Ekko/Zilean timer-queue and Cronos APC techniques, plus FOLIAGE/Parallel loading variants) so EDR memory scanners only ever see encrypted, non-executable pages - the implant is plaintext only for the brief window it wakes to work; detection pivots to timer/APC anomalies, ROP-like call stacks during sleep, and pages flipping RX->RW->encrypted on a beacon interval"
+    },
     {
       "date": "2026-12-07",
       "topic": "DFIR",

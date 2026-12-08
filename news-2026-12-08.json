@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-08",
+  "sections": [
+    {
+      "items": [
+        {
+          "action": "Check every Exchange server's mitigation status (Get-ExchangeServer | Format-List Name,MitigationsApplied,MitigationsBlocked), re-apply the emergency mitigation where blocked, and plan migration off Exchange 2016/2019.",
+          "details": "CISA added the flaw to the Known Exploited Vulnerabilities catalog on December 7 with a December 10 due date. There is no permanent patch; Microsoft re-enabled the May CVE-2026-42897 mitigation via the Exchange Emergency Mitigation Service. Exchange Online is unaffected, and Exchange 2016/2019 will not get a fix. Servers where the May mitigation was removed and blocked will not receive the re-enabled protection automatically.",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/2/20/Clintonemail.com_Outlook_Web_App.png",
+          "severity": "Critical",
+          "summary": "Microsoft confirmed attackers are exploiting CVE-2026-145693 (CVSS 9.3), a cross-site scripting flaw in Outlook on the web for on-premises Exchange Server Subscription Edition at every update level. A crafted email can run script in a reader's webmail session and read or send mail as that user, with no attacker account needed.",
+          "title": "Exchange OWA zero-day CVE-2026-145693 exploited, no patch yet",
+          "url": "https://stackurity.ai/blog/exchange-owa-zero-day-cve-2026-145693-exploited-no-patch/"
+        },
+        {
+          "action": "Update all TeamViewer clients to the fixed builds (desktop 15.84.7 or later); if a device cannot be patched today, stop the TeamViewer application and services until it can.",
+          "details": "The flaw was reported through TeamViewer's bug bounty on December 4 and the company said it had no indication of exploitation at publication. Desktop Full Client, Host and QuickSupport are fixed in 15.84.7; Android QuickSupport in 15.84.325 and iOS QuickSupport in 15.84.419. As a precaution, unpatched devices now only accept connections from partners that have connected before - that does not replace updating.",
+          "image": "https://www.realclipart.com/png/full/192-1928967_teamviewer-logo-png.png",
+          "severity": "Critical",
+          "summary": "TeamViewer released fixes on December 7 for CVE-2026-125690, a vulnerability chain scoring the maximum CVSS 10.0 that lets an unauthenticated attacker run code over a network on clients used with TeamViewer Remote, Tensor and ONE, with no user interaction.",
+          "title": "TeamViewer patches CVSS 10.0 remote code execution chain",
+          "url": "https://cybersecuritynews.com/teamviewer-remote-code-execution/"
+        },
+        {
+          "action": "Triage internet- and storage-facing Linux hosts first, especially NVMe-oF and SRP targets and Bluetooth-exposed systems, and move to a fixed kernel branch.",
+          "details": "Standouts include CVE-2026-143511, CVE-2026-143512 and CVE-2026-143513 (all 9.8) in the NVMe over Fabrics target file backend, and CVE-2026-143553 (9.8) and CVE-2026-143551 (9.4) in ib_srpt. Fixes cluster on 6.1.194, 6.6.164, 6.12.121, 6.18.67 and 7.3.8. Severities are KernelScan provisional assessments and NVD may revise them.",
+          "severity": "High",
+          "summary": "The Linux kernel project published 350 CVEs on December 7, with 11 provisionally rated Critical and 168 rated 7.0 or higher; NVD had scored none of them at analysis time. Five Criticals sit in storage targets - NVMe over Fabrics and the SCSI RDMA Protocol target.",
+          "title": "Linux kernel publishes 350 CVEs in one day, 11 rated Critical",
+          "url": "https://www.kernelscan.io/blog/linux-kernel-cve-batch-december-7-2026-product-triage"
+        }
+      ],
+      "title": "Act on Today"
+    },
+    {
+      "items": [
+        {
+          "action": "Pin exact known-good versions of affected HashiCorp products and providers, keep Terraform lock files committed, and pause automatic upgrades until HashiCorp confirms the exposed credentials have been rotated.",
+          "details": "Aikido Security, which disclosed the findings on December 7, said run logs show credentials leaving at least six repositories: Vault, Packer, the developer portal, and the AWS, Google Cloud and Azure Terraform providers. Aikido found no malicious code in default or release branches or published releases, and HashiCorp and IBM had not publicly commented at the time of reporting.",
+          "image": "https://habrastorage.org/getpro/habr/upload_files/ad3/1a6/39d/ad31a639d04a2edea7ed275261597446.png",
+          "severity": "Critical",
+          "summary": "Attackers compromised two HashiCorp bot accounts on December 5 and pushed malicious branches into at least 12 repositories, using GitHub Actions workflows and Go test files to steal CI/CD secrets - reportedly including production and staging release signing keys and Signore signing-service credentials.",
+          "title": "HashiCorp GitHub breach exposes Terraform and Vault release signing keys",
+          "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+        },
+        {
+          "action": "Health-sector clients using REDCap or similar research platforms should review access logs and segmentation for research servers holding patient-linked data.",
+          "details": "Federal and state lawsuits filed in recent days accuse the university of failing to protect the records. URMC's REDCap research server was taken offline on November 23 after an issue was identified. RedWire is described as a newly emerged ransomware and extortion group also tied to claims against other US health systems.",
+          "image": "https://slamcoll.com/wp-content/uploads/2024/11/URMC-Blog-1-2048x1170.jpg",
+          "severity": "High",
+          "summary": "A group calling itself RedWire says it leaked 3,421,361 records from 521 University of Rochester Medical Center research projects, including patient records linked to treatment programs and medication. URMC confirmed suspicious activity involving a server running research-related software and said the matter is under investigation with law enforcement informed.",
+          "title": "RedWire claims 3.4 million URMC patient research records leaked",
+          "url": "https://www.wamc.org/2026-12-07/group-claims-massive-hack-release-of-urmc-patient-research-data"
+        },
+        {
+          "action": "Watch for official notifications if you or clients have ties to the practice network, and treat any related phishing using medical details as suspect.",
+          "details": "The network reported the attack around November 18 and took core systems offline; patients were emailed on November 30 that their data had been stolen. Data involved includes names, addresses, dates of birth, contact details and medical documents such as diagnoses and treatment plans. Prosecutors said the attacker is not yet identified and had not confirmed publication of stolen data as of December 6; the operator estimated roughly 15 percent of patient data was confirmed accessed, so 225,000 is an upper bound.",
+          "image": "https://www.muenchen-klinik.de/fileadmin/_processed_/c/0/csm_080018-KT-00440_uni-Galerie_9a9843be95.jpg",
+          "severity": "High",
+          "summary": "Bavarian prosecutors said a ransomware attack on the Sonnen-Gesundheitszentrum network of more than 40 doctors' practices and care centres across Munich and southern Bavaria may have exposed data on up to 225,000 patients, with extortion attempts made.",
+          "title": "Sonnen clinic ransomware may have exposed up to 225,000 patients in Germany",
+          "url": "https://www.cyberbreaches.org/en/incidents/sonnen-gesundheitszentrum-2026-12-04"
+        }
+      ],
+      "title": "Breaches & Ransomware"
+    },
+    {
+      "items": [
+        {
+          "action": "Install the December 2026 Android security update and confirm the patch level is 2026-12-01 or later on personal and managed devices.",
+          "details": "Devices running Android 17 QPR2 with patch level 2026-12-01 or later have fixes for all 85 issues. The warning applies to individuals and organisations using Android smartphones, tablets, smartwatches and other connected devices.",
+          "image": "https://www.androidauthority.com/wp-content/uploads/2024/03/Security-Update-Available-675w-380h.jpg.webp",
+          "severity": "Critical",
+          "summary": "CERT-In issued vulnerability note CIVN-2026-0590 on December 7 covering Android 17 QPR2 devices with a security patch level older than December 1, 2026. Google's December bulletin fixes 85 vulnerabilities, including one Critical privilege-escalation flaw, CVE-2026-45530, in the System component.",
+          "title": "CERT-In flags 85 flaws in Android 17, asks users to install December patch",
+          "url": "https://www.moneycontrol.com/technology/cert-in-flags-multiple-security-flaws-in-android-17-asks-users-to-install-december-patch-article-14097827.html/amp"
+        },
+        {
+          "action": "BFSI clients should review payment API authentication, beneficiary-change controls and real-time fraud monitoring, and confirm their six-hour incident reporting path to CERT-In.",
+          "details": "The Indian Cybercrime Coordination Centre (I4C) and CERT-In urged banks, NBFCs and fintech platforms to strengthen API security, authentication and real-time fraud monitoring, and to report incidents within six hours. I4C's National Threat Analysis Unit had flagged a similar trend of financial attacks in a separate advisory in early November.",
+          "severity": "High",
+          "summary": "Indian cyber agencies warned on December 7 that attackers are increasingly exploiting vulnerabilities in banking systems and payment APIs, with AI agents able to automate large volumes of unauthorised financial transactions within seconds.",
+          "title": "I4C and CERT-In warn banks of AI-powered attacks on payment APIs",
+          "url": "https://newsable.asianetnews.com/india/agencies-warn-of-ai-powered-cyber-attacks-on-indian-banking-systems-articleshow-uayo1rh"
+        },
+        {
+          "action": "Hospitals running Shivam's NeoSoft platform should seek written assurance on scope, preserve logs, and prepare patient-notification plans in case the claim is substantiated.",
+          "details": "The claim, flagged by the Dark Web Intelligence account on X, advertises 24.5 GB of data (over 100 GB uncompressed) allegedly taken in November 2026 from data covering more than 264 hospitals, including about 230,000 PAN numbers. Shivam, operating since 2002, says it serves over 1,000 hospitals across 106 cities; the figures and claims remain unverified and under investigation, per the company's December 7 updated response to MediaNama.",
+          "image": "https://diplomacybeyond.com/wp-content/uploads/2018/05/healthcare.jpg",
+          "severity": "High",
+          "summary": "Hyderabad-based hospital software vendor Shivam Medisoft confirmed it received an extortion demand after a threat actor claimed to be selling 13.6 million patient records allegedly stolen from its systems. The company said it reported the matter to CERT-In and law enforcement, and that its forensic and red-team review so far has not confirmed clinical data was taken.",
+          "title": "Shivam Medisoft confirms extortion demand over alleged 13.6M-record breach",
+          "url": "https://www.medianama.com/2026/12/223-shivam-medisoft-extortion-data-breach/"
+        }
+      ],
+      "title": "India"
+    }
+  ],
+  "subtitle": "Tuesday, December 8 - Exchange zero-day under attack, a CVSS 10.0 TeamViewer flaw, and HashiCorp signing keys exposed.",
+  "title": "Morning Cybersecurity Digest"
+}
