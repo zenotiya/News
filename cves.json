@@ -1,54 +1,55 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "items": [
     {
-      "id": "CVE-2026-139934",
-      "summary": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network. CISA added it to the Known Exploited Vulnerabilities catalog on December 4 with a December 7 remediation deadline; Microsoft fixed the platform on November 19, but secrets stored in APIM may already have been exposed.",
+      "id": "CVE-2026-124048",
+      "summary": "In Progress WhatsUp Gold versions prior to 26.1.0, an insecure deserialization vulnerability exists in a network backup service. An unauthenticated remote attacker can execute arbitrary code; Progress fixed it in 26.1.0 and says upgrading with the full installer is the only remediation. Published December 7.",
       "cvss": 9.8,
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
-      "plain": "Azure API Management lets an outsider with no account carry out admin actions and reach stored secrets - rotate APIM and Key Vault secrets now.",
-      "product": "Azure API Management (APIM)"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124048",
+      "plain": "Progress WhatsUp Gold lets an outsider with no account run their own code on the monitoring server - upgrade to the fixed release now.",
+      "product": "Progress WhatsUp Gold",
+      "versions": "Before 26.1.0"
     },
     {
-      "id": "CVE-2026-127148",
-      "summary": "The CmpChannelMgr and CmpChannelMgrEmbedded components of the CODESYS Control runtime perform improper length checking on online service packets, resulting in an out-of-bounds write that an unauthenticated remote attacker can exploit to execute arbitrary code. Windows products are fixed in 3.5.22.50; the Linux-based fix, 4.24.0.0, is planned for December 2026.",
+      "id": "CVE-2026-64854",
+      "summary": "Versity Gateway, an S3 object storage server, builds an LDAP search filter from an unescaped access-key ID before the request signature is verified in versions prior to 1.7.0. An unauthenticated attacker can use the differing error responses as an oracle to recover LDAP-backed users' S3 secret keys and then authenticate with the victim's privileges; fixed in 1.7.0. Published December 7.",
       "cvss": 9.8,
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127148",
-      "plain": "CODESYS industrial controllers let an outsider with no account run their own code on the controller - update now and shield any unpatched controllers.",
-      "product": "CODESYS Control RTE (SL) / CODESYS Control Win (SL) / CODESYS Control for Linux SL",
-      "versions": "3.0.0.0–before 3.5.22.50 · 3.5.0.0–before 4.24.0.0"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64854",
+      "plain": "Versity Gateway lets an outsider with no account extract other users' storage access keys and sign in as them - upgrade now.",
+      "product": "Versity Gateway",
+      "versions": "Before 1.7.0"
     },
     {
-      "id": "CVE-2026-126756",
-      "summary": "The Listdom WordPress plugin is vulnerable to deserialization of untrusted data in all versions up to and including 6.4.0 via its unauthenticated search handler, allowing unauthenticated attackers to achieve remote code execution on default setups by chaining several weaknesses in the plugin. Published December 2.",
+      "id": "CVE-2026-130001",
+      "summary": "Mustache for Ruby, a logic-less template library, allows an attacker who controls a template string to chain built-in reflection and metaprogramming methods to reach objects and functions not passed to the template, in versions prior to 1.1.3. The advisory demonstrates arbitrary code execution in the Ruby application's context; fixed in 1.1.3. Published December 7.",
       "cvss": 9.8,
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126756",
-      "plain": "The Listdom WordPress plugin lets a visitor with no account run their own code on the website server - update or remove the plugin now.",
-      "product": "Listdom: AI-powered Business Directory with Classifieds Ads Listings",
-      "versions": "Up to and including 6.4.0"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130001",
+      "plain": "The Mustache template library for Ruby lets someone who controls a template run their own code inside the app - update the library now.",
+      "product": "Mustache for Ruby",
+      "versions": "Before 1.1.3"
     },
     {
-      "id": "CVE-2026-58073",
-      "summary": "A vulnerability in Veeam Service Provider Console allows an unauthenticated attacker to impersonate a managed agent and obtain that agent's credentials. Canada's Cyber Centre updated its advisory on December 2 to report both this flaw and CVE-2026-58072 are being exploited in the wild; both are fixed in 9.3.0.35057, with no fix for the 9.2 line.",
-      "cvss": 9.5,
+      "id": "CVE-2026-133539",
+      "summary": "Mogh Tech's Komodo Periphery v1.19.5 does not require authentication on its HTTP JSON-RPC endpoint when no passkeys are configured, which is the shipped default. An unauthenticated remote attacker can run arbitrary commands as root inside Periphery, or open an interactive root terminal, and may take control of the Docker host where the socket is mounted; the endpoint was removed in Periphery v2.0.0. Published December 7.",
+      "cvss": 9.8,
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
-      "plain": "Veeam Service Provider Console lets an outsider pose as a backup agent and steal its credentials, and attackers are already using it - upgrade now.",
-      "product": "Veeam Service Provider Console",
-      "versions": "9.2.1.33875 and earlier version 9 builds"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133539",
+      "plain": "Komodo Periphery lets an outsider with no account take full control of the server agent and possibly its host - move off the old version now.",
+      "product": "Komodo Periphery",
+      "versions": "1.19.5 · v1 releases"
     },
     {
-      "id": "CVE-2026-144937",
-      "summary": "A vulnerability in Tenda AC5 03.03.14.11 affects the app_set_ucloud_info_manage_en function of the ucloud component, leading to a stack-based buffer overflow. The attack can be executed remotely; published December 5.",
-      "cvss": 9.4,
+      "id": "CVE-2026-129817",
+      "summary": "An improper authentication vulnerability in Apache Submarine allows authorization rules on the API to be bypassed, affecting all versions. Apache Submarine was retired to the Apache Attic in 2024, so no fix will be released; Apache recommends finding an alternative or restricting access to trusted users. Disclosure coverage December 7.",
+      "cvss": 9.8,
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144937",
-      "plain": "The Tenda AC5 router lets a remote attacker corrupt its memory and potentially take it over - check for a firmware update and restrict remote access.",
-      "product": "Tenda AC5",
-      "versions": "03.03.14.11"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129817",
+      "plain": "Apache Submarine lets an outsider bypass its sign-in checks and use its API, and no patch is coming - isolate or retire it now.",
+      "product": "Apache Submarine",
+      "versions": "All versions"
     }
   ]
 }

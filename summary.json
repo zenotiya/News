@@ -5,37 +5,37 @@
   "worst_cvss": 9.8,
   "priorities": [
     {
-      "id": "CVE-2026-139934",
+      "id": "CVE-2026-124048",
       "cvss": 9.8,
-      "summary": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network. CISA added it to the Known Exploited Vulnerabilities catalog on December 4 with a December 7 remediation deadline; Microsoft fixed the platform on November 19, but secrets stored in APIM may already have been exposed.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
-      "plain": "Azure API Management lets an outsider with no account carry out admin actions and reach stored secrets - rotate APIM and Key Vault secrets now.",
-      "product": "Azure API Management (APIM)",
-      "versions": null
+      "summary": "In Progress WhatsUp Gold versions prior to 26.1.0, an insecure deserialization vulnerability exists in a network backup service. An unauthenticated remote attacker can execute arbitrary code; Progress fixed it in 26.1.0 and says upgrading with the full installer is the only remediation. Published December 7.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124048",
+      "plain": "Progress WhatsUp Gold lets an outsider with no account run their own code on the monitoring server - upgrade to the fixed release now.",
+      "product": "Progress WhatsUp Gold",
+      "versions": "Before 26.1.0"
     },
     {
-      "id": "CVE-2026-127148",
+      "id": "CVE-2026-64854",
       "cvss": 9.8,
-      "summary": "The CmpChannelMgr and CmpChannelMgrEmbedded components of the CODESYS Control runtime perform improper length checking on online service packets, resulting in an out-of-bounds write that an unauthenticated remote attacker can exploit to execute arbitrary code. Windows products are fixed in 3.5.22.50; the Linux-based fix, 4.24.0.0, is planned for December 2026.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127148",
-      "plain": "CODESYS industrial controllers let an outsider with no account run their own code on the controller - update now and shield any unpatched controllers.",
-      "product": "CODESYS Control RTE (SL) / CODESYS Control Win (SL) / CODESYS Control for Linux SL",
-      "versions": "3.0.0.0–before 3.5.22.50 · 3.5.0.0–before 4.24.0.0"
+      "summary": "Versity Gateway, an S3 object storage server, builds an LDAP search filter from an unescaped access-key ID before the request signature is verified in versions prior to 1.7.0. An unauthenticated attacker can use the differing error responses as an oracle to recover LDAP-backed users' S3 secret keys and then authenticate with the victim's privileges; fixed in 1.7.0. Published December 7.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64854",
+      "plain": "Versity Gateway lets an outsider with no account extract other users' storage access keys and sign in as them - upgrade now.",
+      "product": "Versity Gateway",
+      "versions": "Before 1.7.0"
     },
     {
-      "id": "CVE-2026-126756",
+      "id": "CVE-2026-130001",
       "cvss": 9.8,
-      "summary": "The Listdom WordPress plugin is vulnerable to deserialization of untrusted data in all versions up to and including 6.4.0 via its unauthenticated search handler, allowing unauthenticated attackers to achieve remote code execution on default setups by chaining several weaknesses in the plugin. Published December 2.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126756",
-      "plain": "The Listdom WordPress plugin lets a visitor with no account run their own code on the website server - update or remove the plugin now.",
-      "product": "Listdom: AI-powered Business Directory with Classifieds Ads Listings",
-      "versions": "Up to and including 6.4.0"
+      "summary": "Mustache for Ruby, a logic-less template library, allows an attacker who controls a template string to chain built-in reflection and metaprogramming methods to reach objects and functions not passed to the template, in versions prior to 1.1.3. The advisory demonstrates arbitrary code execution in the Ruby application's context; fixed in 1.1.3. Published December 7.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130001",
+      "plain": "The Mustache template library for Ruby lets someone who controls a template run their own code inside the app - update the library now.",
+      "product": "Mustache for Ruby",
+      "versions": "Before 1.1.3"
     }
   ],
   "model": {
-    "name": "Chronos-3",
-    "summary": "Amazon released Chronos-3 on December 4, the third generation of its open time series forecasting family, in five sizes under Apache 2.0. Its new feature is steering: plain-text notes about holidays, policy changes or deployments can be folded into a forecast instead of being hand-built as numerical data.",
-    "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
-    "plain": "An open forecasting model clients can use to predict demand, sales or workloads, and adjust those forecasts using plain-English notes about upcoming events."
+    "name": "HappyWan",
+    "summary": "Alibaba launched HappyWan on December 7, the successor to Wan 3 and the fourth generation of its Wan video series. It generates up to 45 seconds of consistent video with native dialogue, music and sound in one pass, takes up to 70 image, video and audio references, and can edit or extend existing clips - it is live on fal, Runway and Alibaba Cloud Model Studio.",
+    "url": "https://fal.ai/learn/devs/happywan",
+    "plain": "A video model clients can use to produce longer marketing, product and training videos with sound in a single go, instead of stitching together many short clips."
   }
 }

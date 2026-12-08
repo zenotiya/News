@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "items": [
     {
-      "name": "Chronos-3",
-      "summary": "Amazon released Chronos-3 on December 4, the third generation of its open time series forecasting family, in five sizes under Apache 2.0. Its new feature is steering: plain-text notes about holidays, policy changes or deployments can be folded into a forecast instead of being hand-built as numerical data.",
-      "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
-      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-8922-8-scaled.png",
-      "plain": "An open forecasting model clients can use to predict demand, sales or workloads, and adjust those forecasts using plain-English notes about upcoming events."
+      "name": "HappyWan",
+      "summary": "Alibaba launched HappyWan on December 7, the successor to Wan 3 and the fourth generation of its Wan video series. It generates up to 45 seconds of consistent video with native dialogue, music and sound in one pass, takes up to 70 image, video and audio references, and can edit or extend existing clips - it is live on fal, Runway and Alibaba Cloud Model Studio.",
+      "url": "https://fal.ai/learn/devs/happywan",
+      "image": "https://fal.ai/learn/devs/happywan/opengraph-image?840e62b74fecee43",
+      "plain": "A video model clients can use to produce longer marketing, product and training videos with sound in a single go, instead of stitching together many short clips."
     },
     {
-      "name": "Qwen4-35B-A3B",
-      "summary": "Alibaba's Qwen team released Qwen4-35B-A3B on December 4, the first open-weight model in the Qwen4 family, under Apache 2.0 on Hugging Face and ModelScope. The multimodal model reads text, images and video and is aimed at agentic work, long-document analysis and enterprise knowledge bases, with day-one support in vLLM, SGLang, Ollama and other runtimes.",
-      "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
-      "image": "https://www.intelligentliving.co/wp-content/uploads/2026/12/qwen-4-35b-hybrid-moe-diagram.jpg",
-      "plain": "A free open model clients can run on their own hardware to analyse long documents, images and video without sending that data to a cloud provider."
+      "name": "Cohere Transcribe 2 and Transcribe 2 Nano",
+      "summary": "Cohere released Transcribe 2 and Transcribe 2 Nano on December 7, two open-weight speech recognition models under Apache 2.0 with weights on Hugging Face. They add word-level timestamps, automatic language detection and verbatim or cleaned-up transcripts, and the smaller Nano version is built to run on consumer and edge devices.",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/37b39b4dbc602a7cf4db2d5034439fec63629787-3840x2160.png?rect=0,72,3840,2016&w=1200&h=630&q=80&fit=crop&auto=format",
+      "plain": "Open speech-to-text models clients can run in their own systems to turn calls, meetings and recordings into searchable text without sending audio to an outside service."
     },
     {
-      "name": "MedGemma 2",
-      "summary": "Google released MedGemma 2 on December 3, its most capable open model for health AI developers, built on Gemma 4 in server and on-device sizes. It adds native medical tool calling, so clinical apps can query authorised patient records, run clinical calculations and cite hospital guidelines, including fully offline.",
-      "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
-      "image": "https://i.gzn.jp/img/2026/12/04/google-deepmind-medgemma-2/00.png",
-      "plain": "An open model for building healthcare tools that help clinicians find patient information and check guidelines, while patient data stays inside the hospital's own systems."
+      "name": "Vernier",
+      "summary": "Ai2 released Vernier, an open research model that turns NOAA's 3 km HRRR weather forecast into 100 m maps of temperature, dew point and wind for up to 48 hours ahead. It ships as deterministic and ensemble versions with six checkpoints, code and training data public, aimed at wildfire, agriculture and urban heat work.",
+      "url": "https://huggingface.co/allenai/vernier",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/allenai/vernier.png",
+      "plain": "An open weather model that gives clients far more local detail from public forecasts, useful for planning work affected by wind, heat and frost."
     },
     {
-      "name": "Molmo 3",
-      "summary": "Ai2 released Molmo 3 on December 3, an open vision-language family in 4B and 8B sizes with weights, training data and code published under Apache 2.0. It adds 3D understanding to image and video skills - estimating depth and surface orientation, matching points across camera views and grounding objects - aimed at robotics, augmented reality and 3D reconstruction.",
-      "url": "https://allenai.org/blog/molmo3",
-      "image": "https://gpujournal.ai/assets/img/molmo-3-dec-3.png",
-      "plain": "An open vision model clients can use to build systems that understand where things are in a scene, for uses such as warehouse robots, inspections and augmented reality."
+      "name": "Prelude 9B",
+      "summary": "OpenEuroLLM, a European consortium, announced Prelude 9B on December 2, its first official model - a fully open base model released under Apache 2.0 with its training data, code, logs and evaluation scores. There is no instruction-tuned version yet, so it is a foundation for fine-tuning rather than a ready chatbot.",
+      "url": "https://www.digitalapplied.com/blog/prelude-9b-openeurollm-open-european-base-model",
+      "image": "https://www.digitalapplied.com/blog/prelude-9b-openeurollm-open-european-base-model/article-image",
+      "plain": "A fully open European base model clients can fine-tune for their own language and document work, with a clear public record of how it was trained."
     },
     {
-      "name": "Amazon Ergo",
-      "summary": "Amazon introduced Ergo at re:Invent on December 1, its first open-weights foundation model, built for software engineering and long-running agent work. The weights are downloadable for self-hosting or fine-tuning, and the model is also generally available on Amazon Bedrock, served on AWS Trainium3 chips.",
-      "url": "https://appdevelopermagazine.com/Amazon-Unveils-Ergo-an-Open-Weights-Model-for-Coding-Agents/",
-      "image": "https://news-cdn.moonbeam.co/stargate/?q=25&w=750&p=%2Fabstract%2Dglowing%2Dneural%2Dnetwork%2Dai%2Dmodel%2Dconcept%5Feus5slxe%2Ejpg",
-      "plain": "A coding and agent model clients can run on AWS or on their own systems to automate software work while keeping control of their code and data."
+      "name": "DR Tulu 2",
+      "summary": "Ai2 released DR Tulu 2, an open deep research agent, together with DR-Anything, a framework that builds simulated search environments for training. The agent was trained entirely in those simulated environments instead of on the live web, and Ai2 released the model weights, training infrastructure and environments for others to reproduce and extend.",
+      "url": "https://allenai.org/blog/dr-tulu2",
+      "image": "https://www.datocms-assets.com/64837/1796102047-00_hero_yuvphcg1dbpa.png",
+      "plain": "An open research agent clients can adapt to search, read and summarise sources on a topic, producing cited research briefs at low running cost."
     }
   ]
 }
