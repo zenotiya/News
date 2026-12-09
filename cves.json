@@ -1,55 +1,54 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "items": [
     {
-      "id": "CVE-2026-124048",
-      "summary": "In Progress WhatsUp Gold versions prior to 26.1.0, an insecure deserialization vulnerability exists in a network backup service. An unauthenticated remote attacker can execute arbitrary code; Progress fixed it in 26.1.0 and says upgrading with the full installer is the only remediation. Published December 7.",
       "cvss": 9.8,
+      "id": "CVE-2026-24224",
+      "plain": "NVIDIA CUDA-Quantum lets an outsider with no account run their own commands on the host computer - update it now.",
+      "product": "NVIDIA CUDA-Quantum",
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124048",
-      "plain": "Progress WhatsUp Gold lets an outsider with no account run their own code on the monitoring server - upgrade to the fixed release now.",
-      "product": "Progress WhatsUp Gold",
-      "versions": "Before 26.1.0"
+      "summary": "NVIDIA CUDA-Quantum contains an OS command injection vulnerability (CWE-829) that a remote attacker can trigger with no login and no user interaction, potentially leading to code execution, privilege escalation, information disclosure, data tampering or denial of service. NVIDIA disclosed it on December 8 as part of a 19-flaw AI software bulletin set.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-24224",
+      "versions": "0 - 0.14.2"
     },
     {
-      "id": "CVE-2026-64854",
-      "summary": "Versity Gateway, an S3 object storage server, builds an LDAP search filter from an unescaped access-key ID before the request signature is verified in versions prior to 1.7.0. An unauthenticated attacker can use the differing error responses as an oracle to recover LDAP-backed users' S3 secret keys and then authenticate with the victim's privileges; fixed in 1.7.0. Published December 7.",
       "cvss": 9.8,
+      "id": "CVE-2026-142748",
+      "plain": "Microsoft ASP.NET on .NET Framework lets an outsider with no account run their own code on the web server - apply the December 8 fix now.",
+      "product": "ASP.NET on .NET Framework",
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64854",
-      "plain": "Versity Gateway lets an outsider with no account extract other users' storage access keys and sign in as them - upgrade now.",
-      "product": "Versity Gateway",
-      "versions": "Before 1.7.0"
+      "summary": "A code injection vulnerability in ASP.NET on Microsoft .NET Framework lets an unauthenticated attacker execute code on the server over the network by sending a specially crafted request to an affected application that allows runtime compilation. Microsoft published fixed builds on December 8, along with Azure WAF rules that complement, but do not replace, patching.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+      "versions": "3.5 · 4.6.2 - 4.8.1"
     },
     {
-      "id": "CVE-2026-130001",
-      "summary": "Mustache for Ruby, a logic-less template library, allows an attacker who controls a template string to chain built-in reflection and metaprogramming methods to reach objects and functions not passed to the template, in versions prior to 1.1.3. The advisory demonstrates arbitrary code execution in the Ruby application's context; fixed in 1.1.3. Published December 7.",
       "cvss": 9.8,
+      "id": "CVE-2026-133538",
+      "plain": "Komodo lets an outsider who knows its published default sign-in secret pose as any user, including the system account - set a unique secret and restart now.",
+      "product": "Komodo",
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130001",
-      "plain": "The Mustache template library for Ruby lets someone who controls a template run their own code inside the app - update the library now.",
-      "product": "Mustache for Ruby",
-      "versions": "Before 1.1.3"
+      "summary": "Mogh Tech's Komodo ships with a published default value for the secret used to sign login tokens (CWE-1392). A deployment that keeps that default lets an unauthenticated attacker create valid login tokens for any user, including the internal System user, and gain privileged access to the Komodo API; deployments that set their own secret or leave it empty are not affected. Published December 7.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133538",
+      "versions": "1.13.0 - 2.3.4"
     },
     {
-      "id": "CVE-2026-133539",
-      "summary": "Mogh Tech's Komodo Periphery v1.19.5 does not require authentication on its HTTP JSON-RPC endpoint when no passkeys are configured, which is the shipped default. An unauthenticated remote attacker can run arbitrary commands as root inside Periphery, or open an interactive root terminal, and may take control of the Docker host where the socket is mounted; the endpoint was removed in Periphery v2.0.0. Published December 7.",
       "cvss": 9.8,
+      "id": "CVE-2026-145890",
+      "plain": "The D-Link DCS-6501LH camera lets an outsider with no account attack it over the network, with public exploit code - keep it off the internet now.",
+      "product": "D-Link DCS-6501LH",
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133539",
-      "plain": "Komodo Periphery lets an outsider with no account take full control of the server agent and possibly its host - move off the old version now.",
-      "product": "Komodo Periphery",
-      "versions": "1.19.5 · v1 releases"
+      "summary": "An out-of-bounds write in the RTSP server of the D-Link DCS-6501LH camera, in the RTSPServerParseMessage function, can be launched remotely with no authentication and exploit details have been released to the public. No vendor fix was confirmed at publication on December 7, so isolating the camera from the internet is the immediate step.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145890",
+      "versions": "3.03.02"
     },
     {
-      "id": "CVE-2026-129817",
-      "summary": "An improper authentication vulnerability in Apache Submarine allows authorization rules on the API to be bypassed, affecting all versions. Apache Submarine was retired to the Apache Attic in 2024, so no fix will be released; Apache recommends finding an alternative or restricting access to trusted users. Disclosure coverage December 7.",
-      "cvss": 9.8,
+      "cvss": 9.3,
+      "id": "CVE-2026-145693",
+      "plain": "Microsoft Exchange Server lets an attacker use a crafted email to spoof a victim in webmail, and it is already being exploited - apply Microsoft's mitigation now.",
+      "product": "Microsoft Exchange Server Subscription Edition",
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129817",
-      "plain": "Apache Submarine lets an outsider bypass its sign-in checks and use its API, and no patch is coming - isolate or retire it now.",
-      "product": "Apache Submarine",
-      "versions": "All versions"
+      "summary": "An improper neutralization of input during web page generation (cross-site scripting, CWE-79) vulnerability in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network through Outlook on the web. CISA added it to the Known Exploited Vulnerabilities catalog on December 7 with a December 10 federal remediation deadline; Microsoft's emergency mitigation is available but no permanent patch had shipped at disclosure.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693"
     }
   ]
 }

@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "items": [
     {
-      "name": "HappyWan",
-      "summary": "Alibaba launched HappyWan on December 7, the successor to Wan 3 and the fourth generation of its Wan video series. It generates up to 45 seconds of consistent video with native dialogue, music and sound in one pass, takes up to 70 image, video and audio references, and can edit or extend existing clips - it is live on fal, Runway and Alibaba Cloud Model Studio.",
-      "url": "https://fal.ai/learn/devs/happywan",
-      "image": "https://fal.ai/learn/devs/happywan/opengraph-image?840e62b74fecee43",
-      "plain": "A video model clients can use to produce longer marketing, product and training videos with sound in a single go, instead of stitching together many short clips."
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
+      "name": "Nano Banana 3",
+      "plain": "An image model clients can use to edit product, marketing and design visuals step by step - changing one object or colour at a time instead of regenerating the whole image.",
+      "summary": "Google DeepMind released Nano Banana 3 on December 8, its most precise image model yet, rolling out in the Gemini app, Search, Flow and the Gemini API. It can isolate and edit single objects, split a flat image into layers, export transparent backgrounds, and keep characters and scenes consistent across many editing turns.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
     },
     {
-      "name": "Cohere Transcribe 2 and Transcribe 2 Nano",
-      "summary": "Cohere released Transcribe 2 and Transcribe 2 Nano on December 7, two open-weight speech recognition models under Apache 2.0 with weights on Hugging Face. They add word-level timestamps, automatic language detection and verbatim or cleaned-up transcripts, and the smaller Nano version is built to run on consumer and edge devices.",
-      "url": "https://cohere.com/blog/transcribe-2",
-      "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/37b39b4dbc602a7cf4db2d5034439fec63629787-3840x2160.png?rect=0,72,3840,2016&w=1200&h=630&q=80&fit=crop&auto=format",
-      "plain": "Open speech-to-text models clients can run in their own systems to turn calls, meetings and recordings into searchable text without sending audio to an outside service."
+      "image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
+      "name": "Qwen4-35B-A3B",
+      "plain": "An open model clients can download and run on their own hardware to handle documents, images and video without sending that work to an outside AI service.",
+      "summary": "Alibaba's Qwen team released Qwen4-35B-A3B on December 4, the first open-weight model in the Qwen4 family, under Apache 2.0 on Hugging Face and ModelScope. It is a native multimodal mixture-of-experts model that takes text, image and video input, activates only about 3 billion of its 35 billion parameters per token, and supports local deployment through llama.cpp, Ollama, vLLM and SGLang.",
+      "url": "https://huggingface.co/blog/qwen4"
     },
     {
-      "name": "Vernier",
-      "summary": "Ai2 released Vernier, an open research model that turns NOAA's 3 km HRRR weather forecast into 100 m maps of temperature, dew point and wind for up to 48 hours ahead. It ships as deterministic and ensemble versions with six checkpoints, code and training data public, aimed at wildfire, agriculture and urban heat work.",
-      "url": "https://huggingface.co/allenai/vernier",
-      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/allenai/vernier.png",
-      "plain": "An open weather model that gives clients far more local detail from public forecasts, useful for planning work affected by wind, heat and frost."
+      "image": "https://pondero.ai/og/news/2026-12-06-glm-5-4-bedrock-mistral.png",
+      "name": "GLM-5.4",
+      "plain": "A flagship coding and reasoning model clients can now use through AWS or Mistral's cloud, so teams can adopt it inside the cloud accounts they already govern.",
+      "summary": "Z.ai's GLM-5.4, its first Loop Transformer flagship, went generally available on Amazon Bedrock on December 4 and joined Mistral Cloud on December 2, after its November 23 debut in the GLM Coding Plan, ZCode and Z.ai Chat. The model runs 28 layers of its GLM-5 base twice per token to add reasoning depth without adding parameters, and its pay-as-you-go API opened on December 2.",
+      "url": "https://www.pondero.ai/news/2026-12-06-glm-5-4-bedrock-mistral/"
     },
     {
-      "name": "Prelude 9B",
-      "summary": "OpenEuroLLM, a European consortium, announced Prelude 9B on December 2, its first official model - a fully open base model released under Apache 2.0 with its training data, code, logs and evaluation scores. There is no instruction-tuned version yet, so it is a foundation for fine-tuning rather than a ready chatbot.",
-      "url": "https://www.digitalapplied.com/blog/prelude-9b-openeurollm-open-european-base-model",
-      "image": "https://www.digitalapplied.com/blog/prelude-9b-openeurollm-open-european-base-model/article-image",
-      "plain": "A fully open European base model clients can fine-tune for their own language and document work, with a clear public record of how it was trained."
+      "image": "https://file.cdn.minimax.io/public/m4-film-20261202-test1111/final-frame.jpg?x-oss-process=image/format,webp",
+      "name": "MiniMax M4",
+      "plain": "A frontier model clients can use for coding, design and long-running agent work, with a route to running advanced AI on a wider range of hardware.",
+      "summary": "MiniMax launched M4 on December 3, a natively multimodal flagship model available through its API, M Plan and MiniMax Code, with weights promised after internal and third-party safety evaluations. MiniMax says M4 was built to run efficiently across different chip families, including Huawei's 950DT, and demonstrated it building a desktop browser from scratch in a 24-hour run.",
+      "url": "https://www.minimax.io/blog/m4"
     },
     {
-      "name": "DR Tulu 2",
-      "summary": "Ai2 released DR Tulu 2, an open deep research agent, together with DR-Anything, a framework that builds simulated search environments for training. The agent was trained entirely in those simulated environments instead of on the live web, and Ai2 released the model weights, training infrastructure and environments for others to reproduce and extend.",
-      "url": "https://allenai.org/blog/dr-tulu2",
-      "image": "https://www.datocms-assets.com/64837/1796102047-00_hero_yuvphcg1dbpa.png",
-      "plain": "An open research agent clients can adapt to search, read and summarise sources on a topic, producing cited research briefs at low running cost."
+      "image": "https://assets.aboutamazon.com/dims4/default/bca21b9/2147483647/strip/true/crop/1919x960+0+82/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F6b%2F67%2F1ebd35c1479095515c9910b81bb5%2Famazon-ergo-amazon-news.jpg",
+      "name": "Amazon Ergo",
+      "plain": "An open model from Amazon that clients can run on their own systems or on AWS to automate coding and multi-step office work while keeping control of their data.",
+      "summary": "Amazon introduced Ergo on December 1 at re:Invent, its first in-house open-weight frontier model, built for software engineering and agentic work. The weights are free to download from Hugging Face to run, fine-tune and build commercial products on, and the model is also generally available on Amazon Bedrock and in Kiro.",
+      "url": "https://www.aboutamazon.com/amazon-ergo"
     }
   ]
 }

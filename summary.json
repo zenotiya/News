@@ -5,37 +5,37 @@
   "worst_cvss": 9.8,
   "priorities": [
     {
-      "id": "CVE-2026-124048",
+      "id": "CVE-2026-24224",
       "cvss": 9.8,
-      "summary": "In Progress WhatsUp Gold versions prior to 26.1.0, an insecure deserialization vulnerability exists in a network backup service. An unauthenticated remote attacker can execute arbitrary code; Progress fixed it in 26.1.0 and says upgrading with the full installer is the only remediation. Published December 7.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124048",
-      "plain": "Progress WhatsUp Gold lets an outsider with no account run their own code on the monitoring server - upgrade to the fixed release now.",
-      "product": "Progress WhatsUp Gold",
-      "versions": "Before 26.1.0"
+      "summary": "NVIDIA CUDA-Quantum contains an OS command injection vulnerability (CWE-829) that a remote attacker can trigger with no login and no user interaction, potentially leading to code execution, privilege escalation, information disclosure, data tampering or denial of service. NVIDIA disclosed it on December 8 as part of a 19-flaw AI software bulletin set.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-24224",
+      "plain": "NVIDIA CUDA-Quantum lets an outsider with no account run their own commands on the host computer - update it now.",
+      "product": "NVIDIA CUDA-Quantum",
+      "versions": "0 - 0.14.2"
     },
     {
-      "id": "CVE-2026-64854",
+      "id": "CVE-2026-142748",
       "cvss": 9.8,
-      "summary": "Versity Gateway, an S3 object storage server, builds an LDAP search filter from an unescaped access-key ID before the request signature is verified in versions prior to 1.7.0. An unauthenticated attacker can use the differing error responses as an oracle to recover LDAP-backed users' S3 secret keys and then authenticate with the victim's privileges; fixed in 1.7.0. Published December 7.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64854",
-      "plain": "Versity Gateway lets an outsider with no account extract other users' storage access keys and sign in as them - upgrade now.",
-      "product": "Versity Gateway",
-      "versions": "Before 1.7.0"
+      "summary": "A code injection vulnerability in ASP.NET on Microsoft .NET Framework lets an unauthenticated attacker execute code on the server over the network by sending a specially crafted request to an affected application that allows runtime compilation. Microsoft published fixed builds on December 8, along with Azure WAF rules that complement, but do not replace, patching.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+      "plain": "Microsoft ASP.NET on .NET Framework lets an outsider with no account run their own code on the web server - apply the December 8 fix now.",
+      "product": "ASP.NET on .NET Framework",
+      "versions": "3.5 · 4.6.2 - 4.8.1"
     },
     {
-      "id": "CVE-2026-130001",
+      "id": "CVE-2026-133538",
       "cvss": 9.8,
-      "summary": "Mustache for Ruby, a logic-less template library, allows an attacker who controls a template string to chain built-in reflection and metaprogramming methods to reach objects and functions not passed to the template, in versions prior to 1.1.3. The advisory demonstrates arbitrary code execution in the Ruby application's context; fixed in 1.1.3. Published December 7.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130001",
-      "plain": "The Mustache template library for Ruby lets someone who controls a template run their own code inside the app - update the library now.",
-      "product": "Mustache for Ruby",
-      "versions": "Before 1.1.3"
+      "summary": "Mogh Tech's Komodo ships with a published default value for the secret used to sign login tokens (CWE-1392). A deployment that keeps that default lets an unauthenticated attacker create valid login tokens for any user, including the internal System user, and gain privileged access to the Komodo API; deployments that set their own secret or leave it empty are not affected. Published December 7.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133538",
+      "plain": "Komodo lets an outsider who knows its published default sign-in secret pose as any user, including the system account - set a unique secret and restart now.",
+      "product": "Komodo",
+      "versions": "1.13.0 - 2.3.4"
     }
   ],
   "model": {
-    "name": "HappyWan",
-    "summary": "Alibaba launched HappyWan on December 7, the successor to Wan 3 and the fourth generation of its Wan video series. It generates up to 45 seconds of consistent video with native dialogue, music and sound in one pass, takes up to 70 image, video and audio references, and can edit or extend existing clips - it is live on fal, Runway and Alibaba Cloud Model Studio.",
-    "url": "https://fal.ai/learn/devs/happywan",
-    "plain": "A video model clients can use to produce longer marketing, product and training videos with sound in a single go, instead of stitching together many short clips."
+    "name": "Nano Banana 3",
+    "summary": "Google DeepMind released Nano Banana 3 on December 8, its most precise image model yet, rolling out in the Gemini app, Search, Flow and the Gemini API. It can isolate and edit single objects, split a flat image into layers, export transparent backgrounds, and keep characters and scenes consistent across many editing turns.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "plain": "An image model clients can use to edit product, marketing and design visuals step by step - changing one object or colour at a time instead of regenerating the whole image."
   }
 }
