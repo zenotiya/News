@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-08",
-  "count": 68,
+  "updated": "2026-12-09",
+  "count": 69,
   "items": [
+    {
+      "date": "2026-12-09",
+      "topic": "Cloud security",
+      "title": "Cross-account event-bus injection (EventBridge/SNS/SQS confused deputy)",
+      "what": "cloud event buses accept events from other accounts/services by resource policy, not just IAM - a permissive PutEvents / Publish policy or a partner-event source lets an attacker in their own account inject a forged event (fake payment, order, or identity change) that the victim's Lambda/Step Functions trust as internal; no credentials stolen, the bus is the deputy; assessment",
+      "takeaway": "audit event-bus resource policies and schema validation, not just Lambda IAM roles"
+    },
     {
       "date": "2026-12-08",
       "topic": "Red team operations & C2",
