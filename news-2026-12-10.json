@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-10",
+  "title": "Morning Cybersecurity Digest",
+  "subtitle": "Thursday, December 10 - Here's what's worth your attention today.",
+  "sections": [
+    {
+      "title": "Act on Today",
+      "items": [
+        {
+          "title": "NemesIIS (CVE-2026-142748) under mass exploitation a day after Patch Tuesday",
+          "severity": "Critical",
+          "summary": "A critical ASP.NET code injection flaw in .NET Framework under IIS (CVSS 9.8) is being exploited at scale, less than 24 hours after Microsoft fixed it on December 8. CISA added it to the KEV catalog on December 9 with a December 12 remediation deadline.",
+          "details": "Bitdefender confirmed active exploitation from 08:44 UTC on December 9, including attempted ransomware deployments. GreyNoise, Shadowserver and VulnCheck also saw exploitation attempts. ASP.NET Core and .NET 5+ are not affected.",
+          "action": "Install the December 2026 .NET Framework security update, restart the whole server, and hunt exposed IIS servers that stayed unpatched after December 8 for compromise.",
+          "url": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
+          "image": "https://blog.greencloudvps.com/wp-content/uploads/2024/07/iis-server-1.jpg"
+        },
+        {
+          "title": "FortiManager RCE CVE-2026-147577 actively exploited in 17-flaw Fortinet wave",
+          "severity": "Critical",
+          "summary": "Fortinet warned on December 9 that attackers are actively exploiting a critical FortiManager authentication bypass leading to remote code execution (CVE-2026-147577, CVSS 9.8), as part of a 17-CVE December patch wave.",
+          "details": "The flaw affects FortiManager, FortiManager Cloud, FortiAnalyzer and FortiAnalyzer Cloud. Fortinet listed attacker IPs to hunt for, and other critical flaws in the same wave include path traversal issues in FortiManager and FortiAnalyzer.",
+          "action": "Move FortiManager and FortiAnalyzer (including Cloud) to 8.0.3 or 7.6.9 now. If you cannot patch today, restrict port 443 with local-in rules and set trusted hosts for every admin.",
+          "url": "https://securityonline.info/cve-2026-147577-fortinet-fortimanager-rce-exploited/",
+          "image": "https://cdn.awsli.com.br/2500x2500/2788/2788161/produto/399460351/fg-200d_1-grj4uzo0ju.jpg"
+        },
+        {
+          "title": "F5 BIG-IP APM and Cisco Secure Email Gateway flaws confirmed exploited",
+          "severity": "Critical",
+          "summary": "F5 and Cisco have confirmed exploitation of flaws in remote access and email gateway appliances: F5 BIG-IP APM RCE CVE-2026-145717 (CVSS v4 9.3) and Cisco Secure Email Gateway root code injection CVE-2026-131530.",
+          "details": "The Cisco flaw is triggered by crafted SMTP headers through the Anti-Spam engine, with the fix in Anti-Spam engine 3.13.3-118 and no workarounds; CISA KEV remediation is due December 12. The F5 flaw is eval injection when APM is provisioned with a VDI profile.",
+          "action": "Patch F5 BIG-IP APM and Cisco Secure Email Gateway now, check logs for exploitation, and restore cluster members if compromise is found.",
+          "url": "https://u51.org/episodes/2026-12-10-0657.html",
+          "image": "https://www.outsourceitcorp.com/wp-content/uploads/2017/07/2017July13Security_B_PH.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Breaches & Ransomware",
+      "items": [
+        {
+          "title": "HashiCorp confirms HCP Terraform Cloud breach, suspends services",
+          "severity": "High",
+          "summary": "HashiCorp confirmed on December 9 that attackers gained unauthorised access to HCP Terraform, its hosted infrastructure platform, and suspended the service to contain the breach. It has not said whether customer data was accessed or given a restoration date.",
+          "details": "HashiCorp first detected malicious activity on December 5 in its CI systems. Aikido Security traced that activity to two automation accounts that pushed secret-stealing code to 12 GitHub repositories. On December 8 HashiCorp said it found no evidence its release-signing key was stolen.",
+          "action": "Treat HCP Terraform credentials and any secrets reachable from CI as potentially exposed, rotate them, and review recent Terraform and Vault releases from your environment.",
+          "url": "https://cybersecuritynews.com/hashicorp-hcp-terraform-cloud/",
+          "image": "https://thotnr.com/wp-content/uploads/2023/01/1640019487-og-image-1024x304.png"
+        },
+        {
+          "title": "Rhysida publishes Czech drone firm Dronetag, claims signing keys and employee PII",
+          "severity": "High",
+          "summary": "Rhysida listed Prague counter-UAS firm Dronetag on December 9, claiming a full internal snapshot including 13,635 CRM persons, 6,744 organisations and 46 employees with national ID numbers and home addresses, plus private image and u-boot signing keys.",
+          "details": "Dronetag had disclosed on December 2 that an unauthorised party accessed some internal systems on November 23, without naming the actor or what was taken. Rhysida's post is the first claim of responsibility.",
+          "action": "Treat claimed signing-key exposure seriously: any organisation using Dronetag devices should ask the vendor about key rotation and firmware trust before applying updates.",
+          "url": "https://pulse.kalir.io/en/brief/ransomware-rhysida-publica-a-la-checa-d6fd1b05",
+          "image": "https://i.pinimg.com/originals/0f/7e/d3/0f7ed3d22f2fc370450e902b57202273.jpg"
+        },
+        {
+          "title": "N0n ransomware claims HSBC, Experian, Unilever and Barclays - all unverified",
+          "severity": "High",
+          "summary": "The N0n ransomware group listed HSBC Holdings on its leak site on December 9, claiming about 286 GB from a US personal lending data lake with roughly 593,000 objects of customer application data. Similar N0n claims against Experian, Unilever and Barclays appeared the same day.",
+          "details": "All of these are attacker claims detected by Ransomware.live on December 9. None of the named organisations has confirmed a breach, and the claims have not been independently verified.",
+          "action": "Treat as unverified claims, not confirmed breaches. Partners and customers of the named firms should watch for targeted phishing using the alleged data as a lure.",
+          "url": "https://qpulse.quasarcybertech.com/news/10249/ransomware-group-n0n-claims-data-breach-of-hsbc-holdings-plc",
+          "image": "https://www.outsourceitcorp.com/wp-content/uploads/2017/07/2017July13Security_B_PH.jpg"
+        },
+        {
+          "title": "NAB online banking knocked out by DDoS attack on December 9",
+          "severity": "Medium",
+          "summary": "Australia's NAB said internet banking, its app and NAB Connect were unavailable from about 4.45pm AEDT on December 9 due to a DDoS attack. The bank said it was not a data theft and there was no evidence of compromised accounts.",
+          "details": "The disruption was reported in a December 10 roundup of the NemesIIS exploitation wave and exploited F5 and Cisco flaws.",
+          "action": "No customer action beyond using official NAB channels and ignoring scam messages exploiting the outage.",
+          "url": "https://u51.org/episodes/2026-12-10-0657.html",
+          "image": "https://onehack.st/uploads/default/optimized/3X/d/8/d8d68a993266a49d35ddc771df1e06e95dfd451f_2_690x452.png"
+        }
+      ]
+    },
+    {
+      "title": "India",
+      "items": [
+        {
+          "title": "Gujarat police arrest teen behind 2,171 fake government APKs sold on Telegram",
+          "severity": "High",
+          "summary": "Gujarat Police's Cyber Centre of Excellence arrested an 18-year-old from Ahmedabad on December 9 who allegedly built 2,171 malware-infected Android apps disguised as government services and supplied them to more than 8,600 cybercriminals through Telegram.",
+          "details": "The fake apps mimicked Aadhaar, PAN, vehicle challan and gas bill services. Investigators found 2,037 Firebase links, more than 22 Telegram bots and channels, logs indicating 7,007 fake Aadhaar records and nine VPS databases. Gujarat recorded about 1,745 APK fraud complaints on helpline 1930 during 2025-26.",
+          "action": "Install government apps only from official stores and portals, check challans only on echallan.parivahan.gov.in, and report fraud on 1930 or cybercrime.gov.in.",
+          "url": "https://menafn.com/1112089697/How-A-Teenager-Built-A-Telegram-Based-Cybercrime-Network-Using-Over-2000-Fake-Apks-In-Gujarat",
+          "image": "https://www.gujaratshortnews.in/_next/image?url=https%3A%2F%2Fd2vpqevbxzsqqi.cloudfront.net%2FReporter%2FNews%2F1793161676308_cd7f3c2f-1da3-4d71-97d2-24cf7bc44f18.webp&w=750&q=75"
+        },
+        {
+          "title": "Wockhardt discloses ransomware attack in stock exchange filings",
+          "severity": "High",
+          "summary": "Indian drugmaker Wockhardt disclosed a ransomware attack on its IT environment through BSE and NSE filings, saying it detected unauthorised activity, activated incident response and engaged outside cybersecurity experts to contain and restore affected systems.",
+          "details": "The disclosure was filed on December 8 after detection on December 7, days before the planned December 12 launch of its antibiotic Zaynich. Wockhardt has not identified a threat actor and has not confirmed whether any data was compromised.",
+          "action": "Suppliers and partners should verify Wockhardt communications through official channels and watch for phishing or invoice fraud using the incident as cover.",
+          "url": "https://mallory.ai/stories/01a25969-6d1e-77ed-8f89-172854afab9b",
+          "image": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/77492d209464499.Y3JvcCwxODQxLDE0NDAsMzYwLDA.png"
+        },
+        {
+          "title": "Bhubaneswar police bust fake call centre targeting US citizens, 25 arrested",
+          "severity": "Medium",
+          "summary": "Bhubaneswar Cyber Crime Police raided a fake call centre in Bapuji Nagar operating as 'Destine Web IT Solutions' and arrested 25 people allegedly targeting US citizens with fraud emails about PayPal, Amazon and Bitcoin account scares.",
+          "details": "Police seized 57 laptops and 48 mobile phones, a cryptocurrency wallet holding about USD 14,224.61 (around Rs.13.16 lakh) and Rs.5.18 lakh in cash. The team said it had monitored the operation for more than a month before the raid, reported December 10.",
+          "action": "No direct action for most readers; the case is a reminder that tech-support and account-scare emails are a live fraud pattern - verify through the service's official app or site.",
+          "url": "https://www.timesnownews.com/india/international-cyber-fraud-racket-targeting-us-citizens-busted-in-bhubaneswar-25-arrested-57-laptops-48-phones-crypto-wallet-worth-rs-13-16-lakh-seized-article-156644703/amp"
+        }
+      ]
+    }
+  ]
+}

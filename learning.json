@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-09",
-  "count": 69,
+  "updated": "2026-12-10",
+  "count": 70,
   "items": [
+    {
+      "date": "2026-12-10",
+      "topic": "Reverse engineering & malware analysis",
+      "title": "WebAssembly as a malware and obfuscation layer",
+      "what": "logic moved into a .wasm module imported by thin JS (browser, Node, edge workers) so strings, syscalls and control flow never appear in the JS or native binary analysts normally triage; RE pivots to wasm2wat/WABT decompilation, Ghidra's WASM loader, and tracing the JS-to-WASM import boundary (env imports are the WASM equivalent of an import table - memory, fd_write, proc_exit reveal capability); detection pivots to the imports and the fetch/instantiate call, not signatures on the module bytes;",
+      "takeaway": "in web/mobile assessments inventory every .wasm asset, dump its imports/exports with wasm-objdump -x, and treat an obfuscated WASM module with network/crypto imports like an unsigned binary"
+    },
     {
       "date": "2026-12-09",
       "topic": "Cloud security",
