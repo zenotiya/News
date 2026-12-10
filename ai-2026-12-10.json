@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-10",
+  "items": [
+    {
+      "name": "Muse Ember 1.1",
+      "summary": "Meta released Muse Ember 1.1 on December 8, a smaller, more efficient update to Ember built for agents, coding and multimodal work. It is available through Muse Code and the Meta Model API, free through December 15, and works well as a subagent handling repeated tasks for larger models.",
+      "url": "https://research.meta.ai/blog/muse-ember-1-1",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/meta-muse-ember.webp?w=1600",
+      "plain": "A low-cost Meta model that handles the repeated legwork of AI agents, such as coding subtasks, tool calls and document reading, so bigger projects finish cheaper."
+    },
+    {
+      "name": "Nano Banana 3",
+      "summary": "Google DeepMind's newest image model, launched December 8, lets users edit a single object or layer in an image while the rest stays intact, with transparent backgrounds and more consistent characters across edits. It is rolling out in the Gemini app, Google Search, Google Flow and the Gemini API.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/pdf-page-002-image-03.jpeg?w=680",
+      "plain": "A Google image model that lets teams edit just one part of a picture instead of redoing the whole thing, useful for fast, precise marketing and design work."
+    },
+    {
+      "name": "Qwen4-35B-A3B",
+      "summary": "Alibaba's Qwen team released Qwen4-35B-A3B on December 4, the first open-weight model in the Qwen4 family, under Apache 2.0 on Hugging Face. The multimodal model handles text, images and video and is designed to run efficiently on local hardware.",
+      "url": "https://huggingface.co/blog/qwen4",
+      "image": "https://huggingface.co/buckets/huggingface-projects/qwen-release-assets/resolve/qwen4-arch.png",
+      "plain": "A free, downloadable Alibaba model that businesses can run on their own machines for text, image and document work without sending data to a cloud service."
+    },
+    {
+      "name": "MiniMax M4",
+      "summary": "MiniMax launched M4 on December 3, its new flagship multimodal model built to run efficiently when high-end memory is scarce, across diverse chips including Huawei hardware. It is available through the MiniMax API and MiniMax Code, with open weights promised after safety evaluations.",
+      "url": "https://betanews.com/article/minimax-m4-model-api-launch/",
+      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9gobg0jk4rr48356fohv.webp",
+      "plain": "A large MiniMax model for long, complex work such as coding and agent tasks, designed to run on a wider range of hardware than most frontier models."
+    },
+    {
+      "name": "Amazon Ergo",
+      "summary": "Amazon introduced Ergo at AWS re:Invent on December 1, an open-weight model built for software engineering and long-running agent work. It is generally available on Amazon Bedrock, and its weights can be downloaded so customers can run or customise it themselves.",
+      "url": "https://appdevelopermagazine.com/Amazon-Unveils-Ergo-an-Open-Weights-Model-for-Coding-Agents/",
+      "image": "https://news-cdn.moonbeam.co/stargate/?q=25&w=750&p=%2Fabstract%2Dglowing%2Dneural%2Dnetwork%2Dai%2Dmodel%2Dconcept%5Feus5slxe%2Ejpg",
+      "plain": "An Amazon model built for coding agents that businesses can use through AWS or download and run themselves, giving them more control over their software work."
+    }
+  ]
+}

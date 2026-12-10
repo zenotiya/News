@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "items": [
     {
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
+      "name": "Muse Ember 1.1",
+      "summary": "Meta released Muse Ember 1.1 on December 8, a smaller, more efficient update to Ember built for agents, coding and multimodal work. It is available through Muse Code and the Meta Model API, free through December 15, and works well as a subagent handling repeated tasks for larger models.",
+      "url": "https://research.meta.ai/blog/muse-ember-1-1",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/meta-muse-ember.webp?w=1600",
+      "plain": "A low-cost Meta model that handles the repeated legwork of AI agents, such as coding subtasks, tool calls and document reading, so bigger projects finish cheaper."
+    },
+    {
       "name": "Nano Banana 3",
-      "plain": "An image model clients can use to edit product, marketing and design visuals step by step - changing one object or colour at a time instead of regenerating the whole image.",
-      "summary": "Google DeepMind released Nano Banana 3 on December 8, its most precise image model yet, rolling out in the Gemini app, Search, Flow and the Gemini API. It can isolate and edit single objects, split a flat image into layers, export transparent backgrounds, and keep characters and scenes consistent across many editing turns.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+      "summary": "Google DeepMind's newest image model, launched December 8, lets users edit a single object or layer in an image while the rest stays intact, with transparent backgrounds and more consistent characters across edits. It is rolling out in the Gemini app, Google Search, Google Flow and the Gemini API.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/pdf-page-002-image-03.jpeg?w=680",
+      "plain": "A Google image model that lets teams edit just one part of a picture instead of redoing the whole thing, useful for fast, precise marketing and design work."
     },
     {
-      "image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
       "name": "Qwen4-35B-A3B",
-      "plain": "An open model clients can download and run on their own hardware to handle documents, images and video without sending that work to an outside AI service.",
-      "summary": "Alibaba's Qwen team released Qwen4-35B-A3B on December 4, the first open-weight model in the Qwen4 family, under Apache 2.0 on Hugging Face and ModelScope. It is a native multimodal mixture-of-experts model that takes text, image and video input, activates only about 3 billion of its 35 billion parameters per token, and supports local deployment through llama.cpp, Ollama, vLLM and SGLang.",
-      "url": "https://huggingface.co/blog/qwen4"
+      "summary": "Alibaba's Qwen team released Qwen4-35B-A3B on December 4, the first open-weight model in the Qwen4 family, under Apache 2.0 on Hugging Face. The multimodal model handles text, images and video and is designed to run efficiently on local hardware.",
+      "url": "https://huggingface.co/blog/qwen4",
+      "image": "https://huggingface.co/buckets/huggingface-projects/qwen-release-assets/resolve/qwen4-arch.png",
+      "plain": "A free, downloadable Alibaba model that businesses can run on their own machines for text, image and document work without sending data to a cloud service."
     },
     {
-      "image": "https://pondero.ai/og/news/2026-12-06-glm-5-4-bedrock-mistral.png",
-      "name": "GLM-5.4",
-      "plain": "A flagship coding and reasoning model clients can now use through AWS or Mistral's cloud, so teams can adopt it inside the cloud accounts they already govern.",
-      "summary": "Z.ai's GLM-5.4, its first Loop Transformer flagship, went generally available on Amazon Bedrock on December 4 and joined Mistral Cloud on December 2, after its November 23 debut in the GLM Coding Plan, ZCode and Z.ai Chat. The model runs 28 layers of its GLM-5 base twice per token to add reasoning depth without adding parameters, and its pay-as-you-go API opened on December 2.",
-      "url": "https://www.pondero.ai/news/2026-12-06-glm-5-4-bedrock-mistral/"
-    },
-    {
-      "image": "https://file.cdn.minimax.io/public/m4-film-20261202-test1111/final-frame.jpg?x-oss-process=image/format,webp",
       "name": "MiniMax M4",
-      "plain": "A frontier model clients can use for coding, design and long-running agent work, with a route to running advanced AI on a wider range of hardware.",
-      "summary": "MiniMax launched M4 on December 3, a natively multimodal flagship model available through its API, M Plan and MiniMax Code, with weights promised after internal and third-party safety evaluations. MiniMax says M4 was built to run efficiently across different chip families, including Huawei's 950DT, and demonstrated it building a desktop browser from scratch in a 24-hour run.",
-      "url": "https://www.minimax.io/blog/m4"
+      "summary": "MiniMax launched M4 on December 3, its new flagship multimodal model built to run efficiently when high-end memory is scarce, across diverse chips including Huawei hardware. It is available through the MiniMax API and MiniMax Code, with open weights promised after safety evaluations.",
+      "url": "https://betanews.com/article/minimax-m4-model-api-launch/",
+      "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9gobg0jk4rr48356fohv.webp",
+      "plain": "A large MiniMax model for long, complex work such as coding and agent tasks, designed to run on a wider range of hardware than most frontier models."
     },
     {
-      "image": "https://assets.aboutamazon.com/dims4/default/bca21b9/2147483647/strip/true/crop/1919x960+0+82/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F6b%2F67%2F1ebd35c1479095515c9910b81bb5%2Famazon-ergo-amazon-news.jpg",
       "name": "Amazon Ergo",
-      "plain": "An open model from Amazon that clients can run on their own systems or on AWS to automate coding and multi-step office work while keeping control of their data.",
-      "summary": "Amazon introduced Ergo on December 1 at re:Invent, its first in-house open-weight frontier model, built for software engineering and agentic work. The weights are free to download from Hugging Face to run, fine-tune and build commercial products on, and the model is also generally available on Amazon Bedrock and in Kiro.",
-      "url": "https://www.aboutamazon.com/amazon-ergo"
+      "summary": "Amazon introduced Ergo at AWS re:Invent on December 1, an open-weight model built for software engineering and long-running agent work. It is generally available on Amazon Bedrock, and its weights can be downloaded so customers can run or customise it themselves.",
+      "url": "https://appdevelopermagazine.com/Amazon-Unveils-Ergo-an-Open-Weights-Model-for-Coding-Agents/",
+      "image": "https://news-cdn.moonbeam.co/stargate/?q=25&w=750&p=%2Fabstract%2Dglowing%2Dneural%2Dnetwork%2Dai%2Dmodel%2Dconcept%5Feus5slxe%2Ejpg",
+      "plain": "An Amazon model built for coding agents that businesses can use through AWS or download and run themselves, giving them more control over their software work."
     }
   ]
 }

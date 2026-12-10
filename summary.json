@@ -2,40 +2,40 @@
   "date": "2026-12-10",
   "news_count": 10,
   "cve_count": 5,
-  "worst_cvss": 9.8,
+  "worst_cvss": 10.0,
   "priorities": [
     {
-      "id": "CVE-2026-24224",
-      "cvss": 9.8,
-      "summary": "NVIDIA CUDA-Quantum contains an OS command injection vulnerability (CWE-829) that a remote attacker can trigger with no login and no user interaction, potentially leading to code execution, privilege escalation, information disclosure, data tampering or denial of service. NVIDIA disclosed it on December 8 as part of a 19-flaw AI software bulletin set.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-24224",
-      "plain": "NVIDIA CUDA-Quantum lets an outsider with no account run their own commands on the host computer - update it now.",
-      "product": "NVIDIA CUDA-Quantum",
-      "versions": "0 - 0.14.2"
+      "id": "CVE-2026-126124",
+      "cvss": 10.0,
+      "summary": "Deserialization of untrusted data in Ivanti IT Service Management allows a remote unauthenticated attacker to execute code on the server. Ivanti disclosed it on December 8 in its December security update, and exploitation attempts were detected shortly after.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126124",
+      "plain": "Ivanti IT Service Management can be taken over remotely by anyone without a login, so apply the November 2026 security patch or update now.",
+      "product": "Ivanti IT Service Management",
+      "versions": "2025.3 · 2025.4 · 2026.1 · 2026.2 · < 2026.3.1.3"
     },
     {
-      "id": "CVE-2026-142748",
-      "cvss": 9.8,
-      "summary": "A code injection vulnerability in ASP.NET on Microsoft .NET Framework lets an unauthenticated attacker execute code on the server over the network by sending a specially crafted request to an affected application that allows runtime compilation. Microsoft published fixed builds on December 8, along with Azure WAF rules that complement, but do not replace, patching.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
-      "plain": "Microsoft ASP.NET on .NET Framework lets an outsider with no account run their own code on the web server - apply the December 8 fix now.",
-      "product": "ASP.NET on .NET Framework",
-      "versions": "3.5 · 4.6.2 - 4.8.1"
+      "id": "CVE-2026-120164",
+      "cvss": 10.0,
+      "summary": "An authorization bypass in SAP BTP Kyma Runtime's API Gateway can expose protected API routes to unauthenticated access when conflicting gateway rules are configured, letting attackers read or modify backend data. SAP fixed it on its December 8 Security Patch Day in Security Note 3850693.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120164",
+      "plain": "SAP Kyma Runtime can let outsiders reach protected business systems without a login, so update the API Gateway now.",
+      "product": "SAP BTP Kyma Runtime (API Gateway)",
+      "versions": "≤ 3.12.1"
     },
     {
-      "id": "CVE-2026-133538",
-      "cvss": 9.8,
-      "summary": "Mogh Tech's Komodo ships with a published default value for the secret used to sign login tokens (CWE-1392). A deployment that keeps that default lets an unauthenticated attacker create valid login tokens for any user, including the internal System user, and gain privileged access to the Komodo API; deployments that set their own secret or leave it empty are not affected. Published December 7.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133538",
-      "plain": "Komodo lets an outsider who knows its published default sign-in secret pose as any user, including the system account - set a unique secret and restart now.",
-      "product": "Komodo",
-      "versions": "1.13.0 - 2.3.4"
+      "id": "CVE-2026-120171",
+      "cvss": 10.0,
+      "summary": "A missing authorization check in SAP Commerce Cloud's yForms component, caused by a configuration issue that left a component externally accessible, lets an unauthenticated attacker perform unauthorized operations including content modifications. SAP fixed it on December 8 in Security Note 3847861.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120171",
+      "plain": "SAP Commerce Cloud stores can be changed by outsiders without a login where yForms is exposed, so apply the SAP patch and redeploy now.",
+      "product": "SAP Commerce Cloud (yForms)",
+      "versions": "COM_CLOUD 2211-JDK21"
     }
   ],
   "model": {
-    "name": "Nano Banana 3",
-    "summary": "Google DeepMind released Nano Banana 3 on December 8, its most precise image model yet, rolling out in the Gemini app, Search, Flow and the Gemini API. It can isolate and edit single objects, split a flat image into layers, export transparent backgrounds, and keep characters and scenes consistent across many editing turns.",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-    "plain": "An image model clients can use to edit product, marketing and design visuals step by step - changing one object or colour at a time instead of regenerating the whole image."
+    "name": "Muse Ember 1.1",
+    "summary": "Meta released Muse Ember 1.1 on December 8, a smaller, more efficient update to Ember built for agents, coding and multimodal work. It is available through Muse Code and the Meta Model API, free through December 15, and works well as a subagent handling repeated tasks for larger models.",
+    "url": "https://research.meta.ai/blog/muse-ember-1-1",
+    "plain": "A low-cost Meta model that handles the repeated legwork of AI agents, such as coding subtasks, tool calls and document reading, so bigger projects finish cheaper."
   }
 }
