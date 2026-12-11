@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-10",
-  "count": 70,
+  "updated": "2026-12-11",
+  "count": 71,
   "items": [
+    {
+      "date": "2026-12-11",
+      "topic": "Social engineering & physical security",
+      "title": "Synthetic-identity helpdesk resets",
+      "what": "real-time voice/face cloning + pre-harvested personal context now defeats caller-ID, voice recognition and video liveness checks used by IT helpdesks and KYC desks - the reset, not the password, is the attack; defence is phishing-resistant proofing (callback to enrolled number, FIDO2/passkey re-enrolment in person or via a trusted device, dual approval for privileged resets, delay + alert on contact-detail changes), not a better secret question"
+    },
     {
       "date": "2026-12-10",
       "topic": "Reverse engineering & malware analysis",

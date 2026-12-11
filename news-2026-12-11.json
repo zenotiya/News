@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-11",
+  "sections": [
+    {
+      "items": [
+        {
+          "action": "Patch internet-facing IIS servers first, reboot after installing, and check for prior compromise - patching alone may not remove an attacker already inside.",
+          "details": "CISA added the flaw to its Known Exploited Vulnerabilities catalog on Dec 10 with a Dec 13 remediation deadline for federal agencies. Huntress reported exploitation affecting 3,004 servers across 2,724 organisations in its data as of 14:30 UTC on Dec 10. Microsoft found this flaw while investigating the separate NemesIIS IIS issue disclosed earlier in the week. CVSS 8.1; the weakness is improper resolution of path equivalence (CWE-41).",
+          "image": "https://blog.greencloudvps.com/wp-content/uploads/2024/07/iis-server-1.jpg",
+          "severity": "Critical",
+          "summary": "Microsoft released an out-of-schedule emergency update on Dec 10 for CVE-2026-105519 in Internet Information Services (IIS), saying the flaw is already being exploited. An unauthenticated attacker can bypass some application access restrictions, with impact depending on the app - up to sensitive-data exposure, denial of service or remote code execution.",
+          "title": "Microsoft emergency IIS fix for exploited CVE-2026-105519; CISA deadline Dec 13",
+          "url": "https://www.channelnewsasia.com/business/microsoft-issues-emergency-fix-critical-flaw-under-active-attack-6708801"
+        },
+        {
+          "action": "Upgrade all customer-managed NetScaler appliances now, internet-facing Gateway and AAA first, and patch the SDX SVM separately - upgrading ADC instances does not close the SVM flaw.",
+          "details": "CVE-2026-141120 (8.8) affects every deployment, including management traffic, with no precondition. Citrix reported no confirmed exploitation in the initial bulletins and offers no workarounds - upgrading is the only fix. Fixed builds: ADC/Gateway/SVM 14.1-73.64 or 13.1-64.43, Console 14.1-74.36; 13.0 and earlier are end of life.",
+          "image": "https://dpsolution.de/wp-content/uploads/2015/04/CitrixCloudBridge_01.jpg",
+          "severity": "Critical",
+          "summary": "Cloud Software Group published two bulletins on Dec 10 covering 14 vulnerabilities in NetScaler ADC, Gateway, SVM and Console. The criticals include an unauthenticated authentication bypass on the SVM management interface (CVE-2026-141110, 9.4), memory overflows in Gateway/AAA and load-balancing handling that could allow remote code execution (CVE-2026-141111 and CVE-2026-141112, 9.3 each), and Console flaws allowing code execution and root escalation (CVE-2026-141122 and CVE-2026-141123, 9.4).",
+          "title": "Citrix NetScaler: 14 flaws disclosed Dec 10, six critical up to CVSS 9.4",
+          "url": "https://labs.beazley.security/advisories/BSL-A1262"
+        },
+        {
+          "action": "Check PAN-OS, TeamCity and FortiAnalyzer/FortiManager against the KEV entries today and apply the vendor fixed hotfixes; treat the KEV deadlines as the outer limit, not the target.",
+          "details": "For CVE-2026-0342 (CVSS 8.3), a crafted SAML response can crash a firewall or push it into maintenance mode after repeated attempts; PA-Series and VM-Series firewalls, Panorama and Prisma Access are affected when a SAML authentication profile is in use, such as on GlobalProtect. Palo Alto reports exploit attempts.",
+          "image": "https://cdn.blueally.com/paloguard/images/pa-series/pa-400-series/pa-415-5g.png",
+          "severity": "Critical",
+          "summary": "CISA added four actively exploited vulnerabilities to its Known Exploited Vulnerabilities catalog on Dec 10: Palo Alto PAN-OS improper SAML signature verification (CVE-2026-0342), Microsoft IIS CVE-2026-105519, JetBrains TeamCity authorisation bypass (CVE-2026-136858), and Fortinet FortiAnalyzer/FortiManager improper authentication (CVE-2026-147577).",
+          "title": "CISA adds four exploited flaws to KEV on Dec 10, incl. Palo Alto PAN-OS CVE-2026-0342",
+          "url": "https://community.opentextcybersecurity.com/vulnerability-vault-228/alert-cisa-adds-four-known-exploited-vulnerabilities-to-catalog-release-date-december-10-2026-366451"
+        }
+      ],
+      "title": "Act on Today"
+    },
+    {
+      "items": [
+        {
+          "action": "Treat any Nestlé-related phishing or credential prompts with extra care; the claimed directory data (names, emails, job titles, phone numbers) is exactly what targeted phishing uses.",
+          "details": "The confirmation follows a claim by the Emperador group that it stole about 51 GB across roughly 360,000 files and demanded $80 million in Bitcoin or Monero, threatening publication around Dec 26. Nestlé has not verified the claimed volume, the ransom demand or the group's identity, and has not said how many people are affected. A second group, The CABAL, separately claimed about 987,400 records from Nestlé's Microsoft Entra ID directory - also unverified by Nestlé.",
+          "image": "https://eu-images.contentstack.com/v3/assets/bltf2605c1a31475f8b/blt68278315d1f9c90a/6512caa10df03b37f0ab2213/Approved_Logo_NESTLE_3.jpg?width=1280&auto=webp&quality=80&format=jpg&disable=upscale",
+          "severity": "High",
+          "summary": "Nestlé confirmed on Dec 10 that unauthorised third parties accessed company data, including some employee, consumer and business partner information. The company said it has contained the incident, brought in external specialists, and is informing authorities and affected individuals where required; operations are unaffected.",
+          "title": "Nestlé confirms data breach after Emperador $80M ransom claim",
+          "url": "https://interestingengineering.com/culture/microsoft-iis-flaw-nestle-data-breach"
+        },
+        {
+          "action": "Get PLCs off the public internet, enable CIP Security where the hardware supports it, and audit controller tag values against known-good baselines - a changed alarm timer leaves no malware on the device to find.",
+          "details": "TURNTAG needs no exploit and no credentials: it talks to controllers over the normal CIP protocol and rewrites tag values. In the second wave it changed settings on about 97% of the roughly 300 CompactLogix controllers it reached - lengthening alarm timers, forcing bypass settings and turning off alarm notifications. Dragos has not corroborated claims linking the activity to Iran-linked CyberAv3ngers and tracks STRUVITE separately.",
+          "image": "https://www.waterandwastewater.com/wp-content/uploads/2026/03/Water-Treatment-Instrumentation-Controls-SCADA-Sensors-Automation-1024x572.png",
+          "severity": "Critical",
+          "summary": "Dragos disclosed TURNTAG on Dec 9, the tenth known industrial control system malware, and the group behind it, STRUVITE. In late July 2026 the group ran two waves against more than 2,000 internet-exposed Rockwell Automation PLCs in over two dozen countries, affecting more than 100 US water utilities - which Dragos calls the first mass simultaneous attack on the US water sector.",
+          "title": "TURNTAG: Dragos names 10th known ICS malware, used against 100+ US water utilities",
+          "url": "https://securityaffairs.com/205155/malware/turntag-malware-targets-us-water-utilities-through-exposed-industrial-controllers.html"
+        },
+        {
+          "action": "No action for most readers; suppliers or partners of the brand should watch for a company statement before trusting any leaked-data claims.",
+          "details": "The listing is a threat-group claim: the specific data allegedly taken has not been independently verified, and the leak-site date is when the victim was published, which can differ from the date of initial compromise. Kompanero had not publicly confirmed an incident in the reporting checked.",
+          "image": "https://images.jdmagicbox.com//quickquotes/images_main/purpledip-bags-06-08-2021-341-239911186-5p8uj.jpg?w=1920&q=75",
+          "severity": "Medium",
+          "summary": "Indian leather-goods brand Kompanero was listed as a victim of the Hyflock ransomware group on the group's leak site on Dec 10, 2026. Hyflock typically uses double extortion - exfiltrating data before encryption and threatening publication to pressure payment.",
+          "title": "Kompanero listed by Hyflock ransomware on Dec 10 (claim unverified)",
+          "url": "https://cyberthreatintelligence.net/ransomware-victim/kompanero-data-breach-hyflock-2026"
+        }
+      ],
+      "title": "Breaches & Ransomware"
+    },
+    {
+      "items": [
+        {
+          "action": "Defence and aerospace suppliers should note the incident pattern: a listed precision-engineering maker hit, isolated fast, and disclosed within a day - the disclosure timeline is the part worth copying.",
+          "details": "The filing, made under SEBI Regulation 30, says its technical team is working with a specialised cybersecurity team on containment and remediation, and that the incident was reported to CERT-In by email under the IT Act, 2000. The company has not disclosed whether data was taken, who was behind the attack, or any financial impact.",
+          "image": "https://www.fictiv.com/wp-content/uploads/2023/07/bengaluru.png",
+          "severity": "High",
+          "summary": "Bengaluru-based Dynamatic Technologies disclosed in a regulatory filing dated Dec 10 that a ransomware attack hit certain IT assets on Dec 9 at 4:30 pm IST. The affected assets were isolated, and the company says business continues to operate without disruption.",
+          "title": "Dynamatic Technologies reports ransomware attack; operations unaffected",
+          "url": "https://www.cnbctv18.com/business/companies/dynamatic-technologies-reports-cyberattack-says-no-disruption-to-business-20052322.htm"
+        },
+        {
+          "action": "Hospitals running vendor-hosted management software should ask vendors for breach-notification terms and evidence of segmentation - one vendor incident can become hundreds of hospitals' incident.",
+          "details": "In its response to MediaNama (updated Dec 7), Shivam said forensic and red-team review so far has not confirmed clinical data, and the specific figures in the claim remain unverified. The underground listing advertises 24.5 GB (over 100 GB uncompressed) allegedly taken in November 2026, said to include patient names, addresses, phone numbers, dates of birth and about 230,000 PAN numbers from more than 264 hospitals. The company serves over 1,000 hospitals across 106 cities and did not confirm the scale or whether PAN data was included.",
+          "image": "https://www.hmsx.in/blog/hms-india-guide.png",
+          "severity": "High",
+          "summary": "Hyderabad-based hospital software vendor Shivam Medisoft confirmed it received an extortion demand after a threat actor claimed to be selling 13.6 million patient records allegedly stolen from its systems. The company says it reported the matter to CERT-In and law enforcement.",
+          "title": "Shivam Medisoft confirms extortion demand over alleged 13.6M patient-record breach",
+          "url": "https://www.medianama.com/2026/12/223-shivam-medisoft-extortion-data-breach/"
+        },
+        {
+          "action": "For BFSI clients: verify API-key rotation and least-privilege scoping on disbursement endpoints, and rehearse the six-hour reporting clock - at machine-speed attack tempo, a slow escalation chain is the vulnerability.",
+          "details": "The alert builds on earlier 2026 CERT-In advisories, including cases where stolen aggregator and partner-bank API keys were used to invoke disbursement APIs. Reportable incidents carry a six-hour reporting window to CERT-In and RBI's DAKSH portal from detection.",
+          "image": "https://www.outsourceitcorp.com/wp-content/uploads/2017/07/2017July13Security_B_PH.jpg",
+          "severity": "High",
+          "summary": "In a Dec 7 joint alert, CERT-In and the Indian Cybercrime Coordination Centre (I4C) warned banks, NBFCs and FinTech platforms that threat actors are deploying autonomous AI agents to probe banking infrastructure and payment APIs, able to trigger large volumes of unauthorised transactions within seconds.",
+          "title": "CERT-In and I4C warn AI agents are probing India's banking and payment APIs",
+          "url": "https://www.indiaaitrends.in/2026/12/cert-in-i4c-ai-agents-india-banking-alert.html"
+        }
+      ],
+      "title": "India"
+    }
+  ],
+  "subtitle": "Friday, December 11 - Microsoft rushes an IIS fix, Citrix drops 14 NetScaler flaws, and Nestlé confirms a breach.",
+  "title": "Morning Cybersecurity Digest"
+}
