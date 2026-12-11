@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-11",
+  "items": [
+    {
+      "cvss": 9.8,
+      "id": "CVE-2026-96779",
+      "plain": "NewClaw dashboards can be opened by outsiders who forge a login, so update to version 2.0.1 now.",
+      "product": "NewClaw",
+      "severity": "Critical",
+      "summary": "NewClaw's web dashboard signs session tokens with a publicly known fallback key when no dashboard password is set, so a remote attacker who can reach the dashboard can forge a session and access protected configuration, chat, memory and tool routes. The issue is fixed in version 2.0.1.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96779",
+      "versions": "< 2.0.1"
+    },
+    {
+      "cvss": 9.8,
+      "id": "CVE-2026-135497",
+      "plain": "Xiaomi Mi Router 3 devices can hand outsiders the administrator password, and no fix is coming, so replace or isolate these routers now.",
+      "product": "Mi Router 3 (R3) / Mi Router Pro (R3P) / Mi Router HD (R3D) / Mi Router 3C (R3L)",
+      "severity": "Critical",
+      "summary": "A path traversal flaw in the sysapihttpd nginx configuration of Xiaomi Mi Router 3 series devices lets an unauthenticated attacker read files as root, including the stored administrator password hash, which can then be used directly to log in as administrator. These products are end-of-life and no longer supported by the vendor.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135497",
+      "versions": "R3 < 2.26.41 · R3 2.27.120 · R3P < 2.16.31 · R3D ≤ 2.29.5 · R3L ≤ 2.14.46"
+    },
+    {
+      "cvss": 9.8,
+      "id": "CVE-2026-83804",
+      "plain": "MagnusBilling phone-billing servers can be taken over remotely without a login, so restrict access and apply a fix as soon as one ships.",
+      "product": "MagnusBilling",
+      "severity": "Critical",
+      "summary": "In MagnusBilling 7 through 7.3.0, the call0800Web endpoint copies request parameters into a generated Asterisk call file without rejecting line-break characters, so an unauthenticated attacker with a valid SIP account name can inject extra call-file directives and execute arbitrary commands on the server. No fixed version was available at publication.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-83804",
+      "versions": "7–7.3.0"
+    },
+    {
+      "cvss": 9.8,
+      "id": "CVE-2026-132566",
+      "plain": "Windows servers that check logins can be taken over remotely without a login, so install the December Windows update now.",
+      "product": "Windows Kerberos",
+      "severity": "Critical",
+      "summary": "An out-of-bounds write in Windows Kerberos allows an unauthorized attacker to execute code over a network, with no privileges or user interaction required. Microsoft fixed it in the December 8 Patch Tuesday release across Windows 10, Windows 11 and Windows Server.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132566"
+    },
+    {
+      "cvss": 9.3,
+      "id": "CVE-2026-141111",
+      "plain": "Citrix NetScaler gateways can be crashed or taken over remotely without a login, so upgrade to the fixed builds now.",
+      "product": "NetScaler ADC / NetScaler Gateway",
+      "severity": "Critical",
+      "summary": "A memory overflow in Citrix NetScaler ADC and NetScaler Gateway handling of Gateway and AAA virtual servers can cause denial of service and potentially remote code execution by an unauthenticated attacker. Citrix fixed it in builds 14.1-73.64 and 13.1-64.43.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141111",
+      "versions": "< 14.1-73.64 · < 13.1-64.43"
+    }
+  ]
+}

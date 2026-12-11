@@ -1,55 +1,54 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "items": [
     {
-      "id": "CVE-2026-126124",
-      "summary": "Deserialization of untrusted data in Ivanti IT Service Management allows a remote unauthenticated attacker to execute code on the server. Ivanti disclosed it on December 8 in its December security update, and exploitation attempts were detected shortly after.",
-      "cvss": 10.0,
-      "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126124",
-      "plain": "Ivanti IT Service Management can be taken over remotely by anyone without a login, so apply the November 2026 security patch or update now.",
-      "product": "Ivanti IT Service Management",
-      "versions": "2025.3 · 2025.4 · 2026.1 · 2026.2 · < 2026.3.1.3"
-    },
-    {
-      "id": "CVE-2026-120164",
-      "summary": "An authorization bypass in SAP BTP Kyma Runtime's API Gateway can expose protected API routes to unauthenticated access when conflicting gateway rules are configured, letting attackers read or modify backend data. SAP fixed it on its December 8 Security Patch Day in Security Note 3850693.",
-      "cvss": 10.0,
-      "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120164",
-      "plain": "SAP Kyma Runtime can let outsiders reach protected business systems without a login, so update the API Gateway now.",
-      "product": "SAP BTP Kyma Runtime (API Gateway)",
-      "versions": "≤ 3.12.1"
-    },
-    {
-      "id": "CVE-2026-120171",
-      "summary": "A missing authorization check in SAP Commerce Cloud's yForms component, caused by a configuration issue that left a component externally accessible, lets an unauthenticated attacker perform unauthorized operations including content modifications. SAP fixed it on December 8 in Security Note 3847861.",
-      "cvss": 10.0,
-      "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120171",
-      "plain": "SAP Commerce Cloud stores can be changed by outsiders without a login where yForms is exposed, so apply the SAP patch and redeploy now.",
-      "product": "SAP Commerce Cloud (yForms)",
-      "versions": "COM_CLOUD 2211-JDK21"
-    },
-    {
-      "id": "CVE-2026-142748",
-      "summary": "Improper control of generation of code ('code injection') in .NET Framework - the 'NemesIIS' flaw in the ASP.NET runtime compilation pipeline - allows an unauthorized attacker to execute code over a network with a single crafted request. Microsoft fixed it on December 8, it is under active exploitation, and CISA added it to the KEV catalog on December 9.",
       "cvss": 9.8,
+      "id": "CVE-2026-96779",
+      "plain": "NewClaw dashboards can be opened by outsiders who forge a login, so update to version 2.0.1 now.",
+      "product": "NewClaw",
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
-      "plain": "Websites built on Microsoft .NET Framework can be taken over remotely without a login, so install the December update and restart the server now.",
-      "product": "Microsoft .NET Framework",
-      "versions": "3.5 · 4.6.2–4.8.1"
+      "summary": "NewClaw's web dashboard signs session tokens with a publicly known fallback key when no dashboard password is set, so a remote attacker who can reach the dashboard can forge a session and access protected configuration, chat, memory and tool routes. The issue is fixed in version 2.0.1.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96779",
+      "versions": "< 2.0.1"
     },
     {
-      "id": "CVE-2026-130196",
-      "summary": "Deserialization of untrusted data in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network, with no privileges or user interaction required. Microsoft fixed it in the December 8 Patch Tuesday release and rates exploitation more likely.",
       "cvss": 9.8,
+      "id": "CVE-2026-135497",
+      "plain": "Xiaomi Mi Router 3 devices can hand outsiders the administrator password, and no fix is coming, so replace or isolate these routers now.",
+      "product": "Mi Router 3 (R3) / Mi Router Pro (R3P) / Mi Router HD (R3D) / Mi Router 3C (R3L)",
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130196",
-      "plain": "On-premises SharePoint servers can be taken over remotely without a login, so apply the December 2026 SharePoint update now.",
-      "product": "Microsoft SharePoint Server Subscription Edition",
-      "versions": "< 16.0.20326.20440"
+      "summary": "A path traversal flaw in the sysapihttpd nginx configuration of Xiaomi Mi Router 3 series devices lets an unauthenticated attacker read files as root, including the stored administrator password hash, which can then be used directly to log in as administrator. These products are end-of-life and no longer supported by the vendor.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135497",
+      "versions": "R3 < 2.26.41 · R3 2.27.120 · R3P < 2.16.31 · R3D ≤ 2.29.5 · R3L ≤ 2.14.46"
+    },
+    {
+      "cvss": 9.8,
+      "id": "CVE-2026-83804",
+      "plain": "MagnusBilling phone-billing servers can be taken over remotely without a login, so restrict access and apply a fix as soon as one ships.",
+      "product": "MagnusBilling",
+      "severity": "Critical",
+      "summary": "In MagnusBilling 7 through 7.3.0, the call0800Web endpoint copies request parameters into a generated Asterisk call file without rejecting line-break characters, so an unauthenticated attacker with a valid SIP account name can inject extra call-file directives and execute arbitrary commands on the server. No fixed version was available at publication.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-83804",
+      "versions": "7–7.3.0"
+    },
+    {
+      "cvss": 9.8,
+      "id": "CVE-2026-132566",
+      "plain": "Windows servers that check logins can be taken over remotely without a login, so install the December Windows update now.",
+      "product": "Windows Kerberos",
+      "severity": "Critical",
+      "summary": "An out-of-bounds write in Windows Kerberos allows an unauthorized attacker to execute code over a network, with no privileges or user interaction required. Microsoft fixed it in the December 8 Patch Tuesday release across Windows 10, Windows 11 and Windows Server.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132566"
+    },
+    {
+      "cvss": 9.3,
+      "id": "CVE-2026-141111",
+      "plain": "Citrix NetScaler gateways can be crashed or taken over remotely without a login, so upgrade to the fixed builds now.",
+      "product": "NetScaler ADC / NetScaler Gateway",
+      "severity": "Critical",
+      "summary": "A memory overflow in Citrix NetScaler ADC and NetScaler Gateway handling of Gateway and AAA virtual servers can cause denial of service and potentially remote code execution by an unauthenticated attacker. Citrix fixed it in builds 14.1-73.64 and 13.1-64.43.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141111",
+      "versions": "< 14.1-73.64 · < 13.1-64.43"
     }
   ]
 }

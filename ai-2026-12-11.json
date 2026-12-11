@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-11",
+  "items": [
+    {
+      "image": "https://www.unite.ai/wp-content/uploads/2026/12/anthropic-ends-claude-duet-research-preview-and-removes-waitlist.webp",
+      "name": "Claude Duet",
+      "plain": "A proactive Anthropic agent that finds tasks in a team's email, calendar and documents and drafts the work, so routine office work starts without waiting for a prompt.",
+      "summary": "Anthropic took Claude Duet out of research preview on December 10, opening its proactive agent app to Pro, Max, Ultra and Team subscribers in 153 countries with no waitlist. Duet runs on Claude Opus 5.5 in its own cloud computer, checks connected email, calendar and documents, and drafts work for review.",
+      "url": "https://www.unite.ai/anthropic-ends-claude-duet-research-preview-and-removes-waitlist/"
+    },
+    {
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-11-09-13-17.png",
+      "name": "Gemini Transcribe 1 and Transcribe Live 1",
+      "plain": "Google speech models that turn meetings, calls and recordings into accurate text, so businesses can search, summarise and act on what was said.",
+      "summary": "Google released two speech-to-text models on December 10: Gemini Transcribe 1 for long pre-recorded audio and Gemini Transcribe Live 1 for real-time calls and voice agents. Both are available through the Gemini API, Google AI Studio and Gemini for business, and also power captions in the Gemini app and on YouTube.",
+      "url": "https://siliconangle.com/2026/12/10/googles-newest-speech-transcription-models-are-faster-and-make-less-mistakes/"
+    },
+    {
+      "image": "https://substackcdn.com/image/fetch/$s_!0tvl!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcb2efb62-d467-44a4-9d0a-9cf32500d654_2400x1200.png",
+      "name": "Google Gemini agent",
+      "plain": "A Google workplace agent that handles tasks across Gmail, Docs and Drive and can even run rival models, so companies can put one assistant in front of staff instead of several.",
+      "summary": "Google expanded its Gemini agent globally on December 10 across Google Workspace, web, mobile and CLI, adding no-code personal and team coworker agents called minis. Admins can also enable Anthropic's Claude models inside the same platform today, with OpenAI models in preview next week.",
+      "url": "https://www.anothercodingblog.com/p/google-launches-gemini-agent-globally"
+    },
+    {
+      "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/37b39b4dbc602a7cf4db2d5034439fec63629787-3840x2160.png?rect=0,72,3840,2016&w=1200&h=630&q=80&fit=crop&auto=format",
+      "name": "Cohere Transcribe 2",
+      "plain": "Downloadable Cohere speech models that companies can run on their own servers to transcribe calls and meetings without sending audio to an outside service.",
+      "summary": "Cohere released Transcribe 2 and the smaller Transcribe 2 Nano on December 7, open-weight speech-to-text models for 14 languages published under Apache 2.0 on Hugging Face. The Nano version is small enough to run on consumer devices, while the full model targets managed and self-hosted transcription.",
+      "url": "https://cohere.com/blog/transcribe-2"
+    },
+    {
+      "image": "https://explainx.ai/images/blog-library/mixture-of-experts.webp",
+      "name": "Ling-3.2-flash",
+      "plain": "A large downloadable Ant Group model for text, image and document work that businesses can run and adapt themselves instead of renting access from a provider.",
+      "summary": "Ant Group's inclusionAI published the open weights of Ling-3.2-flash on December 7 under the MIT licence on Hugging Face and ModelScope. The multimodal model reads text, images and video, and the release gives anyone the right to run, modify and redistribute it.",
+      "url": "https://explainx.ai/blog/ling-3-2-flash-open-weights-mit-560b-deepswe-72-terminal-bench-science-december-2026"
+    }
+  ]
+}

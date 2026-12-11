@@ -2,40 +2,40 @@
   "date": "2026-12-11",
   "news_count": 9,
   "cve_count": 5,
-  "worst_cvss": 10.0,
+  "worst_cvss": 9.8,
   "priorities": [
     {
-      "id": "CVE-2026-126124",
-      "cvss": 10.0,
-      "summary": "Deserialization of untrusted data in Ivanti IT Service Management allows a remote unauthenticated attacker to execute code on the server. Ivanti disclosed it on December 8 in its December security update, and exploitation attempts were detected shortly after.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126124",
-      "plain": "Ivanti IT Service Management can be taken over remotely by anyone without a login, so apply the November 2026 security patch or update now.",
-      "product": "Ivanti IT Service Management",
-      "versions": "2025.3 · 2025.4 · 2026.1 · 2026.2 · < 2026.3.1.3"
+      "id": "CVE-2026-96779",
+      "cvss": 9.8,
+      "summary": "NewClaw's web dashboard signs session tokens with a publicly known fallback key when no dashboard password is set, so a remote attacker who can reach the dashboard can forge a session and access protected configuration, chat, memory and tool routes. The issue is fixed in version 2.0.1.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96779",
+      "plain": "NewClaw dashboards can be opened by outsiders who forge a login, so update to version 2.0.1 now.",
+      "product": "NewClaw",
+      "versions": "< 2.0.1"
     },
     {
-      "id": "CVE-2026-120164",
-      "cvss": 10.0,
-      "summary": "An authorization bypass in SAP BTP Kyma Runtime's API Gateway can expose protected API routes to unauthenticated access when conflicting gateway rules are configured, letting attackers read or modify backend data. SAP fixed it on its December 8 Security Patch Day in Security Note 3850693.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120164",
-      "plain": "SAP Kyma Runtime can let outsiders reach protected business systems without a login, so update the API Gateway now.",
-      "product": "SAP BTP Kyma Runtime (API Gateway)",
-      "versions": "≤ 3.12.1"
+      "id": "CVE-2026-135497",
+      "cvss": 9.8,
+      "summary": "A path traversal flaw in the sysapihttpd nginx configuration of Xiaomi Mi Router 3 series devices lets an unauthenticated attacker read files as root, including the stored administrator password hash, which can then be used directly to log in as administrator. These products are end-of-life and no longer supported by the vendor.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135497",
+      "plain": "Xiaomi Mi Router 3 devices can hand outsiders the administrator password, and no fix is coming, so replace or isolate these routers now.",
+      "product": "Mi Router 3 (R3) / Mi Router Pro (R3P) / Mi Router HD (R3D) / Mi Router 3C (R3L)",
+      "versions": "R3 < 2.26.41 · R3 2.27.120 · R3P < 2.16.31 · R3D ≤ 2.29.5 · R3L ≤ 2.14.46"
     },
     {
-      "id": "CVE-2026-120171",
-      "cvss": 10.0,
-      "summary": "A missing authorization check in SAP Commerce Cloud's yForms component, caused by a configuration issue that left a component externally accessible, lets an unauthenticated attacker perform unauthorized operations including content modifications. SAP fixed it on December 8 in Security Note 3847861.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120171",
-      "plain": "SAP Commerce Cloud stores can be changed by outsiders without a login where yForms is exposed, so apply the SAP patch and redeploy now.",
-      "product": "SAP Commerce Cloud (yForms)",
-      "versions": "COM_CLOUD 2211-JDK21"
+      "id": "CVE-2026-83804",
+      "cvss": 9.8,
+      "summary": "In MagnusBilling 7 through 7.3.0, the call0800Web endpoint copies request parameters into a generated Asterisk call file without rejecting line-break characters, so an unauthenticated attacker with a valid SIP account name can inject extra call-file directives and execute arbitrary commands on the server. No fixed version was available at publication.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-83804",
+      "plain": "MagnusBilling phone-billing servers can be taken over remotely without a login, so restrict access and apply a fix as soon as one ships.",
+      "product": "MagnusBilling",
+      "versions": "7–7.3.0"
     }
   ],
   "model": {
-    "name": "Muse Ember 1.1",
-    "summary": "Meta released Muse Ember 1.1 on December 8, a smaller, more efficient update to Ember built for agents, coding and multimodal work. It is available through Muse Code and the Meta Model API, free through December 15, and works well as a subagent handling repeated tasks for larger models.",
-    "url": "https://research.meta.ai/blog/muse-ember-1-1",
-    "plain": "A low-cost Meta model that handles the repeated legwork of AI agents, such as coding subtasks, tool calls and document reading, so bigger projects finish cheaper."
+    "name": "Claude Duet",
+    "summary": "Anthropic took Claude Duet out of research preview on December 10, opening its proactive agent app to Pro, Max, Ultra and Team subscribers in 153 countries with no waitlist. Duet runs on Claude Opus 5.5 in its own cloud computer, checks connected email, calendar and documents, and drafts work for review.",
+    "url": "https://www.unite.ai/anthropic-ends-claude-duet-research-preview-and-removes-waitlist/",
+    "plain": "A proactive Anthropic agent that finds tasks in a team's email, calendar and documents and drafts the work, so routine office work starts without waiting for a prompt."
   }
 }
