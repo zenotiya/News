@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-12",
+  "items": [
+    {
+      "name": "GPT-6.3 Astra",
+      "summary": "OpenAI released GPT-6.3 Astra on December 11 as its new flagship in ChatGPT, Codex and the API, adding native audio and video understanding and a persistent mode that can work on one problem for more than a day. It is rolling out to Plus, Pro, Business, Edu and Enterprise users.",
+      "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/",
+      "image": "https://images.macrumors.com/t/Nleev6wYqdJOa7F9kaNAnVyzkqc=/400x0/article-new/2026/12/gpt-6-3-astra.jpg?lossy",
+      "plain": "OpenAI's flagship assistant for hard coding, design and professional work that can keep working on a long task, so teams can hand it bigger jobs end to end."
+    },
+    {
+      "name": "Nano Banana 3",
+      "summary": "Google introduced Nano Banana 3 on December 8, its latest image generation and editing model, rolling out across the Gemini app, Search, Flow, AI Studio and Workspace. It lets users isolate and edit single objects, split flat images into editable layers, use exact colours and fonts, and export transparent backgrounds and up to 8K images.",
+      "url": "https://www.cnbctv18.com/technology/google-nano-banana-3-gets-a-major-upgrade-here-is-everything-that-is-new-20051086.htm",
+      "image": "https://images.cnbctv18.com/uploads/2026/12/nano-banana-3-2026-12-602e7fa51e9998f84186294b5df33b22.jpg?im=FitAndFill,width=1200,height=675",
+      "plain": "Google's image tool for editing one part of a picture without redoing the whole design, so marketing and creative teams can fix visuals in minutes."
+    },
+    {
+      "name": "AlphaFold Kinome",
+      "summary": "Google DeepMind introduced AlphaFold Kinome on December 10, a molecular biology model built on AlphaFold 3 that predicts how kinases switch proteins on and off. With EMBL-EBI it released more than 150 million predictions across six species free for non-commercial research in the AlphaFold Database.",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "image": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/8OMimMmfNd7QYbTl/af-kinome__figure-03__light.svg",
+      "plain": "A DeepMind model that maps how cells switch proteins on and off, so drug researchers can shortlist experiments faster and understand diseases like cancer sooner."
+    },
+    {
+      "name": "Muse Ember 1.1",
+      "summary": "Meta released Muse Ember 1.1 on December 8, an upgrade to its smallest Muse model for coding subtasks, tool calls and document work, available through Muse Code and the Meta Model API. Meta says it completes more business workflows than Ember 1.0 and is free through December 15.",
+      "url": "https://9to5mac.com/2026/12/08/muse-ember-1-1-improves-coding-and-ai-agents-free-through-december-15/",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/meta-muse-ember.webp?w=1600",
+      "plain": "Meta's small, low-cost model for the repeated steps inside AI agents, so businesses can automate routine coding and document tasks cheaply at volume."
+    },
+    {
+      "name": "CANOS-PST and CANOS-Switch",
+      "summary": "Google DeepMind introduced CANOS-PST and CANOS-Switch on December 11, two models that reroute power around grid congestion in milliseconds by adjusting transformers and substation switches already installed. In simulations on large synthetic networks they cut total line overloads by 31% and 21% respectively, far faster than conventional optimisers.",
+      "url": "https://www.tao.media/google-deepmind-introduces-canos-ai-models-to-reroute-power-around-grid-bottlenecks/",
+      "image": "https://storage.ghost.io/c/78/0b/780ba906-b1a7-4bf0-873c-bdd5c32e5331/content/images/2026/12/fig_37bus_ex1272_3panel.png",
+      "plain": "DeepMind models that help power-grid operators ease congestion using existing equipment, so utilities can move more electricity without building new lines first."
+    }
+  ]
+}

@@ -2,40 +2,40 @@
   "date": "2026-12-12",
   "news_count": 9,
   "cve_count": 5,
-  "worst_cvss": 9.8,
+  "worst_cvss": 10.0,
   "priorities": [
     {
-      "id": "CVE-2026-96779",
-      "cvss": 9.8,
-      "summary": "NewClaw's web dashboard signs session tokens with a publicly known fallback key when no dashboard password is set, so a remote attacker who can reach the dashboard can forge a session and access protected configuration, chat, memory and tool routes. The issue is fixed in version 2.0.1.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96779",
-      "plain": "NewClaw dashboards can be opened by outsiders who forge a login, so update to version 2.0.1 now.",
-      "product": "NewClaw",
-      "versions": "< 2.0.1"
+      "id": "CVE-2026-149308",
+      "cvss": 10.0,
+      "summary": "A vulnerability in D-Link DIR-868L 2.03b01 in the ssdpcgi component of /htdocs/cgibin allows remote OS command injection via the ST argument. The exploit is publicly available and may be used, according to the NVD description.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149308",
+      "plain": "D-Link DIR-868L routers can be taken over remotely without a login, so isolate or replace affected routers now.",
+      "product": "D-Link DIR-868L",
+      "versions": "2.03b01"
     },
     {
-      "id": "CVE-2026-135497",
+      "id": "CVE-2026-142748",
       "cvss": 9.8,
-      "summary": "A path traversal flaw in the sysapihttpd nginx configuration of Xiaomi Mi Router 3 series devices lets an unauthenticated attacker read files as root, including the stored administrator password hash, which can then be used directly to log in as administrator. These products are end-of-life and no longer supported by the vendor.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135497",
-      "plain": "Xiaomi Mi Router 3 devices can hand outsiders the administrator password, and no fix is coming, so replace or isolate these routers now.",
-      "product": "Mi Router 3 (R3) / Mi Router Pro (R3P) / Mi Router HD (R3D) / Mi Router 3C (R3L)",
-      "versions": "R3 < 2.26.41 · R3 2.27.120 · R3P < 2.16.31 · R3D ≤ 2.29.5 · R3L ≤ 2.14.46"
+      "summary": "NemesIIS is a critical code injection vulnerability in classic ASP.NET on .NET Framework that allows an unauthenticated attacker to execute code over a network with a single crafted request. Microsoft fixed it in the December 8 updates, CISA added it to KEV, and active exploitation has been reported.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+      "plain": "Windows web servers can be taken over remotely without a login, so install the December .NET update and restart now.",
+      "product": "Microsoft .NET Framework",
+      "versions": "3.5 · 4.6.2–4.8.1"
     },
     {
-      "id": "CVE-2026-83804",
+      "id": "CVE-2026-147577",
       "cvss": 9.8,
-      "summary": "In MagnusBilling 7 through 7.3.0, the call0800Web endpoint copies request parameters into a generated Asterisk call file without rejecting line-break characters, so an unauthenticated attacker with a valid SIP account name can inject extra call-file directives and execute arbitrary commands on the server. No fixed version was available at publication.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-83804",
-      "plain": "MagnusBilling phone-billing servers can be taken over remotely without a login, so restrict access and apply a fix as soon as one ships.",
-      "product": "MagnusBilling",
-      "versions": "7–7.3.0"
+      "summary": "An improper authentication vulnerability in Fortinet FortiAnalyzer, FortiManager and their Cloud versions may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests. Fortinet says it has been exploited in the wild and CISA added it to KEV on December 10.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+      "plain": "Fortinet management consoles can be taken over remotely without a login, so upgrade to the fixed builds now.",
+      "product": "FortiAnalyzer / FortiManager / FortiAnalyzer Cloud / FortiManager Cloud",
+      "versions": "8.0.1–8.0.2 · 7.6.8"
     }
   ],
   "model": {
-    "name": "Claude Duet",
-    "summary": "Anthropic took Claude Duet out of research preview on December 10, opening its proactive agent app to Pro, Max, Ultra and Team subscribers in 153 countries with no waitlist. Duet runs on Claude Opus 5.5 in its own cloud computer, checks connected email, calendar and documents, and drafts work for review.",
-    "url": "https://www.unite.ai/anthropic-ends-claude-duet-research-preview-and-removes-waitlist/",
-    "plain": "A proactive Anthropic agent that finds tasks in a team's email, calendar and documents and drafts the work, so routine office work starts without waiting for a prompt."
+    "name": "GPT-6.3 Astra",
+    "summary": "OpenAI released GPT-6.3 Astra on December 11 as its new flagship in ChatGPT, Codex and the API, adding native audio and video understanding and a persistent mode that can work on one problem for more than a day. It is rolling out to Plus, Pro, Business, Edu and Enterprise users.",
+    "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/",
+    "plain": "OpenAI's flagship assistant for hard coding, design and professional work that can keep working on a long task, so teams can hand it bigger jobs end to end."
   }
 }

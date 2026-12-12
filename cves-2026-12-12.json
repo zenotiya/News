@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-12",
+  "items": [
+    {
+      "id": "CVE-2026-149308",
+      "summary": "A vulnerability in D-Link DIR-868L 2.03b01 in the ssdpcgi component of /htdocs/cgibin allows remote OS command injection via the ST argument. The exploit is publicly available and may be used, according to the NVD description.",
+      "cvss": 10.0,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149308",
+      "plain": "D-Link DIR-868L routers can be taken over remotely without a login, so isolate or replace affected routers now.",
+      "product": "D-Link DIR-868L",
+      "versions": "2.03b01"
+    },
+    {
+      "id": "CVE-2026-142748",
+      "summary": "NemesIIS is a critical code injection vulnerability in classic ASP.NET on .NET Framework that allows an unauthenticated attacker to execute code over a network with a single crafted request. Microsoft fixed it in the December 8 updates, CISA added it to KEV, and active exploitation has been reported.",
+      "cvss": 9.8,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+      "plain": "Windows web servers can be taken over remotely without a login, so install the December .NET update and restart now.",
+      "product": "Microsoft .NET Framework",
+      "versions": "3.5 · 4.6.2–4.8.1"
+    },
+    {
+      "id": "CVE-2026-147577",
+      "summary": "An improper authentication vulnerability in Fortinet FortiAnalyzer, FortiManager and their Cloud versions may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests. Fortinet says it has been exploited in the wild and CISA added it to KEV on December 10.",
+      "cvss": 9.8,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+      "plain": "Fortinet management consoles can be taken over remotely without a login, so upgrade to the fixed builds now.",
+      "product": "FortiAnalyzer / FortiManager / FortiAnalyzer Cloud / FortiManager Cloud",
+      "versions": "8.0.1–8.0.2 · 7.6.8"
+    },
+    {
+      "id": "CVE-2026-149137",
+      "summary": "A path traversal vulnerability in Fortinet FortiAnalyzer, FortiManager and their Cloud versions may allow an unauthenticated attacker to execute unauthorized code or commands via specially crafted packets. It was published December 9 alongside the other Fortinet December fixes.",
+      "cvss": 9.8,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149137",
+      "plain": "Fortinet management consoles can be taken over remotely without a login, so upgrade to the fixed builds now.",
+      "product": "FortiAnalyzer / FortiManager / FortiAnalyzer Cloud / FortiManager Cloud",
+      "versions": "8.0.0–8.0.1 · 7.6.0–7.6.7 · 7.4.0–7.4.11 · 7.2.0–7.2.12"
+    },
+    {
+      "id": "CVE-2026-145717",
+      "summary": "When F5 BIG-IP APM is provisioned and a Virtual Desktop Infrastructure profile is configured, undisclosed requests may lead to remote code execution, allowing an unauthenticated remote attacker to make the Traffic Management Microkernel run attacker-supplied code. F5 says it has been exploited and CISA added it to KEV on December 9.",
+      "cvss": 9.8,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
+      "plain": "F5 BIG-IP access gateways can be taken over remotely without a login, so install the F5 hotfix now.",
+      "product": "F5 BIG-IP APM",
+      "versions": "21.1.0 · 17.5.0–17.5.1 · 17.1.0–17.1.3"
+    }
+  ]
+}

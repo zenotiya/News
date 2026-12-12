@@ -1,54 +1,55 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "items": [
     {
-      "cvss": 9.8,
-      "id": "CVE-2026-96779",
-      "plain": "NewClaw dashboards can be opened by outsiders who forge a login, so update to version 2.0.1 now.",
-      "product": "NewClaw",
+      "id": "CVE-2026-149308",
+      "summary": "A vulnerability in D-Link DIR-868L 2.03b01 in the ssdpcgi component of /htdocs/cgibin allows remote OS command injection via the ST argument. The exploit is publicly available and may be used, according to the NVD description.",
+      "cvss": 10.0,
       "severity": "Critical",
-      "summary": "NewClaw's web dashboard signs session tokens with a publicly known fallback key when no dashboard password is set, so a remote attacker who can reach the dashboard can forge a session and access protected configuration, chat, memory and tool routes. The issue is fixed in version 2.0.1.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96779",
-      "versions": "< 2.0.1"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149308",
+      "plain": "D-Link DIR-868L routers can be taken over remotely without a login, so isolate or replace affected routers now.",
+      "product": "D-Link DIR-868L",
+      "versions": "2.03b01"
     },
     {
+      "id": "CVE-2026-142748",
+      "summary": "NemesIIS is a critical code injection vulnerability in classic ASP.NET on .NET Framework that allows an unauthenticated attacker to execute code over a network with a single crafted request. Microsoft fixed it in the December 8 updates, CISA added it to KEV, and active exploitation has been reported.",
       "cvss": 9.8,
-      "id": "CVE-2026-135497",
-      "plain": "Xiaomi Mi Router 3 devices can hand outsiders the administrator password, and no fix is coming, so replace or isolate these routers now.",
-      "product": "Mi Router 3 (R3) / Mi Router Pro (R3P) / Mi Router HD (R3D) / Mi Router 3C (R3L)",
       "severity": "Critical",
-      "summary": "A path traversal flaw in the sysapihttpd nginx configuration of Xiaomi Mi Router 3 series devices lets an unauthenticated attacker read files as root, including the stored administrator password hash, which can then be used directly to log in as administrator. These products are end-of-life and no longer supported by the vendor.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135497",
-      "versions": "R3 < 2.26.41 · R3 2.27.120 · R3P < 2.16.31 · R3D ≤ 2.29.5 · R3L ≤ 2.14.46"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+      "plain": "Windows web servers can be taken over remotely without a login, so install the December .NET update and restart now.",
+      "product": "Microsoft .NET Framework",
+      "versions": "3.5 · 4.6.2–4.8.1"
     },
     {
+      "id": "CVE-2026-147577",
+      "summary": "An improper authentication vulnerability in Fortinet FortiAnalyzer, FortiManager and their Cloud versions may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests. Fortinet says it has been exploited in the wild and CISA added it to KEV on December 10.",
       "cvss": 9.8,
-      "id": "CVE-2026-83804",
-      "plain": "MagnusBilling phone-billing servers can be taken over remotely without a login, so restrict access and apply a fix as soon as one ships.",
-      "product": "MagnusBilling",
       "severity": "Critical",
-      "summary": "In MagnusBilling 7 through 7.3.0, the call0800Web endpoint copies request parameters into a generated Asterisk call file without rejecting line-break characters, so an unauthenticated attacker with a valid SIP account name can inject extra call-file directives and execute arbitrary commands on the server. No fixed version was available at publication.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-83804",
-      "versions": "7–7.3.0"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+      "plain": "Fortinet management consoles can be taken over remotely without a login, so upgrade to the fixed builds now.",
+      "product": "FortiAnalyzer / FortiManager / FortiAnalyzer Cloud / FortiManager Cloud",
+      "versions": "8.0.1–8.0.2 · 7.6.8"
     },
     {
+      "id": "CVE-2026-149137",
+      "summary": "A path traversal vulnerability in Fortinet FortiAnalyzer, FortiManager and their Cloud versions may allow an unauthenticated attacker to execute unauthorized code or commands via specially crafted packets. It was published December 9 alongside the other Fortinet December fixes.",
       "cvss": 9.8,
-      "id": "CVE-2026-132566",
-      "plain": "Windows servers that check logins can be taken over remotely without a login, so install the December Windows update now.",
-      "product": "Windows Kerberos",
       "severity": "Critical",
-      "summary": "An out-of-bounds write in Windows Kerberos allows an unauthorized attacker to execute code over a network, with no privileges or user interaction required. Microsoft fixed it in the December 8 Patch Tuesday release across Windows 10, Windows 11 and Windows Server.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132566"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149137",
+      "plain": "Fortinet management consoles can be taken over remotely without a login, so upgrade to the fixed builds now.",
+      "product": "FortiAnalyzer / FortiManager / FortiAnalyzer Cloud / FortiManager Cloud",
+      "versions": "8.0.0–8.0.1 · 7.6.0–7.6.7 · 7.4.0–7.4.11 · 7.2.0–7.2.12"
     },
     {
-      "cvss": 9.3,
-      "id": "CVE-2026-141111",
-      "plain": "Citrix NetScaler gateways can be crashed or taken over remotely without a login, so upgrade to the fixed builds now.",
-      "product": "NetScaler ADC / NetScaler Gateway",
+      "id": "CVE-2026-145717",
+      "summary": "When F5 BIG-IP APM is provisioned and a Virtual Desktop Infrastructure profile is configured, undisclosed requests may lead to remote code execution, allowing an unauthenticated remote attacker to make the Traffic Management Microkernel run attacker-supplied code. F5 says it has been exploited and CISA added it to KEV on December 9.",
+      "cvss": 9.8,
       "severity": "Critical",
-      "summary": "A memory overflow in Citrix NetScaler ADC and NetScaler Gateway handling of Gateway and AAA virtual servers can cause denial of service and potentially remote code execution by an unauthenticated attacker. Citrix fixed it in builds 14.1-73.64 and 13.1-64.43.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141111",
-      "versions": "< 14.1-73.64 · < 13.1-64.43"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
+      "plain": "F5 BIG-IP access gateways can be taken over remotely without a login, so install the F5 hotfix now.",
+      "product": "F5 BIG-IP APM",
+      "versions": "21.1.0 · 17.5.0–17.5.1 · 17.1.0–17.1.3"
     }
   ]
 }

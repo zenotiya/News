@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "items": [
     {
-      "image": "https://www.unite.ai/wp-content/uploads/2026/12/anthropic-ends-claude-duet-research-preview-and-removes-waitlist.webp",
-      "name": "Claude Duet",
-      "plain": "A proactive Anthropic agent that finds tasks in a team's email, calendar and documents and drafts the work, so routine office work starts without waiting for a prompt.",
-      "summary": "Anthropic took Claude Duet out of research preview on December 10, opening its proactive agent app to Pro, Max, Ultra and Team subscribers in 153 countries with no waitlist. Duet runs on Claude Opus 5.5 in its own cloud computer, checks connected email, calendar and documents, and drafts work for review.",
-      "url": "https://www.unite.ai/anthropic-ends-claude-duet-research-preview-and-removes-waitlist/"
+      "name": "GPT-6.3 Astra",
+      "summary": "OpenAI released GPT-6.3 Astra on December 11 as its new flagship in ChatGPT, Codex and the API, adding native audio and video understanding and a persistent mode that can work on one problem for more than a day. It is rolling out to Plus, Pro, Business, Edu and Enterprise users.",
+      "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/",
+      "image": "https://images.macrumors.com/t/Nleev6wYqdJOa7F9kaNAnVyzkqc=/400x0/article-new/2026/12/gpt-6-3-astra.jpg?lossy",
+      "plain": "OpenAI's flagship assistant for hard coding, design and professional work that can keep working on a long task, so teams can hand it bigger jobs end to end."
     },
     {
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-11-09-13-17.png",
-      "name": "Gemini Transcribe 1 and Transcribe Live 1",
-      "plain": "Google speech models that turn meetings, calls and recordings into accurate text, so businesses can search, summarise and act on what was said.",
-      "summary": "Google released two speech-to-text models on December 10: Gemini Transcribe 1 for long pre-recorded audio and Gemini Transcribe Live 1 for real-time calls and voice agents. Both are available through the Gemini API, Google AI Studio and Gemini for business, and also power captions in the Gemini app and on YouTube.",
-      "url": "https://siliconangle.com/2026/12/10/googles-newest-speech-transcription-models-are-faster-and-make-less-mistakes/"
+      "name": "Nano Banana 3",
+      "summary": "Google introduced Nano Banana 3 on December 8, its latest image generation and editing model, rolling out across the Gemini app, Search, Flow, AI Studio and Workspace. It lets users isolate and edit single objects, split flat images into editable layers, use exact colours and fonts, and export transparent backgrounds and up to 8K images.",
+      "url": "https://www.cnbctv18.com/technology/google-nano-banana-3-gets-a-major-upgrade-here-is-everything-that-is-new-20051086.htm",
+      "image": "https://images.cnbctv18.com/uploads/2026/12/nano-banana-3-2026-12-602e7fa51e9998f84186294b5df33b22.jpg?im=FitAndFill,width=1200,height=675",
+      "plain": "Google's image tool for editing one part of a picture without redoing the whole design, so marketing and creative teams can fix visuals in minutes."
     },
     {
-      "image": "https://substackcdn.com/image/fetch/$s_!0tvl!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcb2efb62-d467-44a4-9d0a-9cf32500d654_2400x1200.png",
-      "name": "Google Gemini agent",
-      "plain": "A Google workplace agent that handles tasks across Gmail, Docs and Drive and can even run rival models, so companies can put one assistant in front of staff instead of several.",
-      "summary": "Google expanded its Gemini agent globally on December 10 across Google Workspace, web, mobile and CLI, adding no-code personal and team coworker agents called minis. Admins can also enable Anthropic's Claude models inside the same platform today, with OpenAI models in preview next week.",
-      "url": "https://www.anothercodingblog.com/p/google-launches-gemini-agent-globally"
+      "name": "AlphaFold Kinome",
+      "summary": "Google DeepMind introduced AlphaFold Kinome on December 10, a molecular biology model built on AlphaFold 3 that predicts how kinases switch proteins on and off. With EMBL-EBI it released more than 150 million predictions across six species free for non-commercial research in the AlphaFold Database.",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "image": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/8OMimMmfNd7QYbTl/af-kinome__figure-03__light.svg",
+      "plain": "A DeepMind model that maps how cells switch proteins on and off, so drug researchers can shortlist experiments faster and understand diseases like cancer sooner."
     },
     {
-      "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/37b39b4dbc602a7cf4db2d5034439fec63629787-3840x2160.png?rect=0,72,3840,2016&w=1200&h=630&q=80&fit=crop&auto=format",
-      "name": "Cohere Transcribe 2",
-      "plain": "Downloadable Cohere speech models that companies can run on their own servers to transcribe calls and meetings without sending audio to an outside service.",
-      "summary": "Cohere released Transcribe 2 and the smaller Transcribe 2 Nano on December 7, open-weight speech-to-text models for 14 languages published under Apache 2.0 on Hugging Face. The Nano version is small enough to run on consumer devices, while the full model targets managed and self-hosted transcription.",
-      "url": "https://cohere.com/blog/transcribe-2"
+      "name": "Muse Ember 1.1",
+      "summary": "Meta released Muse Ember 1.1 on December 8, an upgrade to its smallest Muse model for coding subtasks, tool calls and document work, available through Muse Code and the Meta Model API. Meta says it completes more business workflows than Ember 1.0 and is free through December 15.",
+      "url": "https://9to5mac.com/2026/12/08/muse-ember-1-1-improves-coding-and-ai-agents-free-through-december-15/",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/meta-muse-ember.webp?w=1600",
+      "plain": "Meta's small, low-cost model for the repeated steps inside AI agents, so businesses can automate routine coding and document tasks cheaply at volume."
     },
     {
-      "image": "https://explainx.ai/images/blog-library/mixture-of-experts.webp",
-      "name": "Ling-3.2-flash",
-      "plain": "A large downloadable Ant Group model for text, image and document work that businesses can run and adapt themselves instead of renting access from a provider.",
-      "summary": "Ant Group's inclusionAI published the open weights of Ling-3.2-flash on December 7 under the MIT licence on Hugging Face and ModelScope. The multimodal model reads text, images and video, and the release gives anyone the right to run, modify and redistribute it.",
-      "url": "https://explainx.ai/blog/ling-3-2-flash-open-weights-mit-560b-deepswe-72-terminal-bench-science-december-2026"
+      "name": "CANOS-PST and CANOS-Switch",
+      "summary": "Google DeepMind introduced CANOS-PST and CANOS-Switch on December 11, two models that reroute power around grid congestion in milliseconds by adjusting transformers and substation switches already installed. In simulations on large synthetic networks they cut total line overloads by 31% and 21% respectively, far faster than conventional optimisers.",
+      "url": "https://www.tao.media/google-deepmind-introduces-canos-ai-models-to-reroute-power-around-grid-bottlenecks/",
+      "image": "https://storage.ghost.io/c/78/0b/780ba906-b1a7-4bf0-873c-bdd5c32e5331/content/images/2026/12/fig_37bus_ex1272_3panel.png",
+      "plain": "DeepMind models that help power-grid operators ease congestion using existing equipment, so utilities can move more electricity without building new lines first."
     }
   ]
 }
