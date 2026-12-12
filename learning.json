@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-11",
-  "count": 71,
+  "updated": "2026-12-12",
+  "count": 72,
   "items": [
+    {
+      "date": "2026-12-12",
+      "topic": "Blue team & detection engineering",
+      "title": "JA4+ fingerprinting suite",
+      "what": "JA3 broke under TLS 1.3 extension randomisation and ECH encrypting SNI, so FoxIO's JA4 family sorts TLS extensions before hashing and adds JA4 (client), JA4S (server), JA4H (HTTP), JA4SSH and JA4X - fingerprint the shape of the handshake, not the destination;",
+      "takeaway": "enable JA4 logging in Zeek/Suricata/proxy, baseline per-process JA4s on egress, and alert on first-seen JA4 from a host - it survives domain fronting and ECH where SNI rules go blind"
+    },
     {
       "date": "2026-12-11",
       "topic": "Social engineering & physical security",

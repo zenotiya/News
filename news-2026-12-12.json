@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-12",
+  "title": "Morning Cybersecurity Digest",
+  "subtitle": "Saturday, December 12 - Here's what's worth your attention today.",
+  "sections": [
+    {
+      "title": "Act on Today",
+      "items": [
+        {
+          "title": "Patching NemesIIS alone is not enough: two more IIS flaws, one exploited",
+          "severity": "Critical",
+          "summary": "Critical Path Security reported on December 11 that Microsoft shipped an out-of-band fix on December 10 for a second IIS flaw, CVE-2026-105519, which is also being exploited, plus CVE-2026-145705 in December's update, which can leak ASP.NET secret keys. CISA has added both exploited flaws to its KEV catalogue, and NemesIIS (CVE-2026-142748, CVSS 9.8) is known to be used in ransomware campaigns.",
+          "details": "The NemesIIS federal remediation deadline falls on December 12. Installing only the December 8 .NET Framework update leaves the other two holes open on Windows web servers, including Exchange, SharePoint and remote access portals.",
+          "action": "Apply all three updates - the NemesIIS .NET fix, the December 10 out-of-band IIS fix and the December Windows update - then restart affected systems and hunt for signs of prior exploitation.",
+          "url": "https://www.criticalpathsecurity.com/urgent-security-update-two-additional-microsoft-vulnerabilities-identified-following-nemesiis-alert/",
+          "image": "https://blog.greencloudvps.com/wp-content/uploads/2024/07/iis-server-1.jpg"
+        },
+        {
+          "title": "PAN-OS SAML flaw CVE-2026-0342 under active attack",
+          "severity": "High",
+          "summary": "Palo Alto Networks disclosed CVE-2026-0342 on December 9, a CVSS 8.3 improper cryptographic signature validation flaw (CWE-347) in the SAML authentication feature of PAN-OS, and says it has observed exploitation attempts against unpatched devices where mitigations have not been applied.",
+          "details": "The vendor advisory covers PA-Series and VM-Series firewalls and Panorama virtual and M-Series appliances. Some branch-specific hotfixes were listed with an expected availability date of December 16, 2026.",
+          "action": "Apply the vendor hotfixes for your PAN-OS branch as they land, apply the SAML mitigations in the advisory in the meantime, and review SAML authentication logs for anomalies.",
+          "url": "https://www.linkedin.com/pulse/palo-alto-networks-pan-os-saml-vulnerability-under-active-tok6f",
+          "image": "https://cdn11.bigcommerce.com/s-wb5rkphzy3/images/stencil/640w/products/280009/556728/Palo-alto-pan-pa-3020__05048.1777568159.jpg?c=1"
+        },
+        {
+          "title": "Vite flaw CVE-2026-140097 exploited to deploy Havoc C2",
+          "severity": "Critical",
+          "summary": "Threat actors are actively exploiting CVE-2026-140097 (CVSS 9.1), an improper-escaping vulnerability in the Vite frontend build tool, to gain initial access to exposed development servers and execute arbitrary OS commands.",
+          "details": "Post-exploitation, attackers downloaded a Rust loader and extracted shellcode hidden inside a fake battery-chemistry dataset, deploying the Havoc C2 framework with traffic disguised as Kubernetes API calls and a DLL injected into dllhost.exe via process hollowing.",
+          "action": "Update Vite, never expose development servers to the internet, and hunt for the loader and dllhost.exe process-hollowing indicators described in the research.",
+          "url": "https://aviatrix.ai/threat-research-center/hackers-exploit-critical-vite-flaw-deploy-havoc-shellcode-battery-chemistry-cve-2026-140097/",
+          "image": "https://dev-to-uploads.s3.amazonaws.com/uploads/articles/vuanssyw1boi8lq3z76b.png"
+        }
+      ]
+    },
+    {
+      "title": "Breaches & Ransomware",
+      "items": [
+        {
+          "title": "Nestle confirms breach as Emperador demands $80 million",
+          "severity": "Critical",
+          "summary": "Nestle confirmed on December 10 that unauthorised third parties accessed some company data, including information on employees and certain consumer and partner data, updating its December 7 statement that it was investigating indications of an incident.",
+          "details": "The confirmation follows claims by Emperador, which says it stole about 51 GB across roughly 360,000 files and is demanding $80 million in bitcoin or monero by around December 26, and by The Cabal, which claims nearly 988,000 Microsoft Entra ID records. Nestle has not confirmed either group's identity, the claimed volume, or the ransom demand.",
+          "action": "Treat the attacker volume and ransom figures as unverified claims; anyone with Nestle accounts should watch for targeted phishing using employee, consumer or partner data.",
+          "url": "https://amitvijayan.com/journal/articles/daily-cyber-threat-brief-december-11-2026",
+          "image": "https://dmrqkbkq8el9i.cloudfront.net/Pictures/810xany/1/3/6/183136_nestlehq_241737.jpg"
+        },
+        {
+          "title": "UK DIY chains B&Q, Travis Perkins and Wickes pull websites offline",
+          "severity": "High",
+          "summary": "Three of the UK's largest DIY and builders' merchant chains - B&Q, Travis Perkins and Wickes - pulled their public websites offline in an apparent cyber attack during the Christmas rush, Computer Weekly reported on December 11. Only Travis Perkins has confirmed a cyber incident.",
+          "details": "The attacks appear to have been claimed by a ransomware group calling itself n0n, which Ransomware.live says has claimed over 400 victims since September 2026. Sophos researchers suggested the claims could be linked to a compromise at a shared supplier.",
+          "action": "Suppliers and partners of the three chains should verify payment and contact-change requests out of band until the shared-supplier question is settled.",
+          "url": "https://www.computerweekly.com/news/366655838/UK-DIY-chains-pull-websites-offline-after-apparent-cyber-attack",
+          "image": "https://www.glossyria.com/wp-content/uploads/2023/07/jebgm1-777-scaled.jpg"
+        },
+        {
+          "title": "Everest claims 244 GB from Kenya Airways, deadline December 13",
+          "severity": "High",
+          "summary": "The Everest ransomware group claims it obtained 244.33 GB of Kenya Airways data across 116,116 documents and has threatened to publish them unless the airline reaches a deal before December 13, 2026. The airline had not confirmed the claim at publication.",
+          "details": "Everest claims the haul includes aircraft engine inspection findings, air safety report archives, structural damage maps, Embraer E190 repair plans, Boeing 787-8 inspection orders, medical data and commercial agreements. Kenya Airways' booking platform was operating normally on December 11.",
+          "action": "Treat the claim as unverified; staff and partners should watch for phishing using alleged internal airline documents.",
+          "url": "https://liners.com/news/kenya-airways-everest-ransomware-data-claim"
+        }
+      ]
+    },
+    {
+      "title": "India",
+      "items": [
+        {
+          "title": "Kerala BCA student arrested for selling stolen SBI customer data",
+          "severity": "Critical",
+          "summary": "Maharashtra Cyber announced on December 11 the arrest of Mohammed Ansil, a 20-year-old third-year BCA student from Aluva in Kerala, for allegedly selling stolen State Bank of India customer data on the dark web and through Telegram under the alias 'drazexx'. Police said the breach involved about 3.75 lakh records pertaining to nearly 3,500 customers.",
+          "details": "According to Maharashtra Cyber, the theft took place between October 9 and 15, 2026 in a segment of SBI's Global IT Centre server infrastructure at CBD-Belapur, Navi Mumbai, and came to light on October 16 when data was published on a dark web forum. Police said Ansil built a custom API to automate access and had sold data overseas; he was remanded in police custody for five days.",
+          "action": "SBI customers should stay alert for targeted phishing and fraudulent loan applications using KYC documents, and report cybercrime on helpline 1930 or the National Cyber Crime Reporting Portal.",
+          "url": "https://www.thehindu.com/news/cities/mumbai/kerala-student-held-for-selling-stolen-sbi-customer-data-on-dark-web-3500-customers-affected/article71804121.ece",
+          "image": "https://g2c.prarang.in/storage/images/india/elephants/e_wealths_WLT27_1.jpg"
+        },
+        {
+          "title": "Dynamatic Technologies reports ransomware attack, operations unaffected",
+          "severity": "High",
+          "summary": "Dynamatic Technologies reported a ransomware attack affecting certain IT assets in a regulatory filing dated December 10. The incident occurred on December 9 at 4:30 pm IST; the company isolated the affected assets and said business continued without disruption.",
+          "details": "The company said its technical team is working with external cybersecurity specialists on containment and remediation, and that the incident was reported to CERT-In by email under the IT Act, 2000. Shares closed at Rs.14,120 on the NSE on December 10, down 0.20%.",
+          "action": "Indian manufacturers should note the CERT-In reporting step and check that isolated-asset and offline-backup playbooks are ready before an incident, not during one.",
+          "url": "https://www.cnbctv18.com/business/companies/dynamatic-technologies-reports-cyberattack-says-no-disruption-to-business-20052322.htm"
+        },
+        {
+          "title": "Kompanero listed by Hyflock ransomware on December 10 (unverified)",
+          "severity": "Medium",
+          "summary": "India-based Kompanero was listed as a victim of the Hyflock ransomware group on its dark web leak site on December 10, 2026. The listing platform notes the specific data allegedly stolen has not been independently verified.",
+          "details": "Hyflock has 33 victims recorded in the tracker's database. The December 10 date is when the victim was published on the leak site, which may differ from the actual date of initial compromise.",
+          "action": "Treat as an unverified leak-site claim; partners should verify any Kompanero-related payment or data requests through known contacts.",
+          "url": "https://cyberthreatintelligence.net/ransomware-victim/kompanero-data-breach-hyflock-2026"
+        }
+      ]
+    }
+  ]
+}
