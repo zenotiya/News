@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-12",
-  "count": 72,
+  "updated": "2026-12-13",
+  "count": 73,
   "items": [
+    {
+      "date": "2026-12-13",
+      "topic": "Active Directory & identity",
+      "title": "Pass-the-Passkey",
+      "what": "WebAuthn/FIDO2 is origin-bound and phishing-resistant in the protocol, but Windows/Entra implementations opened a replay-and-borrow family (SpecterOps / Mollema / Unit 42, Black Hat USA 2026) - (1) assertion mining: pre-July-2026 Windows WebAuthN API wrote full valid assertions to the plaintext Microsoft-Windows-WebAuthN/Operational log readable by unprivileged authenticated users, and Entra ID did not enforce challenge freshness, session binding or signature counters, so a mined assertion could be replayed to satisfy phishing-resistant MFA (CVE-2026-34348); (2) hardware borrowing: malware in a victim's active session calls NCrypt to load the already-unlocked Windows Hello for Business NGC key and sign arbitrary attacker challenges - the key is never stolen, it is borrowed in place; (3) synced-passkey extraction: vault-synced passkeys (Google/Bitwarden etc.) move the private key off the TPM, and Unit 42 showed Google's 32-byte Security Domain Secret protecting them was exposed in Chrome process memory/device logs. Tooling is public: SpecterOps pass-the-passkey repo (Passkey Injector on Edge WebView2, SharpPasskeys Mythic payload + WebAuthn Hook DLL hooking WebAuthNAuthenticatorGetAssertion, Passkey Raider Burp extension).",
+      "takeaway": "in identity reviews do not stop at \"passkeys enabled\" - check Entra challenge/counter enforcement, whether synced (not device-bound) passkeys are allowed for admins, WebAuthN log access on endpoints, and prefer device-bound passkeys in TPM for privileged accounts"
+    },
     {
       "date": "2026-12-12",
       "topic": "Blue team & detection engineering",
