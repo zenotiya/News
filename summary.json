@@ -2,40 +2,40 @@
   "date": "2026-12-13",
   "news_count": 9,
   "cve_count": 5,
-  "worst_cvss": 10.0,
+  "worst_cvss": 9.9,
   "priorities": [
     {
-      "id": "CVE-2026-149308",
-      "cvss": 10.0,
-      "summary": "A vulnerability in D-Link DIR-868L 2.03b01 in the ssdpcgi component of /htdocs/cgibin allows remote OS command injection via the ST argument. The exploit is publicly available and may be used, according to the NVD description.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149308",
-      "plain": "D-Link DIR-868L routers can be taken over remotely without a login, so isolate or replace affected routers now.",
-      "product": "D-Link DIR-868L",
-      "versions": "2.03b01"
+      "id": "CVE-2026-130877",
+      "cvss": 9.9,
+      "summary": "A flaw in External Secrets Operator for Red Hat OpenShift allows privilege escalation when an authenticated user who can manage secret resources configures provider settings that force the controller to send its internal service account token to an attacker-controlled destination. It was published December 12; Red Hat gives mitigation steps in bulletin RHSB-2026-022 and no fixed version is listed yet.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130877",
+      "plain": "External Secrets Operator for Red Hat OpenShift can let a low-access user steal a powerful system token and take over the cluster, so apply Red Hat's mitigation now.",
+      "product": "External Secrets Operator for Red Hat OpenShift",
+      "versions": null
     },
     {
-      "id": "CVE-2026-142748",
+      "id": "CVE-2026-150649",
       "cvss": 9.8,
-      "summary": "NemesIIS is a critical code injection vulnerability in classic ASP.NET on .NET Framework that allows an unauthenticated attacker to execute code over a network with a single crafted request. Microsoft fixed it in the December 8 updates, CISA added it to KEV, and active exploitation has been reported.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
-      "plain": "Windows web servers can be taken over remotely without a login, so install the December .NET update and restart now.",
-      "product": "Microsoft .NET Framework",
-      "versions": "3.5 · 4.6.2–4.8.1"
+      "summary": "Letta through 0.16.8 contains an insecure default configuration in compose.yaml that exposes the letta_db PostgreSQL superuser on port 5432 with default letta/letta credentials, allowing a remote unauthenticated attacker to read and modify tenant data and run operating-system commands. It was published December 12 and no fixed version is listed yet.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150649",
+      "plain": "Letta servers shipped with a known database password open to the network, so change the password and close the database port now.",
+      "product": "Letta",
+      "versions": "through 0.16.8"
     },
     {
-      "id": "CVE-2026-147577",
-      "cvss": 9.8,
-      "summary": "An improper authentication vulnerability in Fortinet FortiAnalyzer, FortiManager and their Cloud versions may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests. Fortinet says it has been exploited in the wild and CISA added it to KEV on December 10.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
-      "plain": "Fortinet management consoles can be taken over remotely without a login, so upgrade to the fixed builds now.",
-      "product": "FortiAnalyzer / FortiManager / FortiAnalyzer Cloud / FortiManager Cloud",
-      "versions": "8.0.1–8.0.2 · 7.6.8"
+      "id": "CVE-2026-150683",
+      "cvss": 9.4,
+      "summary": "Incus before 7.7.0 contains an authentication bypass vulnerability that allows restricted TLS certificate holders to impersonate other users by supplying X-Incus-forwarded-* headers on forwarded cluster requests, which can give unrestricted access equivalent to root on the host. It was published December 12 and is fixed in 7.7.0.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150683",
+      "plain": "Incus can let a limited user pretend to be an administrator and control the host, so upgrade every cluster member now.",
+      "product": "Incus",
+      "versions": "before 7.7.0"
     }
   ],
   "model": {
-    "name": "GPT-6.3 Astra",
-    "summary": "OpenAI released GPT-6.3 Astra on December 11 as its new flagship in ChatGPT, Codex and the API, adding native audio and video understanding and a persistent mode that can work on one problem for more than a day. It is rolling out to Plus, Pro, Business, Edu and Enterprise users.",
-    "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/",
-    "plain": "OpenAI's flagship assistant for hard coding, design and professional work that can keep working on a long task, so teams can hand it bigger jobs end to end."
+    "name": "Clef 2",
+    "summary": "Cloudflare released Clef 2 on December 11, the second generation of its open-weight decision model, now on Workers AI. It reads text, JSON and images and returns a probability for each possible answer in a single pass, with the weights published on Hugging Face under Apache 2.0.",
+    "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+    "plain": "Cloudflare's model for quick yes-or-no and multiple-choice decisions inside apps, so businesses can route, sort and approve work automatically without a full chat model."
   }
 }

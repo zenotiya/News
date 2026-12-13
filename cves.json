@@ -1,55 +1,54 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "items": [
     {
-      "id": "CVE-2026-149308",
-      "summary": "A vulnerability in D-Link DIR-868L 2.03b01 in the ssdpcgi component of /htdocs/cgibin allows remote OS command injection via the ST argument. The exploit is publicly available and may be used, according to the NVD description.",
-      "cvss": 10.0,
+      "id": "CVE-2026-130877",
+      "summary": "A flaw in External Secrets Operator for Red Hat OpenShift allows privilege escalation when an authenticated user who can manage secret resources configures provider settings that force the controller to send its internal service account token to an attacker-controlled destination. It was published December 12; Red Hat gives mitigation steps in bulletin RHSB-2026-022 and no fixed version is listed yet.",
+      "cvss": 9.9,
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149308",
-      "plain": "D-Link DIR-868L routers can be taken over remotely without a login, so isolate or replace affected routers now.",
-      "product": "D-Link DIR-868L",
-      "versions": "2.03b01"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130877",
+      "plain": "External Secrets Operator for Red Hat OpenShift can let a low-access user steal a powerful system token and take over the cluster, so apply Red Hat's mitigation now.",
+      "product": "External Secrets Operator for Red Hat OpenShift"
     },
     {
-      "id": "CVE-2026-142748",
-      "summary": "NemesIIS is a critical code injection vulnerability in classic ASP.NET on .NET Framework that allows an unauthenticated attacker to execute code over a network with a single crafted request. Microsoft fixed it in the December 8 updates, CISA added it to KEV, and active exploitation has been reported.",
+      "id": "CVE-2026-150649",
+      "summary": "Letta through 0.16.8 contains an insecure default configuration in compose.yaml that exposes the letta_db PostgreSQL superuser on port 5432 with default letta/letta credentials, allowing a remote unauthenticated attacker to read and modify tenant data and run operating-system commands. It was published December 12 and no fixed version is listed yet.",
       "cvss": 9.8,
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
-      "plain": "Windows web servers can be taken over remotely without a login, so install the December .NET update and restart now.",
-      "product": "Microsoft .NET Framework",
-      "versions": "3.5 · 4.6.2–4.8.1"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150649",
+      "plain": "Letta servers shipped with a known database password open to the network, so change the password and close the database port now.",
+      "product": "Letta",
+      "versions": "through 0.16.8"
     },
     {
-      "id": "CVE-2026-147577",
-      "summary": "An improper authentication vulnerability in Fortinet FortiAnalyzer, FortiManager and their Cloud versions may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests. Fortinet says it has been exploited in the wild and CISA added it to KEV on December 10.",
-      "cvss": 9.8,
+      "id": "CVE-2026-150683",
+      "summary": "Incus before 7.7.0 contains an authentication bypass vulnerability that allows restricted TLS certificate holders to impersonate other users by supplying X-Incus-forwarded-* headers on forwarded cluster requests, which can give unrestricted access equivalent to root on the host. It was published December 12 and is fixed in 7.7.0.",
+      "cvss": 9.4,
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
-      "plain": "Fortinet management consoles can be taken over remotely without a login, so upgrade to the fixed builds now.",
-      "product": "FortiAnalyzer / FortiManager / FortiAnalyzer Cloud / FortiManager Cloud",
-      "versions": "8.0.1–8.0.2 · 7.6.8"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150683",
+      "plain": "Incus can let a limited user pretend to be an administrator and control the host, so upgrade every cluster member now.",
+      "product": "Incus",
+      "versions": "before 7.7.0"
     },
     {
-      "id": "CVE-2026-149137",
-      "summary": "A path traversal vulnerability in Fortinet FortiAnalyzer, FortiManager and their Cloud versions may allow an unauthenticated attacker to execute unauthorized code or commands via specially crafted packets. It was published December 9 alongside the other Fortinet December fixes.",
-      "cvss": 9.8,
+      "id": "CVE-2026-140097",
+      "summary": "An improper encoding or escaping of output vulnerability in the Vite development server allows an unauthenticated remote attacker to read local files and execute arbitrary code when the dev server is exposed to a network. Unit 42 reported exploitation deploying a Havoc implant, and CISA added it to KEV on December 11 with a December 14 federal deadline.",
+      "cvss": 9.1,
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149137",
-      "plain": "Fortinet management consoles can be taken over remotely without a login, so upgrade to the fixed builds now.",
-      "product": "FortiAnalyzer / FortiManager / FortiAnalyzer Cloud / FortiManager Cloud",
-      "versions": "8.0.0–8.0.1 · 7.6.0–7.6.7 · 7.4.0–7.4.11 · 7.2.0–7.2.12"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
+      "plain": "Exposed Vite development servers can be taken over by anyone online, so update Vite and stop sharing dev servers on the network now.",
+      "product": "Vite",
+      "versions": "4.0.0-6.4.5 · 7.0.0-7.3.7 · 8.0.0-8.1.6 · 8.2.0-8.2.4 · 8.3.0-8.3.6"
     },
     {
-      "id": "CVE-2026-145717",
-      "summary": "When F5 BIG-IP APM is provisioned and a Virtual Desktop Infrastructure profile is configured, undisclosed requests may lead to remote code execution, allowing an unauthenticated remote attacker to make the Traffic Management Microkernel run attacker-supplied code. F5 says it has been exploited and CISA added it to KEV on December 9.",
-      "cvss": 9.8,
+      "id": "CVE-2026-150674",
+      "summary": "better-auth 1.3.7 before 1.7.16 and 1.8.0-beta.0 before 1.8.0-beta.5 contains an authentication bypass vulnerability in the emailOTP plugin that allows unauthenticated attackers to reset victims' passwords and take over accounts. It was published December 12 and is fixed in 1.7.16 and 1.8.0-beta.5.",
+      "cvss": 9.1,
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
-      "plain": "F5 BIG-IP access gateways can be taken over remotely without a login, so install the F5 hotfix now.",
-      "product": "F5 BIG-IP APM",
-      "versions": "21.1.0 · 17.5.0–17.5.1 · 17.1.0–17.1.3"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150674",
+      "plain": "better-auth can let an attacker reset someone else's password and take over their account, so update to the fixed release now.",
+      "product": "better-auth",
+      "versions": "1.3.7 before 1.7.16 · 1.8.0-beta.0 before 1.8.0-beta.5"
     }
   ]
 }

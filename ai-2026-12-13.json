@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-13",
+  "items": [
+    {
+      "name": "Clef 2",
+      "summary": "Cloudflare released Clef 2 on December 11, the second generation of its open-weight decision model, now on Workers AI. It reads text, JSON and images and returns a probability for each possible answer in a single pass, with the weights published on Hugging Face under Apache 2.0.",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+      "image": "https://millibar.io/logos/cloudflare.png",
+      "plain": "Cloudflare's model for quick yes-or-no and multiple-choice decisions inside apps, so businesses can route, sort and approve work automatically without a full chat model."
+    },
+    {
+      "name": "Gemini Transcribe 1 and Gemini Transcribe Live 1",
+      "summary": "Google announced Gemini Transcribe 1 and Gemini Transcribe Live 1 on December 10, its new speech-to-text models for long recordings and live voice agents and phone calls. They are available through the Gemini API, Google AI Studio and Gemini for business, and are rolling out in the Gemini app and YouTube captions.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "image": "https://cdn.mos.cms.futurecdn.net/amDQHTBbGV6JXpBMTLMzzg.jpg",
+      "plain": "Google's speech-to-text models for meetings, calls and voice assistants, so clients can turn spoken conversations into searchable, reviewable text automatically."
+    },
+    {
+      "name": "Claude Duet",
+      "summary": "Anthropic took Claude Duet out of research preview on December 10, opening its proactive work agent to Pro, Max, Ultra and Team subscribers in 153 countries with no waitlist. Duet checks connected email, calendar and documents, starts tasks it finds there, and drafts the work for review, with a new Mac app in this release.",
+      "url": "https://dev.to/paullovelace/claude-duet-is-out-of-preview-a-proactive-agent-on-pro-max-ultra-and-team-3c1k",
+      "image": "https://nyc3.digitaloceanspaces.com/image.cdn/gptonline.ai/2026/10/GcACHY21-duet-featured.webp",
+      "plain": "Anthropic's agent that watches your inbox and calendar and prepares work before you ask, so busy teams spend less time chasing routine tasks."
+    },
+    {
+      "name": "Bienenelfe-Mini",
+      "summary": "Aleph Alpha released Bienenelfe-Mini on December 12, a small open-weight English-German reasoning model for research, with a checkpoint published after each training stage on Hugging Face under Apache 2.0. It is designed to run on a single GPU so smaller research teams can study and retrain it.",
+      "url": "https://aleph-alpha.com/en/blog/bienenelfe-mini/",
+      "image": "https://aleph-alpha.com/_astro/00-cover.Fl7FzVDO_ZxBKPR.webp",
+      "plain": "Aleph Alpha's small open model for English and German research that runs on modest hardware, so labs can experiment and train models without a large data centre."
+    },
+    {
+      "name": "ETA0-27B",
+      "summary": "The OpenMOSS team at Shanghai Innovation Institute published ETA0-27B on December 12, an open-weight embodied agent model on Hugging Face under Apache 2.0. It reads camera views and robot state, plans the next step, and issues structured tool calls so a robot can act, check the result and adjust.",
+      "url": "https://huggingface.co/OpenMOSS-Team/ETA0-27B",
+      "image": "https://345tool.com/public/images/news/2026/05/openmoss-proposes-world-action-models-as-next-frontier-in-embodied-ai-1.jpg",
+      "plain": "An open model that helps robots see, plan and carry out physical tasks step by step, so automation teams can prototype robot helpers more quickly."
+    }
+  ]
+}

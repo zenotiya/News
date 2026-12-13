@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-13",
+  "items": [
+    {
+      "id": "CVE-2026-130877",
+      "summary": "A flaw in External Secrets Operator for Red Hat OpenShift allows privilege escalation when an authenticated user who can manage secret resources configures provider settings that force the controller to send its internal service account token to an attacker-controlled destination. It was published December 12; Red Hat gives mitigation steps in bulletin RHSB-2026-022 and no fixed version is listed yet.",
+      "cvss": 9.9,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130877",
+      "plain": "External Secrets Operator for Red Hat OpenShift can let a low-access user steal a powerful system token and take over the cluster, so apply Red Hat's mitigation now.",
+      "product": "External Secrets Operator for Red Hat OpenShift"
+    },
+    {
+      "id": "CVE-2026-150649",
+      "summary": "Letta through 0.16.8 contains an insecure default configuration in compose.yaml that exposes the letta_db PostgreSQL superuser on port 5432 with default letta/letta credentials, allowing a remote unauthenticated attacker to read and modify tenant data and run operating-system commands. It was published December 12 and no fixed version is listed yet.",
+      "cvss": 9.8,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150649",
+      "plain": "Letta servers shipped with a known database password open to the network, so change the password and close the database port now.",
+      "product": "Letta",
+      "versions": "through 0.16.8"
+    },
+    {
+      "id": "CVE-2026-150683",
+      "summary": "Incus before 7.7.0 contains an authentication bypass vulnerability that allows restricted TLS certificate holders to impersonate other users by supplying X-Incus-forwarded-* headers on forwarded cluster requests, which can give unrestricted access equivalent to root on the host. It was published December 12 and is fixed in 7.7.0.",
+      "cvss": 9.4,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150683",
+      "plain": "Incus can let a limited user pretend to be an administrator and control the host, so upgrade every cluster member now.",
+      "product": "Incus",
+      "versions": "before 7.7.0"
+    },
+    {
+      "id": "CVE-2026-140097",
+      "summary": "An improper encoding or escaping of output vulnerability in the Vite development server allows an unauthenticated remote attacker to read local files and execute arbitrary code when the dev server is exposed to a network. Unit 42 reported exploitation deploying a Havoc implant, and CISA added it to KEV on December 11 with a December 14 federal deadline.",
+      "cvss": 9.1,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
+      "plain": "Exposed Vite development servers can be taken over by anyone online, so update Vite and stop sharing dev servers on the network now.",
+      "product": "Vite",
+      "versions": "4.0.0-6.4.5 · 7.0.0-7.3.7 · 8.0.0-8.1.6 · 8.2.0-8.2.4 · 8.3.0-8.3.6"
+    },
+    {
+      "id": "CVE-2026-150674",
+      "summary": "better-auth 1.3.7 before 1.7.16 and 1.8.0-beta.0 before 1.8.0-beta.5 contains an authentication bypass vulnerability in the emailOTP plugin that allows unauthenticated attackers to reset victims' passwords and take over accounts. It was published December 12 and is fixed in 1.7.16 and 1.8.0-beta.5.",
+      "cvss": 9.1,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150674",
+      "plain": "better-auth can let an attacker reset someone else's password and take over their account, so update to the fixed release now.",
+      "product": "better-auth",
+      "versions": "1.3.7 before 1.7.16 · 1.8.0-beta.0 before 1.8.0-beta.5"
+    }
+  ]
+}

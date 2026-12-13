@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "items": [
     {
-      "name": "GPT-6.3 Astra",
-      "summary": "OpenAI released GPT-6.3 Astra on December 11 as its new flagship in ChatGPT, Codex and the API, adding native audio and video understanding and a persistent mode that can work on one problem for more than a day. It is rolling out to Plus, Pro, Business, Edu and Enterprise users.",
-      "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/",
-      "image": "https://images.macrumors.com/t/Nleev6wYqdJOa7F9kaNAnVyzkqc=/400x0/article-new/2026/12/gpt-6-3-astra.jpg?lossy",
-      "plain": "OpenAI's flagship assistant for hard coding, design and professional work that can keep working on a long task, so teams can hand it bigger jobs end to end."
+      "name": "Clef 2",
+      "summary": "Cloudflare released Clef 2 on December 11, the second generation of its open-weight decision model, now on Workers AI. It reads text, JSON and images and returns a probability for each possible answer in a single pass, with the weights published on Hugging Face under Apache 2.0.",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+      "image": "https://millibar.io/logos/cloudflare.png",
+      "plain": "Cloudflare's model for quick yes-or-no and multiple-choice decisions inside apps, so businesses can route, sort and approve work automatically without a full chat model."
     },
     {
-      "name": "Nano Banana 3",
-      "summary": "Google introduced Nano Banana 3 on December 8, its latest image generation and editing model, rolling out across the Gemini app, Search, Flow, AI Studio and Workspace. It lets users isolate and edit single objects, split flat images into editable layers, use exact colours and fonts, and export transparent backgrounds and up to 8K images.",
-      "url": "https://www.cnbctv18.com/technology/google-nano-banana-3-gets-a-major-upgrade-here-is-everything-that-is-new-20051086.htm",
-      "image": "https://images.cnbctv18.com/uploads/2026/12/nano-banana-3-2026-12-602e7fa51e9998f84186294b5df33b22.jpg?im=FitAndFill,width=1200,height=675",
-      "plain": "Google's image tool for editing one part of a picture without redoing the whole design, so marketing and creative teams can fix visuals in minutes."
+      "name": "Gemini Transcribe 1 and Gemini Transcribe Live 1",
+      "summary": "Google announced Gemini Transcribe 1 and Gemini Transcribe Live 1 on December 10, its new speech-to-text models for long recordings and live voice agents and phone calls. They are available through the Gemini API, Google AI Studio and Gemini for business, and are rolling out in the Gemini app and YouTube captions.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "image": "https://cdn.mos.cms.futurecdn.net/amDQHTBbGV6JXpBMTLMzzg.jpg",
+      "plain": "Google's speech-to-text models for meetings, calls and voice assistants, so clients can turn spoken conversations into searchable, reviewable text automatically."
     },
     {
-      "name": "AlphaFold Kinome",
-      "summary": "Google DeepMind introduced AlphaFold Kinome on December 10, a molecular biology model built on AlphaFold 3 that predicts how kinases switch proteins on and off. With EMBL-EBI it released more than 150 million predictions across six species free for non-commercial research in the AlphaFold Database.",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "image": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/8OMimMmfNd7QYbTl/af-kinome__figure-03__light.svg",
-      "plain": "A DeepMind model that maps how cells switch proteins on and off, so drug researchers can shortlist experiments faster and understand diseases like cancer sooner."
+      "name": "Claude Duet",
+      "summary": "Anthropic took Claude Duet out of research preview on December 10, opening its proactive work agent to Pro, Max, Ultra and Team subscribers in 153 countries with no waitlist. Duet checks connected email, calendar and documents, starts tasks it finds there, and drafts the work for review, with a new Mac app in this release.",
+      "url": "https://dev.to/paullovelace/claude-duet-is-out-of-preview-a-proactive-agent-on-pro-max-ultra-and-team-3c1k",
+      "image": "https://nyc3.digitaloceanspaces.com/image.cdn/gptonline.ai/2026/10/GcACHY21-duet-featured.webp",
+      "plain": "Anthropic's agent that watches your inbox and calendar and prepares work before you ask, so busy teams spend less time chasing routine tasks."
     },
     {
-      "name": "Muse Ember 1.1",
-      "summary": "Meta released Muse Ember 1.1 on December 8, an upgrade to its smallest Muse model for coding subtasks, tool calls and document work, available through Muse Code and the Meta Model API. Meta says it completes more business workflows than Ember 1.0 and is free through December 15.",
-      "url": "https://9to5mac.com/2026/12/08/muse-ember-1-1-improves-coding-and-ai-agents-free-through-december-15/",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/meta-muse-ember.webp?w=1600",
-      "plain": "Meta's small, low-cost model for the repeated steps inside AI agents, so businesses can automate routine coding and document tasks cheaply at volume."
+      "name": "Bienenelfe-Mini",
+      "summary": "Aleph Alpha released Bienenelfe-Mini on December 12, a small open-weight English-German reasoning model for research, with a checkpoint published after each training stage on Hugging Face under Apache 2.0. It is designed to run on a single GPU so smaller research teams can study and retrain it.",
+      "url": "https://aleph-alpha.com/en/blog/bienenelfe-mini/",
+      "image": "https://aleph-alpha.com/_astro/00-cover.Fl7FzVDO_ZxBKPR.webp",
+      "plain": "Aleph Alpha's small open model for English and German research that runs on modest hardware, so labs can experiment and train models without a large data centre."
     },
     {
-      "name": "CANOS-PST and CANOS-Switch",
-      "summary": "Google DeepMind introduced CANOS-PST and CANOS-Switch on December 11, two models that reroute power around grid congestion in milliseconds by adjusting transformers and substation switches already installed. In simulations on large synthetic networks they cut total line overloads by 31% and 21% respectively, far faster than conventional optimisers.",
-      "url": "https://www.tao.media/google-deepmind-introduces-canos-ai-models-to-reroute-power-around-grid-bottlenecks/",
-      "image": "https://storage.ghost.io/c/78/0b/780ba906-b1a7-4bf0-873c-bdd5c32e5331/content/images/2026/12/fig_37bus_ex1272_3panel.png",
-      "plain": "DeepMind models that help power-grid operators ease congestion using existing equipment, so utilities can move more electricity without building new lines first."
+      "name": "ETA0-27B",
+      "summary": "The OpenMOSS team at Shanghai Innovation Institute published ETA0-27B on December 12, an open-weight embodied agent model on Hugging Face under Apache 2.0. It reads camera views and robot state, plans the next step, and issues structured tool calls so a robot can act, check the result and adjust.",
+      "url": "https://huggingface.co/OpenMOSS-Team/ETA0-27B",
+      "image": "https://345tool.com/public/images/news/2026/05/openmoss-proposes-world-action-models-as-next-frontier-in-embodied-ai-1.jpg",
+      "plain": "An open model that helps robots see, plan and carry out physical tasks step by step, so automation teams can prototype robot helpers more quickly."
     }
   ]
 }
