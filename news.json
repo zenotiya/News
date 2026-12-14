@@ -1,46 +1,37 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "title": "Morning Cybersecurity Digest",
-  "subtitle": "Sunday, December 13 - Here's what's worth your attention today.",
+  "subtitle": "Monday, December 14 - Three federal patch deadlines landed yesterday, Vite is due today, and two gaming breaches link accounts to real identities.",
   "sections": [
     {
       "title": "Act on Today",
       "items": [
         {
-          "title": "Vite dev server RCE CVE-2026-140097 exploited to deploy Havoc",
+          "title": "KEV deadlines: IIS, TeamCity and Fortinet were due Dec 13; Vite RCE is due today",
           "severity": "Critical",
-          "summary": "Attackers are exploiting CVE-2026-140097 (CVSS 9.1) in network-exposed Vite dev servers to read files and run code unauthenticated, deploying a Havoc C2 implant. CISA added it to KEV on Dec 11 with a Dec 14 federal deadline.",
-          "details": "Unit 42 reported exploitation against public-facing dev servers exposed with --host or server.host. A Rust loader hides shellcode in battery chemistry data before running a customised Havoc Demon in memory.",
-          "action": "Update Vite to 6.4.6, 7.3.8, 8.1.7, 8.2.5 or 8.3.7 (vite-plus 1.5.1), restart dev servers, and never expose dev ports to a network.",
-          "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-          "image": "https://user-images.githubusercontent.com/11247099/109469316-d6192a80-7aa8-11eb-8a3b-d2d52bef34e4.png"
+          "summary": "CISA's remediation deadlines for three actively exploited flaws fell on December 13: Microsoft IIS path-equivalence RCE (CVE-2026-105519), JetBrains TeamCity On-Premises authorization bypass (CVE-2026-136858, CVSS 9.1) and Fortinet FortiAnalyzer/FortiManager improper authentication (CVE-2026-147577, CVSS 9.6). The Vite dev-server code injection flaw (CVE-2026-140097, CVSS 9.1) is due today, December 14.",
+          "details": "All four are exploitable without authentication over the network. TeamCity lets an attacker take over build agents through the registration process, and the Fortinet flaw lets an attacker run administrative commands via crafted HTTP or HTTPS requests.",
+          "action": "Confirm the IIS, TeamCity and Fortinet fixes are applied and services restarted; make sure no Vite dev server is exposed to a network today.",
+          "url": "https://www.hackerstorm.com/articles/our-blog/government-regulatory-alerts/weekly-cisa-kev-updates-december-2026-week-2",
+          "image": "https://assets.testmuai.com/resources/images/JetBrainsTeamCity.png"
         },
         {
-          "title": "NemesIIS CVE-2026-142748 now leads to ransomware on old IIS servers",
+          "title": "Microsoft clarifies: the Dec 10 IIS patch does not include the NemesIIS .NET fix",
           "severity": "Critical",
-          "summary": "Huntress reported on Dec 12 the first ransomware deployed shortly after NemesIIS exploitation, in a limited number of incidents on Windows Server 2012 R2 servers that no longer receive patches. Huntress counts at least 3,395 compromised servers in about 3,066 organisations.",
-          "details": "Attackers stopped SQL Server and MySQL services and encrypted databases and backups first, leaving files with a .sorry extension. Microsoft's Dec 8 .NET fix and Dec 10 IIS out-of-band fix for CVE-2026-105519 both apply, and patched servers need a full reboot.",
-          "action": "Apply the Dec 8 .NET and Dec 10 Windows updates, reboot, rotate machine keys where compromise is suspected, and prioritise internet-facing and Server 2012 R2 systems for replacement.",
-          "url": "https://cybersentrysolutions.com/ransomware-has-reached-the-nemesiis-attacks-old-windows-servers-are-the-warning/",
-          "image": "https://www.trendmicro.com/content/dam/trendmicro/global/en/research/22/d/an-investigation-of-the-blackcat-ransomware-via-trend-micro-vision-one/blackcat-5.png"
+          "summary": "Microsoft updated its guidance for the IIS flaw CVE-2026-105519 on December 12, clarifying that the December 10 out-of-band Windows patch does not include the December 8 .NET Framework update that fixes NemesIIS (CVE-2026-142748). Both patches are needed, along with a reboot and ASP.NET machine-key rotation.",
+          "details": "The update also added notes for Visual Studio (IIS Express) and Azure WAF. Hosts patched only on December 10 can still be exposed to NemesIIS, which has been mass-exploited since December 9.",
+          "action": "Verify both the Dec 8 .NET and Dec 10 Windows updates on every IIS host, reboot, and rotate ASP.NET machine keys.",
+          "url": "https://forum.hhf.technology/t/daily-threat-briefing-2026-12-13/14485",
+          "image": "https://blog.greencloudvps.com/wp-content/uploads/2024/07/iis-server-1.jpg"
         },
         {
-          "title": "Apache HTTP Server 2.4.72 fixes critical HTTP/2 flaws",
-          "severity": "Critical",
-          "summary": "Apache HTTP Server 2.4.72, rolled out Dec 11 in distro packages, fixes 14 issues including critical HTTP/2 remote code execution CVE-2026-137827 and a mod_ssl use-after-free CVE-2026-130807 affecting default servers running mod_ssl with HTTP/2 over TLS.",
-          "details": "Debian packages 2.4.72-1~deb12u1 and 2.4.72-1~deb13u1 were noted in the Dec 12 threat briefing. No confirmed wild exploitation of these two flaws was reported in that briefing.",
-          "action": "Upgrade Apache httpd to 2.4.72 or the distro equivalent and restart httpd, even if the HTTP/2 reverse-DNS trigger does not apply to your setup.",
-          "url": "http://forum.hhf.technology/t/daily-threat-briefing-2026-12-12/14026",
-          "image": "https://blog.hostseo.com/wp-content/uploads/2019/07/Apache-http-server.png"
-        },
-        {
-          "title": "Red Hat OpenShift operators hit by five 9.9 privilege-escalation CVEs",
-          "severity": "Critical",
-          "summary": "Red Hat bulletin RHSB-2026-022, published Dec 12, covers five operator-level privilege-escalation flaws each scored 9.9, including CVE-2026-123146 in the OpenShift Virtualization SSP Operator and CVE-2026-128884 in the cert-manager Operator.",
-          "details": "The flaws are in OpenShift operators and allow privilege escalation with scope change for a low-privileged attacker. Red Hat named mitigation rather than a fixed version for these items in the Dec 12 summary.",
-          "action": "Review RHSB-2026-022, apply Red Hat's mitigation for affected operators, and audit operator service-account permissions.",
-          "url": "https://situ.io/blog/high-risk-cves-2026-12-12-pm",
-          "image": "https://gallery.mailchimp.com/979c70339150d05eec1531104/images/a07bff12-254b-4957-b741-2aca93eaa8f2.jpg"
+          "title": "MagnusBilling: logged-in customers can run OS commands on Asterisk servers",
+          "severity": "High",
+          "summary": "Two command injection flaws in MagnusBilling, the billing portal for Asterisk VoIP systems, were published on December 13: CVE-2026-151096 and CVE-2026-151097, each CVSS 8.8. A regular customer account can get commands running as the asterisk user, in versions 7 through 7.8.5.9 and 8 through 8.0.0.27.",
+          "details": "CVE-2026-151096 injects line breaks through a customer's name into the Asterisk voicemail config; CVE-2026-151097 is a missing permission check in the DID Destination module, whose free-text context field is written into the dialplan. No exploitation has been reported yet, and the fix landed in a GitHub commit on December 13 with no tagged release yet.",
+          "action": "Apply the December 13 MagnusBilling fix commit, or restrict portal access until a tagged release ships.",
+          "url": "https://carthageelectronics.com/december-13-2026-cve-threat-brief/",
+          "image": "https://i.ytimg.com/vi/-Bs88ikAzSM/maxresdefault.jpg"
         }
       ]
     },
@@ -48,31 +39,30 @@
       "title": "Breaches & Ransomware",
       "items": [
         {
-          "title": "HashiCorp confirms HCP Terraform breach hit a small subset of customers",
-          "severity": "Critical",
-          "summary": "HashiCorp updated bulletin HCSEC-2026-64 on Dec 11 at 18:25 UTC to say a small subset of HCP Terraform customers were impacted by unauthorised access and were notified directly. The service has been suspended since Dec 9 with no restoration date.",
-          "details": "HCP Terraform workspaces can hold state files, variables, provider credentials and user, team and organisation tokens. HashiCorp says self-managed Vault, Terraform, Packer, Boundary, Consul and Nomad are not affected and it found no evidence published releases were compromised.",
-          "action": "Check for a direct HashiCorp notice, rotate credentials held in HCP Terraform, and review workspace access logs.",
-          "url": "https://dev.to/hackerme/hcp-terraform-breach-hit-customers-7-checks-to-run-now-1mgo",
-          "image": "https://thotnr.com/wp-content/uploads/2023/01/1640019487-og-image-1024x304.png"
+          "title": "EVE Online breach links in-game characters to players' real identities",
+          "severity": "High",
+          "summary": "Fenris Creations (formerly CCP Games) says a third party obtained an internal credential for its login service from one of its websites on December 5 and collected EVE Online account data at scale. Email addresses, usernames and character names were exposed for most accounts, plus full names and dates of birth for some, mainly accounts created before June 2019.",
+          "details": "The studio found the breach on December 9 and replaced the credential the same day. Passwords and payment information were not exposed, and Fenris says it has found no evidence that characters, in-game assets or ISK were accessed, or that the data has been published.",
+          "action": "EVE players should enable two-factor authentication on their game and email accounts and ignore login links in messages - Fenris says its official notices contain none.",
+          "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+          "image": "https://images.ctfassets.net/7lhcm73ukv5p/4TERptZvRXX5vryYsLsRR7/3e5e40fb8465fea666ada79d18938c17/store-meta-image.jpg"
         },
         {
-          "title": "Boots Online Doctor: health data may have been accessed",
+          "title": "Fnatic breach: 269,727 fan accounts verified in Have I Been Pwned",
           "severity": "High",
-          "summary": "Boots Online Doctor emailed some customers on Dec 11 that health information including prescribed medicines and consultation history may have been accessed in an isolated cyber incident affecting a small proportion of customers.",
-          "details": "Personal information including home address, security question and answer and Boots Advantage Card numbers may also have been compromised. Boots says there is no evidence payment details or account passwords were accessed, and the main Boots website, app and stores were unaffected.",
-          "action": "Affected customers should change their account password and update any reused security question and answer.",
-          "url": "https://www.glasgowtimes.co.uk/news/26812321.boots-online-doctor-service-user-data-compromised-cyber-incident/",
-          "image": "https://www.retailgazette.co.uk/wp-content/uploads/2023/03/Boots-parent-company-beats-earnings-expectations-in-quarterly-report-1.jpeg"
+          "summary": "Esports organisation Fnatic confirmed a sophisticated AI-assisted attack exposed fan data. Have I Been Pwned verified and loaded the breach on December 12 with 269,727 unique email addresses, alongside usernames, countries, dates of birth, linked social media profiles, membership purchases and, for some accounts, hashed passwords.",
+          "details": "Fnatic disclosed the incident on December 11 and urged users to change any password that matches their Fnatic one. The extortion group The Cabal claimed a larger archive the same week; that extra material has not been independently verified.",
+          "action": "Anyone with a Fnatic account should change that password, change it anywhere it was reused, and turn on two-step sign-in.",
+          "url": "https://haveibeenpwned.com/breach/Fnatic",
+          "image": "https://logodix.com/logo/2006711.jpg"
         },
         {
-          "title": "Redwire ransomware group claims Wellnite breach (unverified)",
+          "title": "Kenya Airways contained unauthorised activity as Everest claims 244 GB theft (unverified)",
           "severity": "High",
-          "summary": "On Dec 12 the ransomware group Redwire claimed to have breached US mental healthcare provider Wellnite and published 37 GB of compressed data it alleges was stolen from production image storage and the care-chat platform. The organisation has not confirmed the claim.",
-          "details": "The claim, tracked by Ransomware.live, alleges patient photos, identity and insurance documents, therapy documentation, 8,643 intake forms and care messages. Ransomware.live notes Redwire is an emerging group and the claim should be treated with caution until independently verified.",
-          "action": "Treat the claim as unverified; Wellnite patients should watch for targeted phishing using therapy or identity details.",
-          "url": "https://qpulse.quasarcybertech.com/news/10543/redwire-ransomware-group-claims-data-breach-of-wellnite",
-          "image": "https://www.nxrte.com/wp-content/uploads/2023/01/wellniteplatform1.png"
+          "summary": "The Everest ransomware group listed Kenya Airways on its leak site on December 10, claiming 244.33 GB of internal files - 116,116 files including safety audits, maintenance records and medical files - with a countdown pointing to publication around December 13. The airline said on December 11 that it had detected and contained unauthorised activity on one internal platform and had found no impact on customer information so far.",
+          "details": "Everest has posted no verifiable samples and has not said how it got in or whether systems were encrypted. The volume and contents remain the group's claims, not a confirmed account of data loss.",
+          "url": "https://peopledaily.digital/news/kenya-airways-cyberattack-inside-the-hackers-244gb-data-theft-claims",
+          "image": "https://airlinesfleet.com/wp-content/uploads/2021/04/The-Aberdare-Range-5Y-KZH-Boeing-787-8-Dreamliner-of-Kenya-Airways-at-Paris-Charles-de-Gaulle-Airport.jpg"
         }
       ]
     },
@@ -80,22 +70,28 @@
       "title": "India",
       "items": [
         {
-          "title": "CBI searches nine states, arrests 3 over AI-enabled attack on fintech firm",
+          "title": "Kerala student held for selling stolen SBI customer data on the dark web",
           "severity": "High",
-          "summary": "The CBI conducted coordinated searches across nine states and arrested three persons in connection with an alleged AI-enabled cyber attack on a fintech firm that resulted in losses of more than Rs 26 crore, officials said Saturday.",
-          "details": "Searches on Dec 11 covered Delhi, Rajasthan, West Bengal, Bihar, Maharashtra, Tamil Nadu, Andhra Pradesh, Telangana and Manipur. The agency traced a money trail involving mule accounts and shell companies, froze a cryptocurrency wallet, and is coordinating with international law enforcement on foreign perpetrators.",
-          "action": "Fintech firms should review mule-account controls and monitor for AI-enabled fraud patterns in payment flows.",
-          "url": "https://www.cnbctv18.com/technology/cbi-conducts-pan-india-searches-over-ai-enabled-cyber-attack-on-fintech-firm-20053416.htm",
-          "image": "https://api.thirdeyeworldnews.com/public/1000189397.jpg"
+          "summary": "Maharashtra Cyber announced on December 11 the arrest of a 20-year-old BCA student from Aluva, Kerala, accused of selling stolen State Bank of India customer data on the dark web and through Telegram under the alias 'drazexx'. Police said the breach involved about 3.75 lakh records pertaining to nearly 3,500 customers.",
+          "details": "According to Maharashtra Cyber, the data theft took place between October 9 and 15, 2026 and surfaced on October 16 when compromised data was published on a dark web forum; the breach was confined to a particular segment of SBI's server infrastructure. The case is registered under the Bharatiya Nyaya Sanhita and IT Act sections covering unauthorised access, data extraction and identity theft.",
+          "action": "SBI customers should watch for targeted phishing and fraudulent loan applications using KYC documents, and report cybercrime on helpline 1930 or the National Cyber Crime Reporting Portal.",
+          "url": "https://www.thehindu.com/news/cities/mumbai/kerala-student-held-for-selling-stolen-sbi-customer-data-on-dark-web-3500-customers-affected/article71804121.ece",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/State_Bank_of_India.svg/1280px-State_Bank_of_India.svg.png"
         },
         {
-          "title": "Nazara's Paper Boat Apps hit by cyber breach",
+          "title": "OnMobile Global reports cyber security breach at a subsidiary",
+          "severity": "Medium",
+          "summary": "OnMobile Global told the stock exchanges on the morning of December 12 that it had been informed of a cyber security breach incident at one of its subsidiaries. The filing did not name the subsidiary or describe what data was affected.",
+          "details": "OnMobile was the fifth Indian listed company to file on a cyber incident in six days, after Wockhardt, Intellect Design Arena, Dynamatic Technologies and Nazara Technologies between December 7 and 12. The filings do not connect the five incidents.",
+          "url": "https://www.thetechbag.com/blog/five-indian-listed-companies-cyber-incidents-six-days",
+          "image": "https://www.equitybulls.com/uploads/OnMobile%20Global%20Limited%20Logo%204.jpg"
+        },
+        {
+          "title": "Dynamatic Technologies hit by ransomware attack on IT assets",
           "severity": "High",
-          "summary": "Nazara Technologies said on Dec 11 that a cybersecurity incident at its wholly owned subsidiary Paper Boat Apps may have exposed information about some customers and business contacts after a third party used exposed credentials to access some of Paper Boat's cloud systems.",
-          "details": "Nazara said the incident has been contained, services were not disrupted, and information that may have been accessed is mainly contact, account and transaction data including limited payment information but no full card numbers. Paper Boat reported the incident to CERT-In, the UK ICO and Ireland's DPC, with Ernst & Young supporting forensics.",
-          "action": "Paper Boat users should watch for phishing using account or transaction details and review account activity.",
-          "url": "https://www.newindianexpress.com/business/2026/Dec/13/nazaras-paper-boat-apps-hit-by-cyber-breach",
-          "image": "https://technosports.co.in/wp-content/uploads/2021/02/nazara-768x480.webp"
+          "summary": "Aerospace and hydraulics maker Dynamatic Technologies told the exchanges on December 9 that a ransomware attack had impacted certain IT assets, which have since been isolated, and that business continues without disruption. A second filing dated the attack to 4:30 pm on December 9 and said CERT-In had been informed by email.",
+          "details": "The filings do not say how the attackers got in, whether data was taken, or which group was responsible.",
+          "url": "https://www.thetechbag.com/blog/five-indian-listed-companies-cyber-incidents-six-days"
         }
       ]
     }

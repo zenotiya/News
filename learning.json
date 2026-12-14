@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-13",
-  "count": 73,
+  "updated": "2026-12-14",
+  "count": 74,
   "items": [
+    {
+      "date": "2026-12-14",
+      "topic": "Web application security",
+      "title": "Borrowed-pool races in HTTP/2 secondary connections (h2oodwink, CVE-2026-137827)",
+      "what": "Apache httpd's mod_http2 gives each stream a fake secondary connection (c2) that is a byte-copy of the real connection (c1) and shares c1's APR memory pool and address structs; a reverse-DNS lookup (Require host / HostnameLookups On) makes a worker thread allocate the resolved name from that shared pool unsynchronised, so concurrent streams race the pool allocator, corrupt its header, and let a request body overwrite the connection record toward RCE - fixed in 2.4.72 by giving c2 its own address copy;",
+      "takeaway": "in web assessments flag HTTP/2 + any reverse-DNS-forcing config as a race surface, not just a logging choice, and treat shared-pool/shared-allocator designs in multiplexed servers as a bug class to hunt"
+    },
     {
       "date": "2026-12-13",
       "topic": "Active Directory & identity",
