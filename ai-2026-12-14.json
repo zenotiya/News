@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-14",
+  "items": [
+    {
+      "image": "https://images.macrumors.com/t/Nleev6wYqdJOa7F9kaNAnVyzkqc=/400x0/article-new/2026/12/gpt-6-3-astra.jpg?lossy",
+      "name": "GPT-6.3 Astra",
+      "plain": "OpenAI's flagship model for hard coding, design and professional work that can also watch video and listen to audio, so clients can hand it longer, messier jobs end to end.",
+      "summary": "OpenAI released GPT-6.3 Astra on December 11, its new flagship model and the first Astra that understands audio and video directly instead of through transcripts or still frames. A new persistent mode in Codex and the Responses API can work on a single request for hours, sometimes more than a day, and it is rolling out in ChatGPT and the API.",
+      "url": "https://www.izz.co.in/2026/12/openai-gpt-63-astra-launch.html"
+    },
+    {
+      "image": "https://images.cnbctv18.com/uploads/2026/12/nano-banana-3-2026-12-602e7fa51e9998f84186294b5df33b22.jpg?im=FitAndFill,width=1200,height=675",
+      "name": "Nano Banana 3",
+      "plain": "Google's image model for editing one part of a picture without redoing the rest, so marketing and design teams can fix and reuse visuals faster.",
+      "summary": "Google launched Nano Banana 3 on December 8, its latest Gemini image generation and editing model, built for precise control rather than regenerating a whole picture. It can split an image into editable layers, isolate and change a single object, produce transparent backgrounds, and upscale output, rolling out in the Gemini app, Search and the Gemini API.",
+      "url": "https://9to5google.com/2026/12/08/nano-banana-3-launch/"
+    },
+    {
+      "image": "https://cdn.simpleicons.org/proton",
+      "name": "Lumo Code",
+      "plain": "Proton's private coding assistant for development teams that want AI help with code without sending their codebase to a US provider.",
+      "summary": "Proton launched Lumo Code on December 10, an open-source terminal coding agent released under GPL-3.0 alongside an OpenAI-compatible Lumo API. It reads code, edits files and runs commands and tests while showing every change for review, with privacy as the selling point: requests to Proton's own models are encrypted and run on its infrastructure in Switzerland and the EU.",
+      "url": "https://proton.me/blog/lumo-code-api"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/96/Microsoft_logo_%282012%29.svg",
+      "name": "MAI Code 2.1",
+      "plain": "Microsoft's coding model for Copilot that promises frontier-level help with code at a much lower cost, so development teams can use AI on more routine work.",
+      "summary": "Microsoft revealed MAI Code 2.1 on December 10, a rapid follow-up to its in-house MAI Code 2 coding model from November. Artificial Analysis scores it level with GPT-6.2 Astra on its Coding Agent Index at roughly a tenth of the cost per task, and Microsoft says it is bringing the model to developers through GitHub Copilot and Microsoft Foundry soon.",
+      "url": "https://www.neowin.net/news/microsofts-new-mai-code-21-matches-gpt-62-astras-performance-at-a-fraction-of-the-cost/"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Grafana_icon.svg",
+      "name": "Grafana O11y-1 Flash and Gavel-1",
+      "plain": "Grafana's models for running monitoring and checking whether AI agents actually did their job, so operations teams can trust automation with less manual review.",
+      "summary": "Grafana Labs introduced two specialised models on December 10: O11y-1 Flash, an open-weight observability model that builds dashboards, writes queries and investigates incidents, and Gavel-1, a family of decision models that read AI agent conversations and judge whether the agent did what the user asked. The smaller Gavel-1 Flash and Nano models are open weight; the largest is in private preview in Grafana Cloud.",
+      "url": "https://www.tmcnet.com/usubmit/2026/12/10/10494740.htm"
+    }
+  ]
+}
