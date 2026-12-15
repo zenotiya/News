@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-15",
+  "sections": [
+    {
+      "items": [
+        {
+          "action": "Upgrade Vite to a fixed version, never expose dev servers to untrusted networks, and rotate AI coding-agent, cloud and SSH credentials on any exposed host.",
+          "details": "Lupovis reports a second implant family, first seen Dec 12, that patches Node's HTTP server so a POST to a path ending /_sw_rpc runs as JavaScript inside the dev server. Fixed versions include 6.4.6, 7.3.8, 8.1.7, 8.2.5 and 8.3.7, per the Dec 14 CVE watch.",
+          "image": "https://velog.velcdn.com/images/zizi219/post/380dcf81-c62e-4715-9cfd-7af02320b091/image.png",
+          "severity": "Critical",
+          "summary": "Exploitation of the Vite dev server flaw CVE-2026-140097, CVSS 9.1 and in CISA KEV with a due date of Dec 14, now delivers an in-memory implant that steals AI coding-agent, cloud and SSH credentials.",
+          "title": "Vite dev server flaw (CVE-2026-140097) now drops a second implant stealing AI coding-agent credentials",
+          "url": "https://timhowland.com/daily/2026-12-14-cve/"
+        },
+        {
+          "action": "Apply the December Windows and .NET updates to all IIS servers, hunt for webshells, and rotate machine keys and secrets that IIS hosts may have exposed.",
+          "details": "NemesIIS is a CVSS 9.8 ASP.NET code-injection flaw fixed Dec 8 and in CISA KEV. IIS2Bleed, CVE-2026-145705, is an HTTP.sys flaw rated 7.5 that can leak web.config secrets; its EPSS rose sharply on Dec 14, although Microsoft still lists it as not exploited. Ransomware crews are also reported using the same entry point.",
+          "image": "https://webhostinggeeks.com/blog/wp-content/uploads/2023/05/Microsoft_IIS-1200x650-optimized.png",
+          "severity": "Critical",
+          "summary": "Etherscan said on Dec 14 it found exploitation on some of its servers citing NemesIIS (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705), while reporting on Dec 15 says webshells were planted on 81 US government servers through NemesIIS in under 13 hours.",
+          "title": "NemesIIS and IIS2Bleed exploited on Etherscan and US government servers",
+          "url": "https://securecybervm.com/daily-threat-briefing-2026-12-15/"
+        },
+        {
+          "action": "Apply Mitel's KB000129466 hardening now, especially on systems reachable from untrusted networks, keep the conferencing component off the internet, and still apply the November patch for the five earlier MiCollab CVEs.",
+          "details": "Advisory MISA-2026-0015 covers MiCollab 10.3 (10.3.0.18) and earlier and MiVoice Business Solution Virtual Instance R2.1.0.9 and earlier. The Dec 10 revision 2.0 widened script support to MiCollab 10.2 SP1 FP2 and 9.8 SP3 FP2. Mitel has published no CVE IDs for these flaws.",
+          "image": "https://townerkc.com/wp-content/uploads/2023/07/A4-MiVB-720x480-1.png",
+          "severity": "Critical",
+          "summary": "Mitel has revised its hardening script for actively exploited flaws in MiCollab and MiVoice Business SVI, with security updates still in development and no fixed version yet.",
+          "title": "Mitel MiCollab actively exploited flaws still have no patch - apply the revised hardening script",
+          "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html"
+        }
+      ],
+      "title": "Act on Today"
+    },
+    {
+      "items": [
+        {
+          "action": "Treat unexpected Trezor texts and emails as phishing, verify through the official site only, and never enter a recovery seed anywhere online.",
+          "details": "Exposed data includes names, phone numbers, delivery and email addresses and order details. Trezor says its own systems and devices were not compromised and no recovery seeds, PINs or passphrases were involved. Skladon retention has been cut to 24 hours after delivery.",
+          "image": "https://firedout.com/wp-content/uploads/2022/12/1_YaCWl0rGPY0v9nZ8aUEHxg.jpeg",
+          "severity": "High",
+          "summary": "Trezor said on Dec 14 that two more datasets leaked from shipping partner Skladon cover 114,133 customers in total - 10,169 orders from Nov 8 to Dec 4 and 103,964 older orders, mostly from 2021.",
+          "title": "Trezor shipping leak widens to 114,133 customers via partner Skladon",
+          "url": "http://en.cryptonomist.ch/2026/12/14/trezor-data-breach-2/"
+        },
+        {
+          "action": "Financial firms should review third-party and platform access, and customers should watch for targeted phishing using stolen account details.",
+          "details": "Athene detected unauthorised activity on Dec 9, took some systems offline and filed an SEC Form 8-K on Dec 14. It says no customer funds are missing. The same Reuters factbox lists AJ Bell on Dec 14, where an unauthorised third party accessed information on a limited number of customer accounts.",
+          "image": "https://insurancenewsnet.com/wp-content/uploads/2023/02/Apollo-Global.jpg",
+          "severity": "High",
+          "summary": "Apollo-owned retirement services provider Athene disclosed on Dec 14 that an intruder likely accessed personal data on a substantial number of people, in a wave of cyberattacks hitting financial firms.",
+          "title": "Athene discloses breach - personal data of a substantial number likely accessed",
+          "url": "https://dfirwire.com/articles/6-3b-binance-heist-anchors-surge-hitting-athene-aj-bell-nab"
+        },
+        {
+          "action": "Expect targeted phishing at the leaked addresses - verify any Yodobashi mail by opening the site or app directly, not through links in the message.",
+          "details": "The company says access ran from Nov 18 to Dec 6 and was detected on Dec 10, when it shut the system down. It says no names, passwords or card details were exposed, it has reported the incident to Japan's Personal Information Protection Commission, and it has paused email newsletters while notifying affected customers.",
+          "image": "https://petapixel.com/assets/uploads/2025/06/500_22_YODOBASHI-CAMERA-SHINJUKU_IMG_0120_SELECT-800x627.jpg",
+          "severity": "High",
+          "summary": "Yodobashi Camera announced on Dec 14 that unauthorised access to a system it uses to integrate with external services leaked 10,432,119 customer email addresses.",
+          "title": "Yodobashi Camera leaks 10,432,119 customer email addresses",
+          "url": "https://skylancesecurity.com/briefings/global-2026-12-14-yodobashi-email-leak"
+        }
+      ],
+      "title": "Breaches & Ransomware"
+    },
+    {
+      "items": [
+        {
+          "action": "Suppliers and customers should treat claims about exposed design or commercial records as unverified until Dynamatic confirms, and watch for a further exchange disclosure before Dec 24.",
+          "details": "Dynamatic told the BSE and NSE the attack hit at 4:30 pm IST on Dec 9, it isolated affected assets, reported the incident to CERT-In, and business continued without disruption. No independent source has verified the leak claim and Orova has published no samples.",
+          "image": "https://www.constructionworld.in/assets/uploads/b587fe2a9348537f9ad3f905aaf3a36b.jpg",
+          "severity": "High",
+          "summary": "Bengaluru-based Dynamatic Technologies confirmed a ransomware attack on some IT assets on Dec 9; on Dec 13 ransomware group Orova listed it claiming 1,424.56 GB across 454,830 files with a countdown to Dec 24 - a claim the company has not confirmed.",
+          "title": "Dynamatic Technologies: Orova claims 1,424.56 GB after confirmed ransomware attack",
+          "url": "https://amaravatipatrika.in/article/india-dynamatic-1425-gb-ransomware-leak-claim-orova/"
+        },
+        {
+          "action": "Rotate exposed credentials, audit cloud access logs, and wait for the forensic confirmation before assuming the scope is closed.",
+          "details": "In a BSE and NSE filing dated Dec 11, reported Dec 13, Nazara said the incident has been contained, services were not disrupted, and the data that may have been accessed is mainly contact, account and transaction data. Paper Boat reported it to CERT-In, the UK ICO and Ireland's DPC, with Ernst & Young supporting forensics. The filing does not say how many people were affected or whether children's data was involved.",
+          "image": "https://agbrief.com/wp-content/uploads/2017/10/Nazara.png",
+          "severity": "High",
+          "summary": "Nazara Technologies said a cybersecurity incident at wholly owned subsidiary Paper Boat Apps may have exposed information about some customers and business contacts after a third party used exposed credentials to access some of its cloud systems.",
+          "title": "Nazara's Paper Boat Apps hit by cyber breach via exposed credentials",
+          "url": "https://www.newindianexpress.com/business/2026/Dec/13/nazaras-paper-boat-apps-hit-by-cyber-breach"
+        },
+        {
+          "action": "Indian teams should inventory Vite dev servers and IIS/ASP.NET estates first, patch ahead of routine cycles, and check for credential theft on anything that was exposed.",
+          "details": "The watch notes CISA added Vite to KEV on Dec 11 with a Dec 14 patch-by deadline, and Microsoft issued an out-of-band IIS update on Dec 10 for CVE-2026-105519. It says no India-specific victim set has been disclosed for Vite and no CERT-In advisory was located for it at the time of writing.",
+          "image": "https://cyberkawach.bsidesahmedabad.in/logos/certin-logo.png",
+          "severity": "Critical",
+          "summary": "An India-focused zero-day watch updated Dec 15 lists CVE-2026-140097 (Vite) and the IIS flaws CVE-2026-105519 and CVE-2026-142748 as actively exploited, with Indian product companies, BFSI apps and government portals in the exposed population.",
+          "title": "Zero-day watch for Indian enterprises: Vite and IIS flaws are the urgent exposure",
+          "url": "https://ai2india.com/zero-day/"
+        }
+      ],
+      "title": "India"
+    }
+  ],
+  "subtitle": "Tuesday, December 15 — Vite and IIS exploitation is stealing credentials, and finance breaches keep stacking up.",
+  "title": "Morning Cybersecurity Digest"
+}

@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-14",
-  "count": 74,
+  "updated": "2026-12-15",
+  "count": 75,
   "items": [
+    {
+      "date": "2026-12-15",
+      "topic": "AI/ML security",
+      "title": "MCP tool-level authorization bypass (the Google MCP Toolbox CVE-2026-115487 pattern)",
+      "what": "an MCP server can enforce auth at the server/transport layer and still expose every tool if individual tools override Authorized() to return approval unconditionally - in genai-toolbox 0.26.0-1.14.0 that meant, with UseClientOAuth disabled, an unauthenticated remote caller could invoke privileged tools across 25 tools and modify downstream Google Cloud resources; fixed in 1.15.0 (PR #4254); distinct from Oct 1 tool poisoning (malicious descriptions) and Nov 16 memory poisoning - this is plain broken access control in the tool registry;",
+      "takeaway": "in every MCP assessment, enumerate tools and invoke each one unauthenticated and with a low-privilege token, grep the codebase for Authorized()/authRequired overrides, and never accept \"the MCP server requires auth\" as proof the tools do"
+    },
     {
       "date": "2026-12-14",
       "topic": "Web application security",
