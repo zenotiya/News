@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-15",
+  "items": [
+    {
+      "name": "DeepSeek-V4.1-Flash-1214",
+      "summary": "DeepSeek updated V4.1 Flash to the 1214 checkpoint on December 14, jointly trained on NVIDIA and Ascend 950DT hardware and now live across its web, app and API under the same deepseek-flash name and pricing. The update adds parallel tool calls and stronger computer use and long-horizon agent work.",
+      "url": "https://api-docs.deepseek.com/updates/",
+      "image": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
+      "plain": "DeepSeek's fast agent model for long, multi-step work and computer use, so clients can automate routine digital tasks without changing how they call it."
+    },
+    {
+      "name": "Fish Audio Realtime1-Mini",
+      "summary": "Fish Audio open-sourced Realtime1-Mini on December 14, the open-weight core of its full-duplex real-time voice agent. It pairs a 35B total, 3B active audio reasoning model that listens to raw caller audio with a streaming turn-detection model, under the Fish Audio Community License.",
+      "url": "https://fish.audio/blog/fish-audio-realtime1-mini/",
+      "image": "https://public-platform.r2.fish.audio/media/blog-images/e66c9cdcc4ec49c78a548dac3e31be69",
+      "plain": "An open voice-agent model that can hold live phone-style conversations, so clients can build call assistants they can run themselves."
+    },
+    {
+      "name": "Tencent Hunyuan Hy ASR 3.0",
+      "summary": "Tencent Hunyuan released Hy ASR 3.0 on December 14, a speech recognition model built on its Hy3 language model with upgrades in accuracy, context-based word choice and complex scenes. It supports nine major Chinese dialect regions and is already live in Yuanbao, Tencent Cloud and Tencent customer service products.",
+      "url": "https://gmteight.com/content/detail/463815",
+      "image": "https://analytics.berkeley.edu/wp-content/uploads/2026/02/Tencent-scaled.jpg",
+      "plain": "Tencent's speech-to-text model for Mandarin, English, Cantonese and regional dialects, so clients can transcribe diverse callers and recordings more accurately."
+    },
+    {
+      "name": "ByteDance Seed 2.2 Preview",
+      "summary": "ByteDance put Seed 2.2 Preview live in Doubao Work on December 14, its first public use of the Seed 2.2 name. The preview adds audio input over the previous generation and claims stronger professional-work agent ability, with marked gains in game development, code-to-video and 3D modelling; no API listing or full release date has been published yet.",
+      "url": "https://tpsreport.news/news/doubao-work-seed-2-2-preview-audio-input",
+      "image": "https://cdn.simpleicons.org/bytedance",
+      "plain": "ByteDance's preview work model inside Doubao Work that can take audio as input, so office teams can hand it spoken material and professional tasks in one place."
+    },
+    {
+      "name": "Aleph Alpha Bienenelfe-Mini",
+      "summary": "Aleph Alpha released Bienenelfe-Mini on December 12, the smallest member of its English-German Bienenelfe family, with 11.9B total and 0.65B active parameters. Released under Apache 2.0 with a checkpoint for every training stage, it runs on a single GPU and is positioned as a research model, not for production use.",
+      "url": "https://aleph-alpha.com/en/blog/bienenelfe-mini/",
+      "image": "https://aleph-alpha.com/_astro/00-cover.Fl7FzVDO_4hBmB.jpeg",
+      "plain": "A small open research model for English and German that runs on one graphics card, so teams can test ideas cheaply before using a larger model."
+    }
+  ]
+}

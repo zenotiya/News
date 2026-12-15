@@ -5,37 +5,37 @@
   "worst_cvss": 10.0,
   "priorities": [
     {
-      "id": "CVE-2026-150458",
+      "id": "CVE-2026-151156",
       "cvss": 10.0,
-      "summary": "BlackVue K970X Plus firmware 1.003 contains a stack-based buffer overflow in the main function of blackvue_gps.cgi, triggered by manipulating the del argument. It is remotely exploitable, a public exploit has been released, and the vendor had not responded at disclosure. It was published December 12.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150458",
-      "plain": "BlackVue K970X Plus dashcams can be taken over remotely by anyone who can reach them, so keep them off public networks and watch for a vendor fix.",
-      "product": "BlackVue K970X Plus",
-      "versions": "1.003"
+      "summary": "Ruijie ReyeeOS 2.248 contains an OS command injection vulnerability in the Easydisc SON EasyDiscovery Discovery Daemon, triggered by manipulating the networkId argument. The attack can be executed remotely, the exploit has been disclosed publicly, and it was published December 14.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151156",
+      "plain": "Ruijie ReyeeOS devices can be taken over remotely by anyone who can reach them, so isolate them and watch for a vendor fix.",
+      "product": "Ruijie ReyeeOS",
+      "versions": "2.248"
     },
     {
-      "id": "CVE-2026-150454",
+      "id": "CVE-2026-151302",
       "cvss": 10.0,
-      "summary": "NASA Core Flight System up to 7.0.2-rc2-oss contains improper input validation in the TO_LAB_ProcessGroundCommand function in to_lab_dispatch.c, allowing a remote attacker to send unvalidated ground commands. It was published December 12 and no fixed version is listed yet.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150454",
-      "plain": "NASA Core Flight System can accept bad ground commands from a remote sender, so restrict who can reach it and apply the fix when it lands.",
-      "product": "NASA Core Flight System",
-      "versions": "up to 7.0.2-rc2-oss"
+      "summary": "Tenda W18E firmware 16.01.0.23(5258) contains an OS command injection vulnerability in the httpd component, triggered by manipulating the logoUrl argument. The attack may be initiated remotely, the exploit is publicly available, and it was published December 14.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151302",
+      "plain": "Tenda W18E routers can be taken over remotely by anyone who can reach them, so keep them off public networks and watch for a fix.",
+      "product": "Tenda W18E",
+      "versions": "16.01.0.23(5258)"
     },
     {
-      "id": "CVE-2026-150314",
+      "id": "CVE-2026-151641",
       "cvss": 9.9,
-      "summary": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted clients, incus-user local users, or OCI image authors to execute code as host root by injecting environment variables into the privileged container start helper. It was published December 11 and is fixed in 7.7.0.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150314",
-      "plain": "Incus can let a limited user run commands as the host administrator and escape their container, so upgrade to the fixed release now.",
-      "product": "Incus",
-      "versions": "before 7.7.0"
+      "summary": "ToolJet before 4.0.11-lts contains an SQL injection vulnerability that allows builder accounts to execute SQL as the ToolJet database admin by injecting unescaped join and column default values. Attackers can reach other workspaces' tables or execute host commands when running as superuser; it was published December 14.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151641",
+      "plain": "ToolJet can let a builder account reach other workspaces' data and run host commands, so upgrade to the fixed release now.",
+      "product": "ToolJet",
+      "versions": "before 4.0.11-lts"
     }
   ],
   "model": {
-    "name": "GPT-6.3 Astra",
-    "summary": "OpenAI released GPT-6.3 Astra on December 11, its new flagship model and the first Astra that understands audio and video directly instead of through transcripts or still frames. A new persistent mode in Codex and the Responses API can work on a single request for hours, sometimes more than a day, and it is rolling out in ChatGPT and the API.",
-    "url": "https://www.izz.co.in/2026/12/openai-gpt-63-astra-launch.html",
-    "plain": "OpenAI's flagship model for hard coding, design and professional work that can also watch video and listen to audio, so clients can hand it longer, messier jobs end to end."
+    "name": "DeepSeek-V4.1-Flash-1214",
+    "summary": "DeepSeek updated V4.1 Flash to the 1214 checkpoint on December 14, jointly trained on NVIDIA and Ascend 950DT hardware and now live across its web, app and API under the same deepseek-flash name and pricing. The update adds parallel tool calls and stronger computer use and long-horizon agent work.",
+    "url": "https://api-docs.deepseek.com/updates/",
+    "plain": "DeepSeek's fast agent model for long, multi-step work and computer use, so clients can automate routine digital tasks without changing how they call it."
   }
 }

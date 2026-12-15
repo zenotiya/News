@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-15",
+  "items": [
+    {
+      "id": "CVE-2026-151156",
+      "summary": "Ruijie ReyeeOS 2.248 contains an OS command injection vulnerability in the Easydisc SON EasyDiscovery Discovery Daemon, triggered by manipulating the networkId argument. The attack can be executed remotely, the exploit has been disclosed publicly, and it was published December 14.",
+      "cvss": 10.0,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151156",
+      "plain": "Ruijie ReyeeOS devices can be taken over remotely by anyone who can reach them, so isolate them and watch for a vendor fix.",
+      "product": "Ruijie ReyeeOS",
+      "versions": "2.248"
+    },
+    {
+      "id": "CVE-2026-151302",
+      "summary": "Tenda W18E firmware 16.01.0.23(5258) contains an OS command injection vulnerability in the httpd component, triggered by manipulating the logoUrl argument. The attack may be initiated remotely, the exploit is publicly available, and it was published December 14.",
+      "cvss": 10.0,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151302",
+      "plain": "Tenda W18E routers can be taken over remotely by anyone who can reach them, so keep them off public networks and watch for a fix.",
+      "product": "Tenda W18E",
+      "versions": "16.01.0.23(5258)"
+    },
+    {
+      "id": "CVE-2026-151641",
+      "summary": "ToolJet before 4.0.11-lts contains an SQL injection vulnerability that allows builder accounts to execute SQL as the ToolJet database admin by injecting unescaped join and column default values. Attackers can reach other workspaces' tables or execute host commands when running as superuser; it was published December 14.",
+      "cvss": 9.9,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151641",
+      "plain": "ToolJet can let a builder account reach other workspaces' data and run host commands, so upgrade to the fixed release now.",
+      "product": "ToolJet",
+      "versions": "before 4.0.11-lts"
+    },
+    {
+      "id": "CVE-2026-135912",
+      "summary": "Apache CXF's JMS transport always reads inbound StreamMessages with StreamMessage.readObject(), even when allowObjectMessages is disabled, so an attacker who can publish to a destination consumed by a CXF JMS endpoint can trigger Java deserialization before security interceptors run. It was published December 14 and is fixed in 4.2.5, 4.1.10 and 3.6.14.",
+      "cvss": 9.8,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135912",
+      "plain": "Apache CXF can let someone who can send it messages run code on the server, so upgrade to the fixed release now.",
+      "product": "Apache CXF",
+      "versions": "before 3.6.14 · 4.0.0-4.1.9 · 4.2.0-4.2.4"
+    },
+    {
+      "id": "CVE-2026-151154",
+      "summary": "FusionPBX through 5.6.5 contains an OS command injection vulnerability in the inbound fax hangup hook hangup_rx.lua that allows unauthenticated remote attackers to execute commands via a crafted caller ID name. The payload runs as the FreeSWITCH service account; it was published December 14.",
+      "cvss": 9.8,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151154",
+      "plain": "FusionPBX phone systems can let an unauthenticated caller run commands on the server, so restrict fax access and watch for a fix.",
+      "product": "FusionPBX",
+      "versions": "through 5.6.5"
+    }
+  ]
+}
