@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-16",
+  "items": [
+    {
+      "id": "CVE-2026-123903",
+      "summary": "Authentication bypass in the VMware Directory Service in vCenter Server lets an unauthenticated attacker perform privileged directory operations. CISA added it to the Known Exploited Vulnerabilities catalog on Dec 15 with a Dec 18 federal deadline.",
+      "cvss": 9.8,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
+      "plain": "VMware vCenter: attackers can take over the login directory without a password - patch vCenter now.",
+      "product": "VMware vCenter Server",
+      "versions": "9.1.x before 9.1.2 · 9.0.x before 9.0.2.0300 · 8.0 before 8.0 U3m"
+    },
+    {
+      "id": "CVE-2026-142119",
+      "summary": "ONLYOFFICE Workspace on Mono does not validate ViewState data integrity on an authentication page, allowing unauthenticated remote command execution as the service account. CISA added it to the Known Exploited Vulnerabilities catalog on Dec 15.",
+      "cvss": 9.8,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
+      "plain": "ONLYOFFICE Workspace: attackers can run commands on the server without logging in - upgrade now.",
+      "product": "ONLYOFFICE Workspace",
+      "versions": "12.8 and earlier on Mono"
+    },
+    {
+      "id": "CVE-2026-145393",
+      "summary": "A validation issue in Apple macOS may allow a remote user to cause unexpected app termination or arbitrary code execution. Apple fixed it in macOS Golden Gate 27.3, Sequoia 15.8.4 and Tahoe 26.7.4 on Dec 14.",
+      "cvss": 9.8,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145393",
+      "plain": "Apple macOS: a remote attacker could run code on a Mac - install the latest macOS update.",
+      "product": "Apple macOS",
+      "versions": "before 27.3 · before 15.8.4 · before 26.7.4"
+    },
+    {
+      "id": "CVE-2026-147577",
+      "summary": "Improper authentication in FortiManager and FortiAnalyzer, including Cloud variants, allows an unauthenticated attacker to execute code or commands via crafted HTTP or HTTPS requests. Fortinet says it was exploited in the wild on FortiManager and CISA lists it as known exploited.",
+      "cvss": 9.6,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+      "plain": "Fortinet FortiManager and FortiAnalyzer: attackers can run commands without logging in - upgrade and restrict admin access.",
+      "product": "FortiManager / FortiAnalyzer",
+      "versions": "8.0.1-8.0.2 · 7.6.8"
+    },
+    {
+      "id": "CVE-2026-141110",
+      "summary": "Citrix NetScaler SVM allows an unauthenticated attacker who can reach the SVM management interface to bypass authentication and access restricted resources. Citrix fixed it in 14.1-73.64 and 13.1-64.43.",
+      "cvss": 9.4,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141110",
+      "plain": "Citrix NetScaler SVM: attackers can bypass the login on the management system - upgrade the SVM now.",
+      "product": "Citrix NetScaler SVM",
+      "versions": "14.1 before 14.1-73.64 · 13.1 before 13.1-64.43"
+    }
+  ]
+}

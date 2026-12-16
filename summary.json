@@ -2,40 +2,40 @@
   "date": "2026-12-16",
   "news_count": 9,
   "cve_count": 5,
-  "worst_cvss": 10.0,
+  "worst_cvss": 9.8,
   "priorities": [
     {
-      "id": "CVE-2026-151156",
-      "cvss": 10.0,
-      "summary": "Ruijie ReyeeOS 2.248 contains an OS command injection vulnerability in the Easydisc SON EasyDiscovery Discovery Daemon, triggered by manipulating the networkId argument. The attack can be executed remotely, the exploit has been disclosed publicly, and it was published December 14.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151156",
-      "plain": "Ruijie ReyeeOS devices can be taken over remotely by anyone who can reach them, so isolate them and watch for a vendor fix.",
-      "product": "Ruijie ReyeeOS",
-      "versions": "2.248"
+      "id": "CVE-2026-123903",
+      "cvss": 9.8,
+      "summary": "Authentication bypass in the VMware Directory Service in vCenter Server lets an unauthenticated attacker perform privileged directory operations. CISA added it to the Known Exploited Vulnerabilities catalog on Dec 15 with a Dec 18 federal deadline.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
+      "plain": "VMware vCenter: attackers can take over the login directory without a password - patch vCenter now.",
+      "product": "VMware vCenter Server",
+      "versions": "9.1.x before 9.1.2 · 9.0.x before 9.0.2.0300 · 8.0 before 8.0 U3m"
     },
     {
-      "id": "CVE-2026-151302",
-      "cvss": 10.0,
-      "summary": "Tenda W18E firmware 16.01.0.23(5258) contains an OS command injection vulnerability in the httpd component, triggered by manipulating the logoUrl argument. The attack may be initiated remotely, the exploit is publicly available, and it was published December 14.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151302",
-      "plain": "Tenda W18E routers can be taken over remotely by anyone who can reach them, so keep them off public networks and watch for a fix.",
-      "product": "Tenda W18E",
-      "versions": "16.01.0.23(5258)"
+      "id": "CVE-2026-142119",
+      "cvss": 9.8,
+      "summary": "ONLYOFFICE Workspace on Mono does not validate ViewState data integrity on an authentication page, allowing unauthenticated remote command execution as the service account. CISA added it to the Known Exploited Vulnerabilities catalog on Dec 15.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
+      "plain": "ONLYOFFICE Workspace: attackers can run commands on the server without logging in - upgrade now.",
+      "product": "ONLYOFFICE Workspace",
+      "versions": "12.8 and earlier on Mono"
     },
     {
-      "id": "CVE-2026-151641",
-      "cvss": 9.9,
-      "summary": "ToolJet before 4.0.11-lts contains an SQL injection vulnerability that allows builder accounts to execute SQL as the ToolJet database admin by injecting unescaped join and column default values. Attackers can reach other workspaces' tables or execute host commands when running as superuser; it was published December 14.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151641",
-      "plain": "ToolJet can let a builder account reach other workspaces' data and run host commands, so upgrade to the fixed release now.",
-      "product": "ToolJet",
-      "versions": "before 4.0.11-lts"
+      "id": "CVE-2026-145393",
+      "cvss": 9.8,
+      "summary": "A validation issue in Apple macOS may allow a remote user to cause unexpected app termination or arbitrary code execution. Apple fixed it in macOS Golden Gate 27.3, Sequoia 15.8.4 and Tahoe 26.7.4 on Dec 14.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145393",
+      "plain": "Apple macOS: a remote attacker could run code on a Mac - install the latest macOS update.",
+      "product": "Apple macOS",
+      "versions": "before 27.3 · before 15.8.4 · before 26.7.4"
     }
   ],
   "model": {
-    "name": "DeepSeek-V4.1-Flash-1214",
-    "summary": "DeepSeek updated V4.1 Flash to the 1214 checkpoint on December 14, jointly trained on NVIDIA and Ascend 950DT hardware and now live across its web, app and API under the same deepseek-flash name and pricing. The update adds parallel tool calls and stronger computer use and long-horizon agent work.",
-    "url": "https://api-docs.deepseek.com/updates/",
-    "plain": "DeepSeek's fast agent model for long, multi-step work and computer use, so clients can automate routine digital tasks without changing how they call it."
+    "name": "Gemini Decision 2",
+    "summary": "Google DeepMind released Gemini Decision 2 on Dec 15, a decision model that scores fixed options across text, image, audio, video and PDF inputs instead of generating text. It is available in Google AI Studio and in public preview for Gemini for business.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "plain": "A fast checking tool that helps businesses sort, route and approve work automatically without a person reading every item."
   }
 }

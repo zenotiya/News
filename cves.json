@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "items": [
     {
-      "id": "CVE-2026-151156",
-      "summary": "Ruijie ReyeeOS 2.248 contains an OS command injection vulnerability in the Easydisc SON EasyDiscovery Discovery Daemon, triggered by manipulating the networkId argument. The attack can be executed remotely, the exploit has been disclosed publicly, and it was published December 14.",
-      "cvss": 10.0,
-      "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151156",
-      "plain": "Ruijie ReyeeOS devices can be taken over remotely by anyone who can reach them, so isolate them and watch for a vendor fix.",
-      "product": "Ruijie ReyeeOS",
-      "versions": "2.248"
-    },
-    {
-      "id": "CVE-2026-151302",
-      "summary": "Tenda W18E firmware 16.01.0.23(5258) contains an OS command injection vulnerability in the httpd component, triggered by manipulating the logoUrl argument. The attack may be initiated remotely, the exploit is publicly available, and it was published December 14.",
-      "cvss": 10.0,
-      "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151302",
-      "plain": "Tenda W18E routers can be taken over remotely by anyone who can reach them, so keep them off public networks and watch for a fix.",
-      "product": "Tenda W18E",
-      "versions": "16.01.0.23(5258)"
-    },
-    {
-      "id": "CVE-2026-151641",
-      "summary": "ToolJet before 4.0.11-lts contains an SQL injection vulnerability that allows builder accounts to execute SQL as the ToolJet database admin by injecting unescaped join and column default values. Attackers can reach other workspaces' tables or execute host commands when running as superuser; it was published December 14.",
-      "cvss": 9.9,
-      "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151641",
-      "plain": "ToolJet can let a builder account reach other workspaces' data and run host commands, so upgrade to the fixed release now.",
-      "product": "ToolJet",
-      "versions": "before 4.0.11-lts"
-    },
-    {
-      "id": "CVE-2026-135912",
-      "summary": "Apache CXF's JMS transport always reads inbound StreamMessages with StreamMessage.readObject(), even when allowObjectMessages is disabled, so an attacker who can publish to a destination consumed by a CXF JMS endpoint can trigger Java deserialization before security interceptors run. It was published December 14 and is fixed in 4.2.5, 4.1.10 and 3.6.14.",
+      "id": "CVE-2026-123903",
+      "summary": "Authentication bypass in the VMware Directory Service in vCenter Server lets an unauthenticated attacker perform privileged directory operations. CISA added it to the Known Exploited Vulnerabilities catalog on Dec 15 with a Dec 18 federal deadline.",
       "cvss": 9.8,
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135912",
-      "plain": "Apache CXF can let someone who can send it messages run code on the server, so upgrade to the fixed release now.",
-      "product": "Apache CXF",
-      "versions": "before 3.6.14 · 4.0.0-4.1.9 · 4.2.0-4.2.4"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
+      "plain": "VMware vCenter: attackers can take over the login directory without a password - patch vCenter now.",
+      "product": "VMware vCenter Server",
+      "versions": "9.1.x before 9.1.2 · 9.0.x before 9.0.2.0300 · 8.0 before 8.0 U3m"
     },
     {
-      "id": "CVE-2026-151154",
-      "summary": "FusionPBX through 5.6.5 contains an OS command injection vulnerability in the inbound fax hangup hook hangup_rx.lua that allows unauthenticated remote attackers to execute commands via a crafted caller ID name. The payload runs as the FreeSWITCH service account; it was published December 14.",
+      "id": "CVE-2026-142119",
+      "summary": "ONLYOFFICE Workspace on Mono does not validate ViewState data integrity on an authentication page, allowing unauthenticated remote command execution as the service account. CISA added it to the Known Exploited Vulnerabilities catalog on Dec 15.",
       "cvss": 9.8,
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151154",
-      "plain": "FusionPBX phone systems can let an unauthenticated caller run commands on the server, so restrict fax access and watch for a fix.",
-      "product": "FusionPBX",
-      "versions": "through 5.6.5"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
+      "plain": "ONLYOFFICE Workspace: attackers can run commands on the server without logging in - upgrade now.",
+      "product": "ONLYOFFICE Workspace",
+      "versions": "12.8 and earlier on Mono"
+    },
+    {
+      "id": "CVE-2026-145393",
+      "summary": "A validation issue in Apple macOS may allow a remote user to cause unexpected app termination or arbitrary code execution. Apple fixed it in macOS Golden Gate 27.3, Sequoia 15.8.4 and Tahoe 26.7.4 on Dec 14.",
+      "cvss": 9.8,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145393",
+      "plain": "Apple macOS: a remote attacker could run code on a Mac - install the latest macOS update.",
+      "product": "Apple macOS",
+      "versions": "before 27.3 · before 15.8.4 · before 26.7.4"
+    },
+    {
+      "id": "CVE-2026-147577",
+      "summary": "Improper authentication in FortiManager and FortiAnalyzer, including Cloud variants, allows an unauthenticated attacker to execute code or commands via crafted HTTP or HTTPS requests. Fortinet says it was exploited in the wild on FortiManager and CISA lists it as known exploited.",
+      "cvss": 9.6,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+      "plain": "Fortinet FortiManager and FortiAnalyzer: attackers can run commands without logging in - upgrade and restrict admin access.",
+      "product": "FortiManager / FortiAnalyzer",
+      "versions": "8.0.1-8.0.2 · 7.6.8"
+    },
+    {
+      "id": "CVE-2026-141110",
+      "summary": "Citrix NetScaler SVM allows an unauthenticated attacker who can reach the SVM management interface to bypass authentication and access restricted resources. Citrix fixed it in 14.1-73.64 and 13.1-64.43.",
+      "cvss": 9.4,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141110",
+      "plain": "Citrix NetScaler SVM: attackers can bypass the login on the management system - upgrade the SVM now.",
+      "product": "Citrix NetScaler SVM",
+      "versions": "14.1 before 14.1-73.64 · 13.1 before 13.1-64.43"
     }
   ]
 }
