@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-15",
-  "count": 75,
+  "updated": "2026-12-16",
+  "count": 76,
   "items": [
+    {
+      "date": "2026-12-16",
+      "topic": "Bug bounty techniques",
+      "title": "Parser-differential SSRF allowlist bypass",
+      "what": "the validator and the fetcher parse the same URL differently (WHATWG URL in browsers/Node vs Go net/url vs curl/libcurl vs Python urllib), so a URL the allowlist reads as an allowed host is fetched as an internal one - tricks live in userinfo (@), backslashes, tabs/newlines stripped by one parser and not the other, 0x/decimal/octal IP forms, Unicode dot lookalikes, and redirect chains where only the first hop is validated;",
+      "takeaway": "in every SSRF assessment, identify both parsers, fuzz the boundary with a differential corpus against your own listener, and recommend validating the resolved IP at connect time (pin DNS, block private ranges after resolution, re-validate every redirect), not string-matching the hostname"
+    },
     {
       "date": "2026-12-15",
       "topic": "AI/ML security",

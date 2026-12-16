@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-16",
+  "sections": [
+    {
+      "items": [
+        {
+          "action": "Patch vCenter to 9.1.2, 9.0.2.0300 or 8.0 U3m (VMware Cloud Foundation 5.2.5), restrict vCenter management access until patched, and hunt for rogue administrator accounts and SSO misuse.",
+          "details": "Broadcom fixed the flaw on Nov 24 in VMSA-2026-0011 and lists no workaround. It is a separate flaw from the earlier vCenter directory-service bypass CVE-2026-123890, so a November 9.x patch for that bug does not cover this one; vCenter 8.0 U3m does cover both.",
+          "image": "https://www.techcommunity.az/wp-content/uploads/2023/08/vcenterserver7.png",
+          "severity": "Critical",
+          "summary": "CISA added CVE-2026-123903, a CVSS 9.8 authentication bypass in the VMware Directory Service of vCenter Server, to its Known Exploited Vulnerabilities catalog on Dec 15 based on evidence of active exploitation, with a federal remediation date of Dec 18.",
+          "title": "VMware vCenter auth bypass CVE-2026-123903 now exploited - CISA deadline Dec 18",
+          "url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/4367536"
+        },
+        {
+          "action": "Upgrade self-hosted ONLYOFFICE Workspace on Linux/Mono to 12.9.0, expect users to sign in again after the update, and check the host for unauthorised commands or new accounts.",
+          "details": "The federal remediation deadline is Dec 18, the same 72-hour window as the vCenter flaw. The fix shipped in ONLYOFFICE Workspace 12.9.0.",
+          "image": "https://opensource.uom.gr/storage/2023/06/ONLYOFFICE_logo.png",
+          "severity": "Critical",
+          "summary": "CISA also added CVE-2026-142119 on Dec 15: ONLYOFFICE Workspace 12.8 and earlier running on Mono does not validate ViewState integrity on an authentication page, letting an unauthenticated remote attacker execute commands as the ONLYOFFICE service account (CVSS 9.8).",
+          "title": "ONLYOFFICE Workspace ViewState flaw CVE-2026-142119 exploited, in CISA KEV",
+          "url": "https://neononsecurity.com/article/cisa-adds-two-kev-vmware-vcenter-onlyoffice"
+        },
+        {
+          "action": "Update iPhone and iPad to iOS/iPadOS 27.3, Macs to macOS Golden Gate 27.3 or Safari 27.3 on Sequoia and Tahoe, and keep Chrome at 157.0.8103.50 or later.",
+          "details": "Apple fixed CVE-2026-125350 in iOS, iPadOS, macOS Golden Gate, visionOS and Safari 27.3. Apple's advisories do not flag any of the 347 as exploited, and there is no evidence of attacks against Apple users; the confirmed exploitation was against Chrome, which Google patched on Nov 9.",
+          "image": "https://howtohow.org/wp-content/uploads/2023/07/July-2023-Apple-Rapid-Security-Response.png",
+          "severity": "High",
+          "summary": "Apple published 10 security advisories on Dec 14 covering 347 unique vulnerabilities across iOS, iPadOS, macOS, visionOS, tvOS, watchOS, Safari and Xcode, reported Dec 15. One, CVE-2026-125350 in the libxslt XML library, was already exploited against Chrome users.",
+          "title": "Apple patches 347 flaws, including libxslt bug exploited against Chrome",
+          "url": "https://shadowmap.com/threat-intel/apple-347-vulnerabilities-libxslt-chrome/"
+        }
+      ],
+      "title": "Act on Today"
+    },
+    {
+      "items": [
+        {
+          "action": "Treat this as an extortion claim until Fannie Mae confirms it; mortgage partners named in such rosters should watch for targeted phishing using real names and roles.",
+          "details": "The claim is unverified: Fannie Mae has not confirmed an incident, no regulator filing has been published, and trackers logged four other Emperador listings the same morning (Gucci, Prada Group, Loro Piana and Brunello Cucinelli). The claimed roster includes 26 administrator accounts and 1,275 partner and bank domains.",
+          "image": "https://cdn.finder.com.au/finder-us/wp-uploads/2025/03/FannieMaeLogo_Supplied_450x250.png",
+          "severity": "High",
+          "summary": "On Dec 15 the Emperador ransomware group listed Fannie Mae on its leak site, claiming two Tableau analytics exports totalling about 2.0 MB, including a user roster of 41,485 rows, and demanding $275,000 in Bitcoin or Monero.",
+          "title": "Emperador claims Fannie Mae Tableau data, demands $275,000 (unverified)",
+          "url": "https://wasteland.me/intel/fannie-mae-emperador-ransomware"
+        },
+        {
+          "action": "Treat the claim as unverified, watch for confirmation from Nova Scotia Health, and be wary of phishing referencing patient or clinical details.",
+          "details": "It was part of a second batch of ten Canadian and US organisations posted the same day, after an earlier batch of US healthcare and legal victims. No organisation named has confirmed an incident and nothing has been independently verified; all sizes and data types come from the group.",
+          "image": "https://diamondlaw-ns.ca/wp-content/uploads/sites/15/2026/11/Nova-Scotia-hopsital.jpeg",
+          "severity": "High",
+          "summary": "Brain Cipher put Nova Scotia Health on its leak site on Dec 15 claiming 21.7 GB, about 14,016 files, including patient records, clinical notes, financial data, employee records and contracts.",
+          "title": "Brain Cipher claims 21.7 GB from Nova Scotia Health in Dec 15 leak wave",
+          "url": "https://hify.ai/radar/en/brain-cipher-claims-21-7-gb-theft-from-nova-scotia-health"
+        },
+        {
+          "action": "DeepHealth and eRAD customers should confirm they are on supported eRAD versions, rotate integration credentials, and watch for breach notices and scan-themed phishing.",
+          "details": "In October attackers exploited a vulnerability in older eRAD versions to access one DeepHealth customer's data. In November an incident hit a third-party integration server used for eRAD data exchange. In December an incident in DeepHealth's cloud environment forced isolation and service shutdowns that disrupted some customers and RadNet centres. No patient count has been published.",
+          "image": "https://cdn.prod.website-files.com/69b1216fc5bf238c2de39168/6a6cf171fd9bd0bce89af540_San%20Fran1.webp",
+          "severity": "High",
+          "summary": "RadNet disclosed in an SEC filing that three cybersecurity incidents since October, at its DeepHealth subsidiary and eRAD software, may have exposed patient data; a Dec 15 update says some DeepHealth services were still interrupted.",
+          "title": "RadNet: three incidents since October, patient data may be exposed",
+          "url": "https://breachnews.com/cyber-attacks/radnet-cybersecurity-incidents-deephealth-erad/"
+        }
+      ],
+      "title": "Breaches & Ransomware"
+    },
+    {
+      "items": [
+        {
+          "action": "Treat the claim as unverified until Welspun confirms; partners should force password resets where Welspun credentials may have been reused and watch ADFS and FTP portals.",
+          "details": "Hudson Rock intelligence cited in the report points to infostealer infections (Cavalier stealer family), with exposure covering 116 employees, 42 users and 126 third-party entities, and 9,100 exposed passwords of which 791 were classed critical. The claim has not been independently verified.",
+          "image": "https://astox.in/images/clients/welspun.png",
+          "severity": "High",
+          "summary": "On Dec 15 the Scarlettgroup ransomware gang listed Welspun World on its leak site, with a data publication deadline of Dec 22. The organisation has not confirmed the claim.",
+          "title": "Scarlettgroup claims breach of Welspun World (unverified)",
+          "url": "https://qpulse.quasarcybertech.com/news/10763/scarlettgroup-ransomware-gang-claims-breach-of-welspun-world"
+        },
+        {
+          "action": "Treat the claim as unverified; Brillio employees and clients should watch for identity-fraud and phishing attempts using PAN or Aadhaar details and monitor for an official statement.",
+          "details": "Takahashi is an emerging threat actor and the claim should be treated with caution until independently verified. No attack vector was disclosed and Brillio has not confirmed the claim in the report.",
+          "image": "https://www.freshersvoice.com/wp-content/uploads/2026/02/Brillio-Internship.png",
+          "severity": "High",
+          "summary": "On Dec 15 the Takahashi ransomware group listed Brillio on its leak site, claiming 25,685 employee records, 13,862 PAN records, 13,961 Aadhaar records, 4,496 SSN/ITIN records and 13,979 bank records, with a publication deadline of Jan 4, 2027.",
+          "title": "Takahashi claims Brillio employee, PAN and Aadhaar records (unverified)",
+          "url": "https://qpulse.quasarcybertech.com/news/10721/ransomware-group-takahashi-claims-data-breach-of-brillio"
+        },
+        {
+          "action": "Government web teams should check for unauthorised files and web shells on NIC-hosted portals, review write permissions, and confirm no data was accessed before restoring the page.",
+          "details": "The attribution is based on the archive listing and has not been independently verified. No data exfiltration has been reported, though an unauthorised page on the server suggests a file-write weakness that could allow deeper intrusion.",
+          "image": "https://nyasevents.com/wp-content/uploads/2024/09/Vidhansabha-lucknow-1024x410.jpg",
+          "severity": "Medium",
+          "summary": "The Uttar Pradesh government investment portal niveshmitra.up.nic.in was defaced on Dec 15, with the defacement page at /anka.html mirrored on a public defacement archive and attributed to TurkHackTeam.",
+          "title": "UP government Nivesh Mitra portal defaced, attributed to TurkHackTeam",
+          "url": "https://threxar.4nuxd.one/dark-web-monitoring/defacement-government-portal-niveshmitra-up-nic-in-acbfc79c"
+        }
+      ],
+      "title": "India"
+    }
+  ],
+  "subtitle": "Wednesday, December 16 - CISA gives three days to patch exploited vCenter and ONLYOFFICE flaws, and ransomware claims hit Indian firms.",
+  "title": "Morning Cybersecurity Digest"
+}

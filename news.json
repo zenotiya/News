@@ -1,34 +1,34 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "sections": [
     {
       "items": [
         {
-          "action": "Upgrade Vite to a fixed version, never expose dev servers to untrusted networks, and rotate AI coding-agent, cloud and SSH credentials on any exposed host.",
-          "details": "Lupovis reports a second implant family, first seen Dec 12, that patches Node's HTTP server so a POST to a path ending /_sw_rpc runs as JavaScript inside the dev server. Fixed versions include 6.4.6, 7.3.8, 8.1.7, 8.2.5 and 8.3.7, per the Dec 14 CVE watch.",
-          "image": "https://velog.velcdn.com/images/zizi219/post/380dcf81-c62e-4715-9cfd-7af02320b091/image.png",
+          "action": "Patch vCenter to 9.1.2, 9.0.2.0300 or 8.0 U3m (VMware Cloud Foundation 5.2.5), restrict vCenter management access until patched, and hunt for rogue administrator accounts and SSO misuse.",
+          "details": "Broadcom fixed the flaw on Nov 24 in VMSA-2026-0011 and lists no workaround. It is a separate flaw from the earlier vCenter directory-service bypass CVE-2026-123890, so a November 9.x patch for that bug does not cover this one; vCenter 8.0 U3m does cover both.",
+          "image": "https://www.techcommunity.az/wp-content/uploads/2023/08/vcenterserver7.png",
           "severity": "Critical",
-          "summary": "Exploitation of the Vite dev server flaw CVE-2026-140097, CVSS 9.1 and in CISA KEV with a due date of Dec 14, now delivers an in-memory implant that steals AI coding-agent, cloud and SSH credentials.",
-          "title": "Vite dev server flaw (CVE-2026-140097) now drops a second implant stealing AI coding-agent credentials",
-          "url": "https://timhowland.com/daily/2026-12-14-cve/"
+          "summary": "CISA added CVE-2026-123903, a CVSS 9.8 authentication bypass in the VMware Directory Service of vCenter Server, to its Known Exploited Vulnerabilities catalog on Dec 15 based on evidence of active exploitation, with a federal remediation date of Dec 18.",
+          "title": "VMware vCenter auth bypass CVE-2026-123903 now exploited - CISA deadline Dec 18",
+          "url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/4367536"
         },
         {
-          "action": "Apply the December Windows and .NET updates to all IIS servers, hunt for webshells, and rotate machine keys and secrets that IIS hosts may have exposed.",
-          "details": "NemesIIS is a CVSS 9.8 ASP.NET code-injection flaw fixed Dec 8 and in CISA KEV. IIS2Bleed, CVE-2026-145705, is an HTTP.sys flaw rated 7.5 that can leak web.config secrets; its EPSS rose sharply on Dec 14, although Microsoft still lists it as not exploited. Ransomware crews are also reported using the same entry point.",
-          "image": "https://webhostinggeeks.com/blog/wp-content/uploads/2023/05/Microsoft_IIS-1200x650-optimized.png",
+          "action": "Upgrade self-hosted ONLYOFFICE Workspace on Linux/Mono to 12.9.0, expect users to sign in again after the update, and check the host for unauthorised commands or new accounts.",
+          "details": "The federal remediation deadline is Dec 18, the same 72-hour window as the vCenter flaw. The fix shipped in ONLYOFFICE Workspace 12.9.0.",
+          "image": "https://opensource.uom.gr/storage/2023/06/ONLYOFFICE_logo.png",
           "severity": "Critical",
-          "summary": "Etherscan said on Dec 14 it found exploitation on some of its servers citing NemesIIS (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705), while reporting on Dec 15 says webshells were planted on 81 US government servers through NemesIIS in under 13 hours.",
-          "title": "NemesIIS and IIS2Bleed exploited on Etherscan and US government servers",
-          "url": "https://securecybervm.com/daily-threat-briefing-2026-12-15/"
+          "summary": "CISA also added CVE-2026-142119 on Dec 15: ONLYOFFICE Workspace 12.8 and earlier running on Mono does not validate ViewState integrity on an authentication page, letting an unauthenticated remote attacker execute commands as the ONLYOFFICE service account (CVSS 9.8).",
+          "title": "ONLYOFFICE Workspace ViewState flaw CVE-2026-142119 exploited, in CISA KEV",
+          "url": "https://neononsecurity.com/article/cisa-adds-two-kev-vmware-vcenter-onlyoffice"
         },
         {
-          "action": "Apply Mitel's KB000129466 hardening now, especially on systems reachable from untrusted networks, keep the conferencing component off the internet, and still apply the November patch for the five earlier MiCollab CVEs.",
-          "details": "Advisory MISA-2026-0015 covers MiCollab 10.3 (10.3.0.18) and earlier and MiVoice Business Solution Virtual Instance R2.1.0.9 and earlier. The Dec 10 revision 2.0 widened script support to MiCollab 10.2 SP1 FP2 and 9.8 SP3 FP2. Mitel has published no CVE IDs for these flaws.",
-          "image": "https://townerkc.com/wp-content/uploads/2023/07/A4-MiVB-720x480-1.png",
-          "severity": "Critical",
-          "summary": "Mitel has revised its hardening script for actively exploited flaws in MiCollab and MiVoice Business SVI, with security updates still in development and no fixed version yet.",
-          "title": "Mitel MiCollab actively exploited flaws still have no patch - apply the revised hardening script",
-          "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html"
+          "action": "Update iPhone and iPad to iOS/iPadOS 27.3, Macs to macOS Golden Gate 27.3 or Safari 27.3 on Sequoia and Tahoe, and keep Chrome at 157.0.8103.50 or later.",
+          "details": "Apple fixed CVE-2026-125350 in iOS, iPadOS, macOS Golden Gate, visionOS and Safari 27.3. Apple's advisories do not flag any of the 347 as exploited, and there is no evidence of attacks against Apple users; the confirmed exploitation was against Chrome, which Google patched on Nov 9.",
+          "image": "https://howtohow.org/wp-content/uploads/2023/07/July-2023-Apple-Rapid-Security-Response.png",
+          "severity": "High",
+          "summary": "Apple published 10 security advisories on Dec 14 covering 347 unique vulnerabilities across iOS, iPadOS, macOS, visionOS, tvOS, watchOS, Safari and Xcode, reported Dec 15. One, CVE-2026-125350 in the libxslt XML library, was already exploited against Chrome users.",
+          "title": "Apple patches 347 flaws, including libxslt bug exploited against Chrome",
+          "url": "https://shadowmap.com/threat-intel/apple-347-vulnerabilities-libxslt-chrome/"
         }
       ],
       "title": "Act on Today"
@@ -36,31 +36,31 @@
     {
       "items": [
         {
-          "action": "Treat unexpected Trezor texts and emails as phishing, verify through the official site only, and never enter a recovery seed anywhere online.",
-          "details": "Exposed data includes names, phone numbers, delivery and email addresses and order details. Trezor says its own systems and devices were not compromised and no recovery seeds, PINs or passphrases were involved. Skladon retention has been cut to 24 hours after delivery.",
-          "image": "https://firedout.com/wp-content/uploads/2022/12/1_YaCWl0rGPY0v9nZ8aUEHxg.jpeg",
+          "action": "Treat this as an extortion claim until Fannie Mae confirms it; mortgage partners named in such rosters should watch for targeted phishing using real names and roles.",
+          "details": "The claim is unverified: Fannie Mae has not confirmed an incident, no regulator filing has been published, and trackers logged four other Emperador listings the same morning (Gucci, Prada Group, Loro Piana and Brunello Cucinelli). The claimed roster includes 26 administrator accounts and 1,275 partner and bank domains.",
+          "image": "https://cdn.finder.com.au/finder-us/wp-uploads/2025/03/FannieMaeLogo_Supplied_450x250.png",
           "severity": "High",
-          "summary": "Trezor said on Dec 14 that two more datasets leaked from shipping partner Skladon cover 114,133 customers in total - 10,169 orders from Nov 8 to Dec 4 and 103,964 older orders, mostly from 2021.",
-          "title": "Trezor shipping leak widens to 114,133 customers via partner Skladon",
-          "url": "http://en.cryptonomist.ch/2026/12/14/trezor-data-breach-2/"
+          "summary": "On Dec 15 the Emperador ransomware group listed Fannie Mae on its leak site, claiming two Tableau analytics exports totalling about 2.0 MB, including a user roster of 41,485 rows, and demanding $275,000 in Bitcoin or Monero.",
+          "title": "Emperador claims Fannie Mae Tableau data, demands $275,000 (unverified)",
+          "url": "https://wasteland.me/intel/fannie-mae-emperador-ransomware"
         },
         {
-          "action": "Financial firms should review third-party and platform access, and customers should watch for targeted phishing using stolen account details.",
-          "details": "Athene detected unauthorised activity on Dec 9, took some systems offline and filed an SEC Form 8-K on Dec 14. It says no customer funds are missing. The same Reuters factbox lists AJ Bell on Dec 14, where an unauthorised third party accessed information on a limited number of customer accounts.",
-          "image": "https://insurancenewsnet.com/wp-content/uploads/2023/02/Apollo-Global.jpg",
+          "action": "Treat the claim as unverified, watch for confirmation from Nova Scotia Health, and be wary of phishing referencing patient or clinical details.",
+          "details": "It was part of a second batch of ten Canadian and US organisations posted the same day, after an earlier batch of US healthcare and legal victims. No organisation named has confirmed an incident and nothing has been independently verified; all sizes and data types come from the group.",
+          "image": "https://diamondlaw-ns.ca/wp-content/uploads/sites/15/2026/11/Nova-Scotia-hopsital.jpeg",
           "severity": "High",
-          "summary": "Apollo-owned retirement services provider Athene disclosed on Dec 14 that an intruder likely accessed personal data on a substantial number of people, in a wave of cyberattacks hitting financial firms.",
-          "title": "Athene discloses breach - personal data of a substantial number likely accessed",
-          "url": "https://dfirwire.com/articles/6-3b-binance-heist-anchors-surge-hitting-athene-aj-bell-nab"
+          "summary": "Brain Cipher put Nova Scotia Health on its leak site on Dec 15 claiming 21.7 GB, about 14,016 files, including patient records, clinical notes, financial data, employee records and contracts.",
+          "title": "Brain Cipher claims 21.7 GB from Nova Scotia Health in Dec 15 leak wave",
+          "url": "https://hify.ai/radar/en/brain-cipher-claims-21-7-gb-theft-from-nova-scotia-health"
         },
         {
-          "action": "Expect targeted phishing at the leaked addresses - verify any Yodobashi mail by opening the site or app directly, not through links in the message.",
-          "details": "The company says access ran from Nov 18 to Dec 6 and was detected on Dec 10, when it shut the system down. It says no names, passwords or card details were exposed, it has reported the incident to Japan's Personal Information Protection Commission, and it has paused email newsletters while notifying affected customers.",
-          "image": "https://petapixel.com/assets/uploads/2025/06/500_22_YODOBASHI-CAMERA-SHINJUKU_IMG_0120_SELECT-800x627.jpg",
+          "action": "DeepHealth and eRAD customers should confirm they are on supported eRAD versions, rotate integration credentials, and watch for breach notices and scan-themed phishing.",
+          "details": "In October attackers exploited a vulnerability in older eRAD versions to access one DeepHealth customer's data. In November an incident hit a third-party integration server used for eRAD data exchange. In December an incident in DeepHealth's cloud environment forced isolation and service shutdowns that disrupted some customers and RadNet centres. No patient count has been published.",
+          "image": "https://cdn.prod.website-files.com/69b1216fc5bf238c2de39168/6a6cf171fd9bd0bce89af540_San%20Fran1.webp",
           "severity": "High",
-          "summary": "Yodobashi Camera announced on Dec 14 that unauthorised access to a system it uses to integrate with external services leaked 10,432,119 customer email addresses.",
-          "title": "Yodobashi Camera leaks 10,432,119 customer email addresses",
-          "url": "https://skylancesecurity.com/briefings/global-2026-12-14-yodobashi-email-leak"
+          "summary": "RadNet disclosed in an SEC filing that three cybersecurity incidents since October, at its DeepHealth subsidiary and eRAD software, may have exposed patient data; a Dec 15 update says some DeepHealth services were still interrupted.",
+          "title": "RadNet: three incidents since October, patient data may be exposed",
+          "url": "https://breachnews.com/cyber-attacks/radnet-cybersecurity-incidents-deephealth-erad/"
         }
       ],
       "title": "Breaches & Ransomware"
@@ -68,36 +68,36 @@
     {
       "items": [
         {
-          "action": "Suppliers and customers should treat claims about exposed design or commercial records as unverified until Dynamatic confirms, and watch for a further exchange disclosure before Dec 24.",
-          "details": "Dynamatic told the BSE and NSE the attack hit at 4:30 pm IST on Dec 9, it isolated affected assets, reported the incident to CERT-In, and business continued without disruption. No independent source has verified the leak claim and Orova has published no samples.",
-          "image": "https://www.constructionworld.in/assets/uploads/b587fe2a9348537f9ad3f905aaf3a36b.jpg",
+          "action": "Treat the claim as unverified until Welspun confirms; partners should force password resets where Welspun credentials may have been reused and watch ADFS and FTP portals.",
+          "details": "Hudson Rock intelligence cited in the report points to infostealer infections (Cavalier stealer family), with exposure covering 116 employees, 42 users and 126 third-party entities, and 9,100 exposed passwords of which 791 were classed critical. The claim has not been independently verified.",
+          "image": "https://astox.in/images/clients/welspun.png",
           "severity": "High",
-          "summary": "Bengaluru-based Dynamatic Technologies confirmed a ransomware attack on some IT assets on Dec 9; on Dec 13 ransomware group Orova listed it claiming 1,424.56 GB across 454,830 files with a countdown to Dec 24 - a claim the company has not confirmed.",
-          "title": "Dynamatic Technologies: Orova claims 1,424.56 GB after confirmed ransomware attack",
-          "url": "https://amaravatipatrika.in/article/india-dynamatic-1425-gb-ransomware-leak-claim-orova/"
+          "summary": "On Dec 15 the Scarlettgroup ransomware gang listed Welspun World on its leak site, with a data publication deadline of Dec 22. The organisation has not confirmed the claim.",
+          "title": "Scarlettgroup claims breach of Welspun World (unverified)",
+          "url": "https://qpulse.quasarcybertech.com/news/10763/scarlettgroup-ransomware-gang-claims-breach-of-welspun-world"
         },
         {
-          "action": "Rotate exposed credentials, audit cloud access logs, and wait for the forensic confirmation before assuming the scope is closed.",
-          "details": "In a BSE and NSE filing dated Dec 11, reported Dec 13, Nazara said the incident has been contained, services were not disrupted, and the data that may have been accessed is mainly contact, account and transaction data. Paper Boat reported it to CERT-In, the UK ICO and Ireland's DPC, with Ernst & Young supporting forensics. The filing does not say how many people were affected or whether children's data was involved.",
-          "image": "https://agbrief.com/wp-content/uploads/2017/10/Nazara.png",
+          "action": "Treat the claim as unverified; Brillio employees and clients should watch for identity-fraud and phishing attempts using PAN or Aadhaar details and monitor for an official statement.",
+          "details": "Takahashi is an emerging threat actor and the claim should be treated with caution until independently verified. No attack vector was disclosed and Brillio has not confirmed the claim in the report.",
+          "image": "https://www.freshersvoice.com/wp-content/uploads/2026/02/Brillio-Internship.png",
           "severity": "High",
-          "summary": "Nazara Technologies said a cybersecurity incident at wholly owned subsidiary Paper Boat Apps may have exposed information about some customers and business contacts after a third party used exposed credentials to access some of its cloud systems.",
-          "title": "Nazara's Paper Boat Apps hit by cyber breach via exposed credentials",
-          "url": "https://www.newindianexpress.com/business/2026/Dec/13/nazaras-paper-boat-apps-hit-by-cyber-breach"
+          "summary": "On Dec 15 the Takahashi ransomware group listed Brillio on its leak site, claiming 25,685 employee records, 13,862 PAN records, 13,961 Aadhaar records, 4,496 SSN/ITIN records and 13,979 bank records, with a publication deadline of Jan 4, 2027.",
+          "title": "Takahashi claims Brillio employee, PAN and Aadhaar records (unverified)",
+          "url": "https://qpulse.quasarcybertech.com/news/10721/ransomware-group-takahashi-claims-data-breach-of-brillio"
         },
         {
-          "action": "Indian teams should inventory Vite dev servers and IIS/ASP.NET estates first, patch ahead of routine cycles, and check for credential theft on anything that was exposed.",
-          "details": "The watch notes CISA added Vite to KEV on Dec 11 with a Dec 14 patch-by deadline, and Microsoft issued an out-of-band IIS update on Dec 10 for CVE-2026-105519. It says no India-specific victim set has been disclosed for Vite and no CERT-In advisory was located for it at the time of writing.",
-          "image": "https://cyberkawach.bsidesahmedabad.in/logos/certin-logo.png",
-          "severity": "Critical",
-          "summary": "An India-focused zero-day watch updated Dec 15 lists CVE-2026-140097 (Vite) and the IIS flaws CVE-2026-105519 and CVE-2026-142748 as actively exploited, with Indian product companies, BFSI apps and government portals in the exposed population.",
-          "title": "Zero-day watch for Indian enterprises: Vite and IIS flaws are the urgent exposure",
-          "url": "https://ai2india.com/zero-day/"
+          "action": "Government web teams should check for unauthorised files and web shells on NIC-hosted portals, review write permissions, and confirm no data was accessed before restoring the page.",
+          "details": "The attribution is based on the archive listing and has not been independently verified. No data exfiltration has been reported, though an unauthorised page on the server suggests a file-write weakness that could allow deeper intrusion.",
+          "image": "https://nyasevents.com/wp-content/uploads/2024/09/Vidhansabha-lucknow-1024x410.jpg",
+          "severity": "Medium",
+          "summary": "The Uttar Pradesh government investment portal niveshmitra.up.nic.in was defaced on Dec 15, with the defacement page at /anka.html mirrored on a public defacement archive and attributed to TurkHackTeam.",
+          "title": "UP government Nivesh Mitra portal defaced, attributed to TurkHackTeam",
+          "url": "https://threxar.4nuxd.one/dark-web-monitoring/defacement-government-portal-niveshmitra-up-nic-in-acbfc79c"
         }
       ],
       "title": "India"
     }
   ],
-  "subtitle": "Tuesday, December 15 — Vite and IIS exploitation is stealing credentials, and finance breaches keep stacking up.",
+  "subtitle": "Wednesday, December 16 - CISA gives three days to patch exploited vCenter and ONLYOFFICE flaws, and ransomware claims hit Indian firms.",
   "title": "Morning Cybersecurity Digest"
 }
