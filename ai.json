@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "items": [
     {
-      "name": "Gemini Decision 2",
-      "summary": "Google DeepMind released Gemini Decision 2 on Dec 15, a decision model that scores fixed options across text, image, audio, video and PDF inputs instead of generating text. It is available in Google AI Studio and in public preview for Gemini for business.",
-      "plain": "A fast checking tool that helps businesses sort, route and approve work automatically without a person reading every item.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png"
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-titanium__benchmarks-table.gif",
+      "name": "Gemini Titanium",
+      "plain": "A specialist security model that helps vetted defenders find and fix serious software flaws before attackers use them.",
+      "summary": "Google DeepMind introduced Gemini Titanium on Dec 16, a frontier cybersecurity model for vulnerability discovery, exploitation testing, patching, malware analysis and AI red teaming. Access is limited to approved partners through the new Fairwind Beacon tier, and Google says early testers found over 100 zero-days in 48 hours.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
     },
     {
-      "name": "NVIDIA Nemotron 3.5 Decision",
-      "summary": "NVIDIA released Nemotron 3.5 Decision on Dec 15, its first decision model, as open weights that return a probability for each option rather than text. It is aimed at routing, tool selection and security checks inside AI agents.",
-      "plain": "An open model companies can run themselves to make quick routine decisions inside AI assistants while keeping control of their data.",
-      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents",
-      "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/agentic-ai-tech-blog-nemotron-3-5-decision-600x338-6062924.gif"
+      "image": "https://www.talkandroid.com/wp-content/uploads/2026/12/gemini-live-1-gemini-live-duplex-1-img1.jpg",
+      "name": "Gemini Live 1 and Gemini Live Duplex 1",
+      "plain": "Voice models that let businesses offer assistants that hold natural spoken conversations and react to what customers show them.",
+      "summary": "Google announced Gemini Live 1 and Gemini Live Duplex 1 on Dec 16, real-time audio and video conversation models built for voice agents. Duplex 1 can see, listen and talk at the same time, while Live 1 is the production model rolling out in the Gemini app.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
     },
     {
-      "name": "PixVerse V7",
-      "summary": "PixVerse launched V7 on Dec 15, its flagship video model with up to 60 seconds of continuous video with native audio in beta and output up to 2K. It is live in PixVerse apps and through its API for commercial production.",
-      "plain": "A video tool that lets marketing teams create longer adverts and product clips with sound in one step.",
-      "url": "https://pixverse.ai/en/blog/pixverse-unveils-v7",
-      "image": "https://media.pixverse.ai/asset/blog/pixverse-v7-press-cover.png?x-oss-process=style/cover-webp-large"
+      "image": "https://www.badsignal.ai/_next/image?url=%2Fphotos%2Fphysical-intelligence-pi1-robot-arm-unpacking-groceries.jpg&w=3840&q=75&dpl=dpl_5bGiCh44nxo5WpFn3X2cq91K2Qgh",
+      "name": "Physical Intelligence Pi 1",
+      "plain": "A robot brain that helps machines carry out longer practical jobs, from packing and assembly to household tasks, with less human guidance.",
+      "summary": "Physical Intelligence introduced Pi 1 on Dec 16, a robot foundation model that combines language, images, video and robot movements. The company says it can handle lengthy multi-step tasks and control some robots it was not trained on, with partner access through an API beta.",
+      "url": "https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/"
     },
     {
-      "name": "Sakana Fugu Max v2",
-      "summary": "Sakana AI introduced Fugu Max v2 on Dec 15 alongside the open-source Sakana Code coding agent, where it is the default model. Fugu Max v2 routes each piece of work across open, closed and custom models and is also available through Sakana's API.",
-      "plain": "A coordinator that sends each part of a coding or research job to the best suited AI model, aiming to cut cost without losing quality.",
-      "url": "https://sakana.ai/sakana-code-release/",
-      "image": "https://sakana.ai/assets/home/sakana_ogp.png"
+      "image": "https://storage.ghost.io/c/eb/7d/eb7d4c74-db89-4536-8fac-dd9ab04659f6/content/images/size/w1200/2026/08/cover-334.jpg",
+      "name": "Muse Video 2 and Muse Image 2",
+      "plain": "Creative tools that help marketing and content teams produce and revise adverts, product visuals and short films faster.",
+      "summary": "Meta introduced Muse Video 2 and Muse Image 2 on Dec 16, its most capable models for creating and editing video and images. Video 2 generates clips up to 30 seconds with synchronised audio, and both models are rolling out across Meta apps and the Meta Model API.",
+      "url": "https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/"
     },
     {
-      "name": "Lyria 4",
-      "summary": "Google DeepMind introduced Lyria 4 on Dec 15, a music model that plans a song outline, builds around uploaded recordings and lets users edit single sections or instruments. It is rolling out in Google Flow Music, the Gemini API and Google AI Studio.",
-      "plain": "A music creation tool that helps brands and creators draft and revise songs section by section instead of starting over.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png"
+      "image": "https://img.computing.es/wp-content/uploads/2025/08/18110204/PERPLEXITY-640x360.jpg.webp",
+      "name": "Perplexity Hydra 1 Flash",
+      "plain": "An open research model companies can run themselves to produce cited reports on complex questions while keeping control of the setup.",
+      "summary": "Perplexity released Hydra 1 Flash on Dec 16, an open-weight research model trained for single-agent and multi-agent web research. Teams of agents can split a research job, check sources and report back, and the weights are published under the MIT licence.",
+      "url": "https://huggingface.co/perplexity-ai/hydra-1-flash"
     }
   ]
 }

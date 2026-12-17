@@ -2,40 +2,40 @@
   "date": "2026-12-17",
   "news_count": 9,
   "cve_count": 5,
-  "worst_cvss": 9.8,
+  "worst_cvss": 10.0,
   "priorities": [
     {
-      "id": "CVE-2026-123903",
-      "cvss": 9.8,
-      "summary": "Authentication bypass in the VMware Directory Service in vCenter Server lets an unauthenticated attacker perform privileged directory operations. CISA added it to the Known Exploited Vulnerabilities catalog on Dec 15 with a Dec 18 federal deadline.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
-      "plain": "VMware vCenter: attackers can take over the login directory without a password - patch vCenter now.",
-      "product": "VMware vCenter Server",
-      "versions": "9.1.x before 9.1.2 · 9.0.x before 9.0.2.0300 · 8.0 before 8.0 U3m"
+      "id": "CVE-2026-120017",
+      "cvss": 10.0,
+      "summary": "Missing authentication in the SAML 2.0 Service Provider of SAP NetWeaver AS ABAP and ABAP Platform allows forged login assertions. Onapsis reported exploitation in December, CISA added it to the Known Exploited Vulnerabilities catalog on Dec 16, and SAP Security Note 3849308 is the fix.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
+      "plain": "SAP NetWeaver: attackers can log in as privileged users without a password - apply the SAP fix now.",
+      "product": "SAP NetWeaver AS ABAP and ABAP Platform",
+      "versions": "SAP_BASIS 702 · 731 · 740 · 750-758 · 816 · 920-922"
     },
     {
-      "id": "CVE-2026-142119",
-      "cvss": 9.8,
-      "summary": "ONLYOFFICE Workspace on Mono does not validate ViewState data integrity on an authentication page, allowing unauthenticated remote command execution as the service account. CISA added it to the Known Exploited Vulnerabilities catalog on Dec 15.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
-      "plain": "ONLYOFFICE Workspace: attackers can run commands on the server without logging in - upgrade now.",
-      "product": "ONLYOFFICE Workspace",
-      "versions": "12.8 and earlier on Mono"
+      "id": "CVE-2026-131524",
+      "cvss": 10.0,
+      "summary": "A heap-based buffer overflow in the VPN web server of Cisco Secure Firewall ASA and FTD Software allows unauthenticated remote code execution as root. Cisco disclosed it on Dec 16, confirmed active exploitation, and CISA added it to the Known Exploited Vulnerabilities catalog the same day.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+      "plain": "Cisco Secure Firewall ASA and FTD: attackers can take over the firewall without logging in - upgrade now.",
+      "product": "Cisco Secure Firewall ASA Software / Cisco Secure Firewall Threat Defense Software",
+      "versions": "ASA 9.16.1-9.24.1.x · FTD 7.0.0-10.0.0"
     },
     {
-      "id": "CVE-2026-145393",
-      "cvss": 9.8,
-      "summary": "A validation issue in Apple macOS may allow a remote user to cause unexpected app termination or arbitrary code execution. Apple fixed it in macOS Golden Gate 27.3, Sequoia 15.8.4 and Tahoe 26.7.4 on Dec 14.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145393",
-      "plain": "Apple macOS: a remote attacker could run code on a Mac - install the latest macOS update.",
-      "product": "Apple macOS",
-      "versions": "before 27.3 · before 15.8.4 · before 26.7.4"
+      "id": "CVE-2026-58072",
+      "cvss": 9.9,
+      "summary": "A path traversal flaw in Veeam Service Provider Console allows arbitrary file writes on the management server, which can lead to remote code execution. CISA added it to the Known Exploited Vulnerabilities catalog on Dec 16; Veeam fixed it in build 9.3.0.35057.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
+      "plain": "Veeam Service Provider Console: attackers can plant files and take over the backup management server - upgrade now.",
+      "product": "Veeam Service Provider Console",
+      "versions": "9.0.0.29555 to before 9.3.0.35057"
     }
   ],
   "model": {
-    "name": "Gemini Decision 2",
-    "summary": "Google DeepMind released Gemini Decision 2 on Dec 15, a decision model that scores fixed options across text, image, audio, video and PDF inputs instead of generating text. It is available in Google AI Studio and in public preview for Gemini for business.",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-    "plain": "A fast checking tool that helps businesses sort, route and approve work automatically without a person reading every item."
+    "name": "Gemini Titanium",
+    "summary": "Google DeepMind introduced Gemini Titanium on Dec 16, a frontier cybersecurity model for vulnerability discovery, exploitation testing, patching, malware analysis and AI red teaming. Access is limited to approved partners through the new Fairwind Beacon tier, and Google says early testers found over 100 zero-days in 48 hours.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "plain": "A specialist security model that helps vetted defenders find and fix serious software flaws before attackers use them."
   }
 }
