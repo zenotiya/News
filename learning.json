@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-16",
-  "count": 76,
+  "updated": "2026-12-17",
+  "count": 77,
   "items": [
+    {
+      "date": "2026-12-17",
+      "topic": "Cryptography & post-quantum",
+      "title": "Dropbear ECDSA nonce timing side channel (CVE-2026-146431, CVSS 8.7)",
+      "what": "libtomcrypt scalar multiplication loop started from the nonce's actual limb count, so when the top limb was zero signing returned ~176-200 microseconds early, leaking whether the top bits of the ECDSA nonce were zero - one bit per handshake, enough with lattice/HNP maths to recover the private key; ~1,300-2,000 connections for P-256 on 32-bit (routers/embedded, the Dropbear heartland) vs 1.3-2.0M on 64-bit; fixed in Dropbear 2026.95 + patched libtomcrypt (upgrading Dropbear alone on Debian-family leaves the system libtomcrypt leak), Ed25519/RSA unaffected;",
+      "takeaway": "in recon flag Dropbear banners serving ECDSA host keys (ssh-keyscan -t ecdsa), recommend dropping the ECDSA host key or patching both packages and rotating the key - a recovered host key means silent MITM of every future SSH session"
+    },
     {
       "date": "2026-12-16",
       "topic": "Bug bounty techniques",

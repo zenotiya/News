@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-17",
+  "sections": [
+    {
+      "items": [
+        {
+          "action": "Upgrade ASA/FTD to the fixed releases in Cisco's advisory today and hunt for compromise - patching alone does not remove an attacker already inside.",
+          "details": "CISA added CVE-2026-131524 to its Known Exploited Vulnerabilities catalog on Dec 16 as part of a 22-entry batch, with a Dec 19 federal remediation deadline reported by trackers. Devices with SSL VPN or IKEv2 client services enabled are the exposed set.",
+          "image": "https://media.betanews.com/uploads/2014/09/Cisco-ASA-5500-600x480.jpg",
+          "severity": "Critical",
+          "summary": "Cisco disclosed on Dec 16 a heap overflow in the VPN web server of Secure Firewall ASA and FTD that lets an unauthenticated attacker run code as root; Cisco says exploitation has been active since November.",
+          "title": "Cisco ASA/FTD VPN flaw CVE-2026-131524 exploited, CVSS 10.0, no workaround",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "action": "Apply SAP Security Note 3849308, block /sap/saml2/ from the internet where SAML SSO is not used, and review logons for SAP*, DDIC and other privileged accounts.",
+          "details": "CISA added CVE-2026-120017 to KEV on Dec 16. Onapsis says the requests carried purpose-built user agents, pointing to tooling written for this flaw despite no public exploit.",
+          "image": "https://www.dunelmcareers.com/images/toybox/sap.png",
+          "severity": "Critical",
+          "summary": "Onapsis detected exploitation in the second week of December of the CVSS 10.0 SAML 2.0 signature-verification flaw in SAP NetWeaver AS ABAP, patched in November, with forged responses naming privileged accounts.",
+          "title": "SAP NetWeaver SAML bypass CVE-2026-120017 exploited to log on as SAP* and DDIC",
+          "url": "https://onapsis.com/blog/cve-2026-120017-sap-netweaver-saml-auth-bypass/"
+        },
+        {
+          "action": "Upgrade FortiWeb to 8.0.6, 7.6.10, 7.4.14 or 7.2.13 or later, then audit admin accounts - upgrading does not remove accounts already planted.",
+          "details": "Lava Security saw exploitation from Dec 15, within two hours of putting a honeypot online; one intruder on Dec 16 downloaded a config backup with admin hashes, backend passwords and TLS private keys. CISA added the flaw to KEV on Dec 16.",
+          "image": "https://www.avfirewalls.com.au/images/FortiWeb/FortiWeb-600D.jpg",
+          "severity": "Critical",
+          "summary": "Attackers are exploiting the CVSS 9.8 FortiWeb management GUI path-traversal flaw patched Dec 9 to create backdoor administrator accounts, steal full device configs and reach internal apps.",
+          "title": "FortiWeb auth bypass CVE-2026-142383 exploited to plant rogue admins",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
+        }
+      ],
+      "title": "Act on Today"
+    },
+    {
+      "items": [
+        {
+          "action": "If you run Redis from packages.redis.io, follow Redis support guidance on signing keys and pin versions until the release review closes.",
+          "details": "The intrusion started Dec 13 via a software test-results service; on Dec 14 malicious GitHub Actions workflows ran in public and internal repos and exposed credentials. Redis revoked tokens, disabled Actions across 208 repos and is rotating signing keys; it says no package tampering is confirmed so far.",
+          "image": "https://logos-world.net/wp-content/uploads/2025/04/Redis-Logo-2009-500x281.png",
+          "severity": "High",
+          "summary": "Redis said on Dec 16 that an attacker used compromised GitHub tokens to plant secret-dumping workflows in its repositories and retrieved backup data from 26 entry-level customer databases.",
+          "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+          "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+        },
+        {
+          "action": "Partners should change any reused portal password elsewhere and treat unexpected Trend Micro mail with caution; IIS owners should confirm the Dec 8 .NET updates and rotate machineKey values.",
+          "details": "The company reset all affected passwords, says it has seen no unauthorised logins with the leaked data, and says products, services and contracts were not affected. It had identified over 50,000 potentially affected assets across the group.",
+          "image": "https://cdn.cdon.com/media-dynamic/images/product/cloud/store/OtherSoftare/000/073/245/866/73245866-132624327-11450-xtra.jpg?cache=132677961414996755&impolicy=product&imwidth=1200",
+          "severity": "High",
+          "summary": "Trend Micro confirmed attackers exploiting the Microsoft IIS NemesIIS flaw took partner portal names, company names, emails, usernames and login passwords from one of its IIS servers.",
+          "title": "Trend Micro partner portal data, including passwords, leaked via NemesIIS",
+          "url": "https://securityaffairs.com/205642/cyber-crime/trend-micro-confirms-partner-portal-leak-after-nemesiis-attack.html"
+        },
+        {
+          "action": "Treat named organisations as unverified claims; watch for sample-data drops before treating any listing as a confirmed breach.",
+          "details": "Only one named organisation, Legal Aid NSW, has confirmed a breach of its own - a Dec 14 help-desk impersonation - and has not attributed it to the group. The rest are claims, not confirmed breaches, and mass listings can mix real intrusions with recycled data.",
+          "image": "https://www.bleepstatic.com/images/news/u/1220909/2023/Ransomware/lockbit(2).jpg",
+          "severity": "High",
+          "summary": "Extortion crew 2027 Dataleaks added 24 organisations to its leak site in about ten minutes on Dec 16, each with a roughly 10-day countdown, spanning government, healthcare, payments and consultancies.",
+          "title": "2027 Dataleaks lists 24 claimed victims in one burst (unverified)",
+          "url": "https://hify.ai/radar/en/2027-dataleaks-lists-24-victims-including-maryland-attorney"
+        }
+      ],
+      "title": "Breaches & Ransomware"
+    },
+    {
+      "items": [
+        {
+          "action": "Patch IIS/.NET now, audit w3wp.exe child processes for webshells, rotate machineKey values on exposed servers, and file the six-hour report if exploitation is seen.",
+          "details": "The advisory (CICA-2026-3654) covers the actively exploited IIS/ASP.NET chain. Indian entities that see exploitation must report to CERT-In within six hours under the 2022 directions, and patching alone does not evict webshells or stolen machineKey secrets.",
+          "image": "https://www.medianama.com/wp-content/uploads/2025/07/Gemini_Generated_Image_wtwh05wtwh05wtwh-2048x1117.png",
+          "severity": "Critical",
+          "summary": "CERT-In published a current-activity advisory on Dec 16 on exploitation of Microsoft ASP.NET and IIS vulnerabilities, putting Indian organisations on the clock for the NemesIIS-class flaws.",
+          "title": "CERT-In urges immediate patching of exploited Microsoft IIS flaws",
+          "url": "https://threatometer.com/items/6b22155f0cb3f2197e723244"
+        },
+        {
+          "action": "Useful benchmark for BFSI clients: a top private bank is now putting a fifth of tech spend into security, with vendor and cloud controls named first.",
+          "details": "Extra funds go to vendor management, cloud security, data protection and securing AI systems. The announcement followed the Dec 14 suspension of net banking, apps and UPI after suspicious activity in parts of its cloud infrastructure; services were restored with no customer-data compromise reported.",
+          "image": "https://cdn.prod.website-files.com/670e45912647b821cf77538a/670e45912647b821cf7754c7_kotak_banking-p-3200.png",
+          "severity": "Medium",
+          "summary": "Kotak plans to raise cybersecurity from 10% to 20% of its roughly Rs.3,000 crore technology budget over the next year as AI-powered attacks intensify, its CTO said.",
+          "title": "Kotak Mahindra Bank to double cybersecurity share to 20% of tech budget",
+          "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-bank-to-double-cybersecurity-spending-share-to-20-of-technology-budget/article71816422.ece"
+        },
+        {
+          "action": "No customer action needed; for assessments, it is a clean case of single-cloud dependency turning an availability fault into a national disruption.",
+          "details": "About 280-287 flights were cancelled and 51,264 passengers affected, per the Ministry of Civil Aviation. IndiGo said operations were back to normal by Dec 15-16, with the fault traced to Azure's Host Agent component.",
+          "image": "https://airlineprepschool.com/wp-content/uploads/2026/11/indigo.png",
+          "severity": "Medium",
+          "summary": "Microsoft said it found no evidence the Azure Storage failure that disrupted IndiGo's reservation and check-in systems on Dec 13-14 was a cybersecurity event, and customer data was not at risk of being lost.",
+          "title": "IndiGo disruption was an Azure outage, not a hack, Microsoft says",
+          "url": "https://www.republicworld.com/india/indigo-back-to-normal-after-microsoft-azure-outage-grounds-280-flights-what-caused-the-disruption-2026-12-16-143425"
+        }
+      ],
+      "title": "India"
+    }
+  ],
+  "subtitle": "Thursday, December 17 - Here's what's worth your attention today.",
+  "title": "Morning Cybersecurity Digest"
+}

@@ -1,34 +1,34 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "sections": [
     {
       "items": [
         {
-          "action": "Patch vCenter to 9.1.2, 9.0.2.0300 or 8.0 U3m (VMware Cloud Foundation 5.2.5), restrict vCenter management access until patched, and hunt for rogue administrator accounts and SSO misuse.",
-          "details": "Broadcom fixed the flaw on Nov 24 in VMSA-2026-0011 and lists no workaround. It is a separate flaw from the earlier vCenter directory-service bypass CVE-2026-123890, so a November 9.x patch for that bug does not cover this one; vCenter 8.0 U3m does cover both.",
-          "image": "https://www.techcommunity.az/wp-content/uploads/2023/08/vcenterserver7.png",
+          "action": "Upgrade ASA/FTD to the fixed releases in Cisco's advisory today and hunt for compromise - patching alone does not remove an attacker already inside.",
+          "details": "CISA added CVE-2026-131524 to its Known Exploited Vulnerabilities catalog on Dec 16 as part of a 22-entry batch, with a Dec 19 federal remediation deadline reported by trackers. Devices with SSL VPN or IKEv2 client services enabled are the exposed set.",
+          "image": "https://media.betanews.com/uploads/2014/09/Cisco-ASA-5500-600x480.jpg",
           "severity": "Critical",
-          "summary": "CISA added CVE-2026-123903, a CVSS 9.8 authentication bypass in the VMware Directory Service of vCenter Server, to its Known Exploited Vulnerabilities catalog on Dec 15 based on evidence of active exploitation, with a federal remediation date of Dec 18.",
-          "title": "VMware vCenter auth bypass CVE-2026-123903 now exploited - CISA deadline Dec 18",
-          "url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/4367536"
+          "summary": "Cisco disclosed on Dec 16 a heap overflow in the VPN web server of Secure Firewall ASA and FTD that lets an unauthenticated attacker run code as root; Cisco says exploitation has been active since November.",
+          "title": "Cisco ASA/FTD VPN flaw CVE-2026-131524 exploited, CVSS 10.0, no workaround",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
         },
         {
-          "action": "Upgrade self-hosted ONLYOFFICE Workspace on Linux/Mono to 12.9.0, expect users to sign in again after the update, and check the host for unauthorised commands or new accounts.",
-          "details": "The federal remediation deadline is Dec 18, the same 72-hour window as the vCenter flaw. The fix shipped in ONLYOFFICE Workspace 12.9.0.",
-          "image": "https://opensource.uom.gr/storage/2023/06/ONLYOFFICE_logo.png",
+          "action": "Apply SAP Security Note 3849308, block /sap/saml2/ from the internet where SAML SSO is not used, and review logons for SAP*, DDIC and other privileged accounts.",
+          "details": "CISA added CVE-2026-120017 to KEV on Dec 16. Onapsis says the requests carried purpose-built user agents, pointing to tooling written for this flaw despite no public exploit.",
+          "image": "https://www.dunelmcareers.com/images/toybox/sap.png",
           "severity": "Critical",
-          "summary": "CISA also added CVE-2026-142119 on Dec 15: ONLYOFFICE Workspace 12.8 and earlier running on Mono does not validate ViewState integrity on an authentication page, letting an unauthenticated remote attacker execute commands as the ONLYOFFICE service account (CVSS 9.8).",
-          "title": "ONLYOFFICE Workspace ViewState flaw CVE-2026-142119 exploited, in CISA KEV",
-          "url": "https://neononsecurity.com/article/cisa-adds-two-kev-vmware-vcenter-onlyoffice"
+          "summary": "Onapsis detected exploitation in the second week of December of the CVSS 10.0 SAML 2.0 signature-verification flaw in SAP NetWeaver AS ABAP, patched in November, with forged responses naming privileged accounts.",
+          "title": "SAP NetWeaver SAML bypass CVE-2026-120017 exploited to log on as SAP* and DDIC",
+          "url": "https://onapsis.com/blog/cve-2026-120017-sap-netweaver-saml-auth-bypass/"
         },
         {
-          "action": "Update iPhone and iPad to iOS/iPadOS 27.3, Macs to macOS Golden Gate 27.3 or Safari 27.3 on Sequoia and Tahoe, and keep Chrome at 157.0.8103.50 or later.",
-          "details": "Apple fixed CVE-2026-125350 in iOS, iPadOS, macOS Golden Gate, visionOS and Safari 27.3. Apple's advisories do not flag any of the 347 as exploited, and there is no evidence of attacks against Apple users; the confirmed exploitation was against Chrome, which Google patched on Nov 9.",
-          "image": "https://howtohow.org/wp-content/uploads/2023/07/July-2023-Apple-Rapid-Security-Response.png",
-          "severity": "High",
-          "summary": "Apple published 10 security advisories on Dec 14 covering 347 unique vulnerabilities across iOS, iPadOS, macOS, visionOS, tvOS, watchOS, Safari and Xcode, reported Dec 15. One, CVE-2026-125350 in the libxslt XML library, was already exploited against Chrome users.",
-          "title": "Apple patches 347 flaws, including libxslt bug exploited against Chrome",
-          "url": "https://shadowmap.com/threat-intel/apple-347-vulnerabilities-libxslt-chrome/"
+          "action": "Upgrade FortiWeb to 8.0.6, 7.6.10, 7.4.14 or 7.2.13 or later, then audit admin accounts - upgrading does not remove accounts already planted.",
+          "details": "Lava Security saw exploitation from Dec 15, within two hours of putting a honeypot online; one intruder on Dec 16 downloaded a config backup with admin hashes, backend passwords and TLS private keys. CISA added the flaw to KEV on Dec 16.",
+          "image": "https://www.avfirewalls.com.au/images/FortiWeb/FortiWeb-600D.jpg",
+          "severity": "Critical",
+          "summary": "Attackers are exploiting the CVSS 9.8 FortiWeb management GUI path-traversal flaw patched Dec 9 to create backdoor administrator accounts, steal full device configs and reach internal apps.",
+          "title": "FortiWeb auth bypass CVE-2026-142383 exploited to plant rogue admins",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
         }
       ],
       "title": "Act on Today"
@@ -36,31 +36,31 @@
     {
       "items": [
         {
-          "action": "Treat this as an extortion claim until Fannie Mae confirms it; mortgage partners named in such rosters should watch for targeted phishing using real names and roles.",
-          "details": "The claim is unverified: Fannie Mae has not confirmed an incident, no regulator filing has been published, and trackers logged four other Emperador listings the same morning (Gucci, Prada Group, Loro Piana and Brunello Cucinelli). The claimed roster includes 26 administrator accounts and 1,275 partner and bank domains.",
-          "image": "https://cdn.finder.com.au/finder-us/wp-uploads/2025/03/FannieMaeLogo_Supplied_450x250.png",
+          "action": "If you run Redis from packages.redis.io, follow Redis support guidance on signing keys and pin versions until the release review closes.",
+          "details": "The intrusion started Dec 13 via a software test-results service; on Dec 14 malicious GitHub Actions workflows ran in public and internal repos and exposed credentials. Redis revoked tokens, disabled Actions across 208 repos and is rotating signing keys; it says no package tampering is confirmed so far.",
+          "image": "https://logos-world.net/wp-content/uploads/2025/04/Redis-Logo-2009-500x281.png",
           "severity": "High",
-          "summary": "On Dec 15 the Emperador ransomware group listed Fannie Mae on its leak site, claiming two Tableau analytics exports totalling about 2.0 MB, including a user roster of 41,485 rows, and demanding $275,000 in Bitcoin or Monero.",
-          "title": "Emperador claims Fannie Mae Tableau data, demands $275,000 (unverified)",
-          "url": "https://wasteland.me/intel/fannie-mae-emperador-ransomware"
+          "summary": "Redis said on Dec 16 that an attacker used compromised GitHub tokens to plant secret-dumping workflows in its repositories and retrieved backup data from 26 entry-level customer databases.",
+          "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+          "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
         },
         {
-          "action": "Treat the claim as unverified, watch for confirmation from Nova Scotia Health, and be wary of phishing referencing patient or clinical details.",
-          "details": "It was part of a second batch of ten Canadian and US organisations posted the same day, after an earlier batch of US healthcare and legal victims. No organisation named has confirmed an incident and nothing has been independently verified; all sizes and data types come from the group.",
-          "image": "https://diamondlaw-ns.ca/wp-content/uploads/sites/15/2026/11/Nova-Scotia-hopsital.jpeg",
+          "action": "Partners should change any reused portal password elsewhere and treat unexpected Trend Micro mail with caution; IIS owners should confirm the Dec 8 .NET updates and rotate machineKey values.",
+          "details": "The company reset all affected passwords, says it has seen no unauthorised logins with the leaked data, and says products, services and contracts were not affected. It had identified over 50,000 potentially affected assets across the group.",
+          "image": "https://cdn.cdon.com/media-dynamic/images/product/cloud/store/OtherSoftare/000/073/245/866/73245866-132624327-11450-xtra.jpg?cache=132677961414996755&impolicy=product&imwidth=1200",
           "severity": "High",
-          "summary": "Brain Cipher put Nova Scotia Health on its leak site on Dec 15 claiming 21.7 GB, about 14,016 files, including patient records, clinical notes, financial data, employee records and contracts.",
-          "title": "Brain Cipher claims 21.7 GB from Nova Scotia Health in Dec 15 leak wave",
-          "url": "https://hify.ai/radar/en/brain-cipher-claims-21-7-gb-theft-from-nova-scotia-health"
+          "summary": "Trend Micro confirmed attackers exploiting the Microsoft IIS NemesIIS flaw took partner portal names, company names, emails, usernames and login passwords from one of its IIS servers.",
+          "title": "Trend Micro partner portal data, including passwords, leaked via NemesIIS",
+          "url": "https://securityaffairs.com/205642/cyber-crime/trend-micro-confirms-partner-portal-leak-after-nemesiis-attack.html"
         },
         {
-          "action": "DeepHealth and eRAD customers should confirm they are on supported eRAD versions, rotate integration credentials, and watch for breach notices and scan-themed phishing.",
-          "details": "In October attackers exploited a vulnerability in older eRAD versions to access one DeepHealth customer's data. In November an incident hit a third-party integration server used for eRAD data exchange. In December an incident in DeepHealth's cloud environment forced isolation and service shutdowns that disrupted some customers and RadNet centres. No patient count has been published.",
-          "image": "https://cdn.prod.website-files.com/69b1216fc5bf238c2de39168/6a6cf171fd9bd0bce89af540_San%20Fran1.webp",
+          "action": "Treat named organisations as unverified claims; watch for sample-data drops before treating any listing as a confirmed breach.",
+          "details": "Only one named organisation, Legal Aid NSW, has confirmed a breach of its own - a Dec 14 help-desk impersonation - and has not attributed it to the group. The rest are claims, not confirmed breaches, and mass listings can mix real intrusions with recycled data.",
+          "image": "https://www.bleepstatic.com/images/news/u/1220909/2023/Ransomware/lockbit(2).jpg",
           "severity": "High",
-          "summary": "RadNet disclosed in an SEC filing that three cybersecurity incidents since October, at its DeepHealth subsidiary and eRAD software, may have exposed patient data; a Dec 15 update says some DeepHealth services were still interrupted.",
-          "title": "RadNet: three incidents since October, patient data may be exposed",
-          "url": "https://breachnews.com/cyber-attacks/radnet-cybersecurity-incidents-deephealth-erad/"
+          "summary": "Extortion crew 2027 Dataleaks added 24 organisations to its leak site in about ten minutes on Dec 16, each with a roughly 10-day countdown, spanning government, healthcare, payments and consultancies.",
+          "title": "2027 Dataleaks lists 24 claimed victims in one burst (unverified)",
+          "url": "https://hify.ai/radar/en/2027-dataleaks-lists-24-victims-including-maryland-attorney"
         }
       ],
       "title": "Breaches & Ransomware"
@@ -68,36 +68,36 @@
     {
       "items": [
         {
-          "action": "Treat the claim as unverified until Welspun confirms; partners should force password resets where Welspun credentials may have been reused and watch ADFS and FTP portals.",
-          "details": "Hudson Rock intelligence cited in the report points to infostealer infections (Cavalier stealer family), with exposure covering 116 employees, 42 users and 126 third-party entities, and 9,100 exposed passwords of which 791 were classed critical. The claim has not been independently verified.",
-          "image": "https://astox.in/images/clients/welspun.png",
-          "severity": "High",
-          "summary": "On Dec 15 the Scarlettgroup ransomware gang listed Welspun World on its leak site, with a data publication deadline of Dec 22. The organisation has not confirmed the claim.",
-          "title": "Scarlettgroup claims breach of Welspun World (unverified)",
-          "url": "https://qpulse.quasarcybertech.com/news/10763/scarlettgroup-ransomware-gang-claims-breach-of-welspun-world"
+          "action": "Patch IIS/.NET now, audit w3wp.exe child processes for webshells, rotate machineKey values on exposed servers, and file the six-hour report if exploitation is seen.",
+          "details": "The advisory (CICA-2026-3654) covers the actively exploited IIS/ASP.NET chain. Indian entities that see exploitation must report to CERT-In within six hours under the 2022 directions, and patching alone does not evict webshells or stolen machineKey secrets.",
+          "image": "https://www.medianama.com/wp-content/uploads/2025/07/Gemini_Generated_Image_wtwh05wtwh05wtwh-2048x1117.png",
+          "severity": "Critical",
+          "summary": "CERT-In published a current-activity advisory on Dec 16 on exploitation of Microsoft ASP.NET and IIS vulnerabilities, putting Indian organisations on the clock for the NemesIIS-class flaws.",
+          "title": "CERT-In urges immediate patching of exploited Microsoft IIS flaws",
+          "url": "https://threatometer.com/items/6b22155f0cb3f2197e723244"
         },
         {
-          "action": "Treat the claim as unverified; Brillio employees and clients should watch for identity-fraud and phishing attempts using PAN or Aadhaar details and monitor for an official statement.",
-          "details": "Takahashi is an emerging threat actor and the claim should be treated with caution until independently verified. No attack vector was disclosed and Brillio has not confirmed the claim in the report.",
-          "image": "https://www.freshersvoice.com/wp-content/uploads/2026/02/Brillio-Internship.png",
-          "severity": "High",
-          "summary": "On Dec 15 the Takahashi ransomware group listed Brillio on its leak site, claiming 25,685 employee records, 13,862 PAN records, 13,961 Aadhaar records, 4,496 SSN/ITIN records and 13,979 bank records, with a publication deadline of Jan 4, 2027.",
-          "title": "Takahashi claims Brillio employee, PAN and Aadhaar records (unverified)",
-          "url": "https://qpulse.quasarcybertech.com/news/10721/ransomware-group-takahashi-claims-data-breach-of-brillio"
-        },
-        {
-          "action": "Government web teams should check for unauthorised files and web shells on NIC-hosted portals, review write permissions, and confirm no data was accessed before restoring the page.",
-          "details": "The attribution is based on the archive listing and has not been independently verified. No data exfiltration has been reported, though an unauthorised page on the server suggests a file-write weakness that could allow deeper intrusion.",
-          "image": "https://nyasevents.com/wp-content/uploads/2024/09/Vidhansabha-lucknow-1024x410.jpg",
+          "action": "Useful benchmark for BFSI clients: a top private bank is now putting a fifth of tech spend into security, with vendor and cloud controls named first.",
+          "details": "Extra funds go to vendor management, cloud security, data protection and securing AI systems. The announcement followed the Dec 14 suspension of net banking, apps and UPI after suspicious activity in parts of its cloud infrastructure; services were restored with no customer-data compromise reported.",
+          "image": "https://cdn.prod.website-files.com/670e45912647b821cf77538a/670e45912647b821cf7754c7_kotak_banking-p-3200.png",
           "severity": "Medium",
-          "summary": "The Uttar Pradesh government investment portal niveshmitra.up.nic.in was defaced on Dec 15, with the defacement page at /anka.html mirrored on a public defacement archive and attributed to TurkHackTeam.",
-          "title": "UP government Nivesh Mitra portal defaced, attributed to TurkHackTeam",
-          "url": "https://threxar.4nuxd.one/dark-web-monitoring/defacement-government-portal-niveshmitra-up-nic-in-acbfc79c"
+          "summary": "Kotak plans to raise cybersecurity from 10% to 20% of its roughly Rs.3,000 crore technology budget over the next year as AI-powered attacks intensify, its CTO said.",
+          "title": "Kotak Mahindra Bank to double cybersecurity share to 20% of tech budget",
+          "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-bank-to-double-cybersecurity-spending-share-to-20-of-technology-budget/article71816422.ece"
+        },
+        {
+          "action": "No customer action needed; for assessments, it is a clean case of single-cloud dependency turning an availability fault into a national disruption.",
+          "details": "About 280-287 flights were cancelled and 51,264 passengers affected, per the Ministry of Civil Aviation. IndiGo said operations were back to normal by Dec 15-16, with the fault traced to Azure's Host Agent component.",
+          "image": "https://airlineprepschool.com/wp-content/uploads/2026/11/indigo.png",
+          "severity": "Medium",
+          "summary": "Microsoft said it found no evidence the Azure Storage failure that disrupted IndiGo's reservation and check-in systems on Dec 13-14 was a cybersecurity event, and customer data was not at risk of being lost.",
+          "title": "IndiGo disruption was an Azure outage, not a hack, Microsoft says",
+          "url": "https://www.republicworld.com/india/indigo-back-to-normal-after-microsoft-azure-outage-grounds-280-flights-what-caused-the-disruption-2026-12-16-143425"
         }
       ],
       "title": "India"
     }
   ],
-  "subtitle": "Wednesday, December 16 - CISA gives three days to patch exploited vCenter and ONLYOFFICE flaws, and ransomware claims hit Indian firms.",
+  "subtitle": "Thursday, December 17 - Here's what's worth your attention today.",
   "title": "Morning Cybersecurity Digest"
 }
