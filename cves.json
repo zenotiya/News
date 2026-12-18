@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "items": [
     {
       "cvss": 10.0,
-      "id": "CVE-2026-120017",
-      "plain": "SAP NetWeaver: attackers can log in as privileged users without a password - apply the SAP fix now.",
-      "product": "SAP NetWeaver AS ABAP and ABAP Platform",
+      "id": "CVE-2026-131524",
+      "plain": "Cisco ASA and FTD firewalls: an attacker with no login can take full control of the firewall. Upgrade to a fixed release now.",
+      "product": "Cisco Secure Firewall ASA Software / Cisco Secure Firewall Threat Defense (FTD) Software",
       "severity": "Critical",
-      "summary": "Missing authentication in the SAML 2.0 Service Provider of SAP NetWeaver AS ABAP and ABAP Platform allows forged login assertions. Onapsis reported exploitation in December, CISA added it to the Known Exploited Vulnerabilities catalog on Dec 16, and SAP Security Note 3849308 is the fix.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
-      "versions": "SAP_BASIS 702 · 731 · 740 · 750-758 · 816 · 920-922"
+      "summary": "A heap-based buffer overflow in the VPN web server of Cisco Secure Firewall ASA and FTD software lets an unauthenticated remote attacker execute code as root where SSL VPN or IKEv2 remote access is enabled. Cisco disclosed it on 16 December, confirmed active exploitation, and there is no workaround.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+      "versions": "ASA 9.16–9.24 · FTD 7.0–10.0"
     },
     {
       "cvss": 10.0,
-      "id": "CVE-2026-131524",
-      "plain": "Cisco Secure Firewall ASA and FTD: attackers can take over the firewall without logging in - upgrade now.",
-      "product": "Cisco Secure Firewall ASA Software / Cisco Secure Firewall Threat Defense Software",
+      "id": "CVE-2026-150577",
+      "plain": "Apache Traffic Server: an attacker can sneak extra requests past the server to reach protected content. Upgrade to the fixed release.",
+      "product": "Apache Traffic Server",
       "severity": "Critical",
-      "summary": "A heap-based buffer overflow in the VPN web server of Cisco Secure Firewall ASA and FTD Software allows unauthenticated remote code execution as root. Cisco disclosed it on Dec 16, confirmed active exploitation, and CISA added it to the Known Exploited Vulnerabilities catalog the same day.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
-      "versions": "ASA 9.16.1-9.24.1.x · FTD 7.0.0-10.0.0"
+      "summary": "Apache Traffic Server treats a request with two Transfer-Encoding: chunked header lines as bodyless, so the body is parsed as further requests on the same connection, enabling request smuggling. It affects 9.2.15 through 9.2.16, 10.1.4 through 10.1.5 and 10.2.0 through 10.2.1; upgrade to 9.2.17 or 10.2.2.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150577",
+      "versions": "9.2.15–9.2.16 · 10.1.4–10.1.5 · 10.2.0–10.2.1"
     },
     {
       "cvss": 9.9,
-      "id": "CVE-2026-58072",
-      "plain": "Veeam Service Provider Console: attackers can plant files and take over the backup management server - upgrade now.",
-      "product": "Veeam Service Provider Console",
+      "id": "CVE-2026-145683",
+      "plain": "PgBouncer: a user with one database login can read or change another user's database. Upgrade and restart the pooler.",
+      "product": "PgBouncer",
       "severity": "Critical",
-      "summary": "A path traversal flaw in Veeam Service Provider Console allows arbitrary file writes on the management server, which can lead to remote code execution. CISA added it to the Known Exploited Vulnerabilities catalog on Dec 16; Veeam fixed it in build 9.3.0.35057.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
-      "versions": "9.0.0.29555 to before 9.3.0.35057"
+      "summary": "In transaction and statement pooling mode, PgBouncer before 1.26.2 can release a server connection back to the pool while its client is still forwarding a packet, letting an authenticated client execute SQL as another user in another database. Upgrade to PgBouncer 1.26.2 and restart.",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-145683",
+      "versions": "Before 1.26.2"
     },
     {
       "cvss": 9.8,
-      "id": "CVE-2026-142383",
-      "plain": "Fortinet FortiWeb: attackers can gain full admin control without logging in - upgrade FortiWeb now.",
-      "product": "Fortinet FortiWeb",
+      "id": "CVE-2026-151754",
+      "plain": "Barracuda Email Security Gateway: an attacker with no login can run commands on the mail appliance. Patch it and check for compromise.",
+      "product": "Barracuda Email Security Gateway (ESG)",
       "severity": "Critical",
-      "summary": "A path traversal flaw in the Fortinet FortiWeb management GUI allows a remote unauthenticated attacker to bypass authentication and act as an administrator. CISA added it to the Known Exploited Vulnerabilities catalog on Dec 16, and Fortinet fixed it in 8.0.6, 7.6.10, 7.4.14 and 7.2.13.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
-      "versions": "8.0.2-8.0.5 · 7.6.5-7.6.9 · 7.4.10-7.4.13 · 7.2.12"
+      "summary": "Improper neutralisation of special elements in a mail-log web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 lets unauthenticated remote attackers run operating-system commands with the web service's privileges. Barracuda reports exploitation on a limited number of appliances; apply patch BNSF-40690 or upgrade to 9.4.0.033.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+      "versions": "Before 9.4.0.033"
     },
     {
-      "cvss": 9.8,
-      "id": "CVE-2026-127507",
-      "plain": "Oracle Database Server: attackers can take over part of the database without logging in - apply the December patch now.",
-      "product": "Oracle Database Server",
+      "cvss": 9.5,
+      "id": "CVE-2026-133146",
+      "plain": "PingAM: an outsider can sign up and gain higher access than intended on default setups. Harden registration and follow Ping's advisory.",
+      "product": "Ping Identity PingAM",
       "severity": "Critical",
-      "summary": "A flaw in the XML Database component of Oracle Database Server allows an unauthenticated network attacker to take over XML Database, with a public proof of concept reported. Oracle fixed it in the December 2026 Critical Security Patch Update released Dec 15.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127507",
-      "versions": "19.3-19.32 · 21.3-21.24 · 23.4.0-23.26.3"
+      "summary": "An improper validation flaw in default, unhardened self-hosted PingAM deployments with self-service registration exposed in the top-level realm allows privilege escalation. Ping Identity published the record on 17 December, CISA added it to its Known Exploited Vulnerabilities catalog the same day, and the public record lists no fixed version.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+      "versions": "7.0.0–7.5.3 · 8.0.0–8.0.2 · 8.1.0–8.1.1"
     }
   ]
 }

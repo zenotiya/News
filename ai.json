@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "items": [
     {
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-titanium__benchmarks-table.gif",
+      "image": "https://trustloud.com/wp-content/uploads/2026/12/200-mistral-5-featured.png",
+      "name": "Mistral 5 Flash and Nano",
+      "plain": "Open AI models a business can run on its own hardware for document work, coding help and security checks, without sending sensitive data to an outside provider.",
+      "summary": "Mistral AI released public previews of Mistral 5 Flash and Mistral 5 Nano on 17 December, open-weight models jointly pretrained with NVIDIA that take text and image input. Flash is the strongest open-weight model built outside China on Artificial Analysis testing, and Nano runs on a single data-centre GPU.",
+      "url": "https://trustloud.com/mistral-5/"
+    },
+    {
+      "image": "https://www.thedailystar.net/sites/default/files/styles/big_1/public/2026-12/maik-winnecke-4FRMjNf0qYw-unsplash.jpg.avif",
       "name": "Gemini Titanium",
-      "plain": "A specialist security model that helps vetted defenders find and fix serious software flaws before attackers use them.",
-      "summary": "Google DeepMind introduced Gemini Titanium on Dec 16, a frontier cybersecurity model for vulnerability discovery, exploitation testing, patching, malware analysis and AI red teaming. Access is limited to approved partners through the new Fairwind Beacon tier, and Google says early testers found over 100 zero-days in 48 hours.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+      "plain": "A specialist AI for security teams that finds and helps fix weaknesses in software before attackers use them, available only to vetted defenders.",
+      "summary": "Google DeepMind announced Gemini Titanium on 16 December, a frontier model built only for cybersecurity work such as finding flaws, testing them and writing patches. Access is restricted to vetted partners through the Fairwind Beacon tier, with no mainstream Gemini launch planned.",
+      "url": "https://www.thedailystar.net/news/technology/news/google-launches-titanium-its-first-dedicated-cyber-model-only-vetted-defenders-4363376"
     },
     {
-      "image": "https://www.talkandroid.com/wp-content/uploads/2026/12/gemini-live-1-gemini-live-duplex-1-img1.jpg",
-      "name": "Gemini Live 1 and Gemini Live Duplex 1",
-      "plain": "Voice models that let businesses offer assistants that hold natural spoken conversations and react to what customers show them.",
-      "summary": "Google announced Gemini Live 1 and Gemini Live Duplex 1 on Dec 16, real-time audio and video conversation models built for voice agents. Duplex 1 can see, listen and talk at the same time, while Live 1 is the production model rolling out in the Gemini app.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Live-1-cover.webp?w=1600",
+      "name": "Gemini Live Duplex 1 and Gemini Live 1",
+      "plain": "Voice AI that holds a natural spoken conversation while watching a screen or camera, useful for customer support and hands-free assistance.",
+      "summary": "Google released Gemini Live Duplex 1, its first full-duplex model that can see, listen and talk at the same time, alongside Gemini Live 1 for production voice agents in more than 70 languages. Both are available through Google AI Studio and the Live Interactions API.",
+      "url": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/"
     },
     {
-      "image": "https://www.badsignal.ai/_next/image?url=%2Fphotos%2Fphysical-intelligence-pi1-robot-arm-unpacking-groceries.jpg&w=3840&q=75&dpl=dpl_5bGiCh44nxo5WpFn3X2cq91K2Qgh",
-      "name": "Physical Intelligence Pi 1",
-      "plain": "A robot brain that helps machines carry out longer practical jobs, from packing and assembly to household tasks, with less human guidance.",
-      "summary": "Physical Intelligence introduced Pi 1 on Dec 16, a robot foundation model that combines language, images, video and robot movements. The company says it can handle lengthy multi-step tasks and control some robots it was not trained on, with partner access through an API beta.",
-      "url": "https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/"
-    },
-    {
-      "image": "https://storage.ghost.io/c/eb/7d/eb7d4c74-db89-4536-8fac-dd9ab04659f6/content/images/size/w1200/2026/08/cover-334.jpg",
+      "image": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Image2_Social-Share.png?w=1200",
       "name": "Muse Video 2 and Muse Image 2",
-      "plain": "Creative tools that help marketing and content teams produce and revise adverts, product visuals and short films faster.",
-      "summary": "Meta introduced Muse Video 2 and Muse Image 2 on Dec 16, its most capable models for creating and editing video and images. Video 2 generates clips up to 30 seconds with synchronised audio, and both models are rolling out across Meta apps and the Meta Model API.",
-      "url": "https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/"
+      "plain": "AI tools that turn a written idea into marketing images and short videos, helping small businesses produce campaign content without a production team.",
+      "summary": "Meta introduced Muse Video 2 and Muse Image 2 on 16 December, its most capable models for creating and editing video and images, with clips up to 30 seconds and synchronised audio. They are rolling out across Muse, Meta AI, Instagram, Edits, WhatsApp and Messenger, and to developers through the Meta Model API.",
+      "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/amp/"
     },
     {
-      "image": "https://img.computing.es/wp-content/uploads/2025/08/18110204/PERPLEXITY-640x360.jpg.webp",
+      "image": "https://gpujournal.ai/assets/img/hydra-1-flash-dec-16.png",
       "name": "Perplexity Hydra 1 Flash",
-      "plain": "An open research model companies can run themselves to produce cited reports on complex questions while keeping control of the setup.",
-      "summary": "Perplexity released Hydra 1 Flash on Dec 16, an open-weight research model trained for single-agent and multi-agent web research. Teams of agents can split a research job, check sources and report back, and the weights are published under the MIT licence.",
-      "url": "https://huggingface.co/perplexity-ai/hydra-1-flash"
+      "plain": "An AI research assistant that gathers and cross-checks information from the web and shows its sources, useful for due diligence and market research.",
+      "summary": "Perplexity released Hydra 1 Flash on 16 December, its first open-weight model, trained so copies of the model work as a team splitting live-web research, checking each other's sources and reporting back with citations. The weights are published under the MIT licence.",
+      "url": "https://gpujournal.ai/story/perplexity-hydra-1-flash-open-weights-dec-16"
     }
   ]
 }

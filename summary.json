@@ -5,37 +5,37 @@
   "worst_cvss": 10.0,
   "priorities": [
     {
-      "id": "CVE-2026-120017",
-      "cvss": 10.0,
-      "summary": "Missing authentication in the SAML 2.0 Service Provider of SAP NetWeaver AS ABAP and ABAP Platform allows forged login assertions. Onapsis reported exploitation in December, CISA added it to the Known Exploited Vulnerabilities catalog on Dec 16, and SAP Security Note 3849308 is the fix.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
-      "plain": "SAP NetWeaver: attackers can log in as privileged users without a password - apply the SAP fix now.",
-      "product": "SAP NetWeaver AS ABAP and ABAP Platform",
-      "versions": "SAP_BASIS 702 · 731 · 740 · 750-758 · 816 · 920-922"
-    },
-    {
       "id": "CVE-2026-131524",
       "cvss": 10.0,
-      "summary": "A heap-based buffer overflow in the VPN web server of Cisco Secure Firewall ASA and FTD Software allows unauthenticated remote code execution as root. Cisco disclosed it on Dec 16, confirmed active exploitation, and CISA added it to the Known Exploited Vulnerabilities catalog the same day.",
+      "summary": "A heap-based buffer overflow in the VPN web server of Cisco Secure Firewall ASA and FTD software lets an unauthenticated remote attacker execute code as root where SSL VPN or IKEv2 remote access is enabled. Cisco disclosed it on 16 December, confirmed active exploitation, and there is no workaround.",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
-      "plain": "Cisco Secure Firewall ASA and FTD: attackers can take over the firewall without logging in - upgrade now.",
-      "product": "Cisco Secure Firewall ASA Software / Cisco Secure Firewall Threat Defense Software",
-      "versions": "ASA 9.16.1-9.24.1.x · FTD 7.0.0-10.0.0"
+      "plain": "Cisco ASA and FTD firewalls: an attacker with no login can take full control of the firewall. Upgrade to a fixed release now.",
+      "product": "Cisco Secure Firewall ASA Software / Cisco Secure Firewall Threat Defense (FTD) Software",
+      "versions": "ASA 9.16–9.24 · FTD 7.0–10.0"
     },
     {
-      "id": "CVE-2026-58072",
+      "id": "CVE-2026-150577",
+      "cvss": 10.0,
+      "summary": "Apache Traffic Server treats a request with two Transfer-Encoding: chunked header lines as bodyless, so the body is parsed as further requests on the same connection, enabling request smuggling. It affects 9.2.15 through 9.2.16, 10.1.4 through 10.1.5 and 10.2.0 through 10.2.1; upgrade to 9.2.17 or 10.2.2.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150577",
+      "plain": "Apache Traffic Server: an attacker can sneak extra requests past the server to reach protected content. Upgrade to the fixed release.",
+      "product": "Apache Traffic Server",
+      "versions": "9.2.15–9.2.16 · 10.1.4–10.1.5 · 10.2.0–10.2.1"
+    },
+    {
+      "id": "CVE-2026-145683",
       "cvss": 9.9,
-      "summary": "A path traversal flaw in Veeam Service Provider Console allows arbitrary file writes on the management server, which can lead to remote code execution. CISA added it to the Known Exploited Vulnerabilities catalog on Dec 16; Veeam fixed it in build 9.3.0.35057.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
-      "plain": "Veeam Service Provider Console: attackers can plant files and take over the backup management server - upgrade now.",
-      "product": "Veeam Service Provider Console",
-      "versions": "9.0.0.29555 to before 9.3.0.35057"
+      "summary": "In transaction and statement pooling mode, PgBouncer before 1.26.2 can release a server connection back to the pool while its client is still forwarding a packet, letting an authenticated client execute SQL as another user in another database. Upgrade to PgBouncer 1.26.2 and restart.",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-145683",
+      "plain": "PgBouncer: a user with one database login can read or change another user's database. Upgrade and restart the pooler.",
+      "product": "PgBouncer",
+      "versions": "Before 1.26.2"
     }
   ],
   "model": {
-    "name": "Gemini Titanium",
-    "summary": "Google DeepMind introduced Gemini Titanium on Dec 16, a frontier cybersecurity model for vulnerability discovery, exploitation testing, patching, malware analysis and AI red teaming. Access is limited to approved partners through the new Fairwind Beacon tier, and Google says early testers found over 100 zero-days in 48 hours.",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-    "plain": "A specialist security model that helps vetted defenders find and fix serious software flaws before attackers use them."
+    "name": "Mistral 5 Flash and Nano",
+    "summary": "Mistral AI released public previews of Mistral 5 Flash and Mistral 5 Nano on 17 December, open-weight models jointly pretrained with NVIDIA that take text and image input. Flash is the strongest open-weight model built outside China on Artificial Analysis testing, and Nano runs on a single data-centre GPU.",
+    "url": "https://trustloud.com/mistral-5/",
+    "plain": "Open AI models a business can run on its own hardware for document work, coding help and security checks, without sending sensitive data to an outside provider."
   }
 }
