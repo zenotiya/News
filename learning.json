@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-17",
-  "count": 77,
+  "updated": "2026-12-18",
+  "count": 78,
   "items": [
+    {
+      "date": "2026-12-18",
+      "topic": "Network security & pivoting",
+      "title": "RPKI Route Origin Validation (ROV) and BGP hijack defence",
+      "what": "a Route Origin Authorization (ROA) is a signed statement of which ASN may originate a prefix and up to what maxLength, routers doing ROV drop RPKI-invalid announcements, but ROV does not stop a valid-origin path forgery or a more-specific hijack inside an over-broad maxLength;",
+      "takeaway": "in recon check client prefixes for missing ROAs, stale origin ASNs and maxLength set wider than actually announced, and monitor BGP for unexpected origins - a missing ROA is a finding, an over-broad one is a hijack invitation"
+    },
     {
       "date": "2026-12-17",
       "topic": "Cryptography & post-quantum",

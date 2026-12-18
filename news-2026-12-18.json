@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-18",
+  "title": "Morning Cybersecurity Digest",
+  "subtitle": "Friday, December 18 - Here's what's worth your attention today.",
+  "sections": [
+    {
+      "title": "Act on Today",
+      "items": [
+        {
+          "title": "Barracuda ESG flaw CVE-2026-151754 exploited to gain root and wipe logs",
+          "severity": "Critical",
+          "summary": "CISA added the unauthenticated Barracuda Email Security Gateway command-injection flaw (CVSS 9.2) to KEV on Dec 17, after Barracuda confirmed exploitation on a limited number of appliances to gain root, plant persistent files and delete log entries.",
+          "details": "All ESG firmware before 9.4.0.033 is affected. The November ESG patches do not fix this flaw. Federal deadline is Dec 20.",
+          "action": "Confirm patch BNSF-40690 on 9.2.x-9.4.x, upgrade 9.1.x and earlier to 9.4.0.033, and hunt for persistence - patching does not remove files an attacker already planted.",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEje9dG3vBGZAxqVueqx_a6oZ76LViPwb8Qg7CsqpG8TGLTKqAXSeaV3AV9FOPnkFErBW_bnZhyqidHQfrxl11XaWCmBO1a_f1B0CyQ0CVi_tcOvkKMvN-J4Hvh5TuBYl2G28jJ_2ud4LDWuhYFMwcTEchWah0tID9kPrLNVAuWEBvBI5RgNDQutrqtfq4E/s1600/Barracuda.jpg"
+        },
+        {
+          "title": "PingAM flaw CVE-2026-133146 exploited for elevated access via reserved username",
+          "severity": "Critical",
+          "summary": "CISA added Ping Identity PingAM CVE-2026-133146 (CVSS 9.5) to KEV on Dec 17. In unhardened self-hosted deployments exposing self-service registration in the top-level realm, an unauthenticated attacker can register a username colliding with a reserved identity and gain temporary elevated access.",
+          "details": "Affected ranges run from 7.0.0 through 8.1.1 in the CVE record. Federal deadline is Dec 20, with forensic triage required.",
+          "action": "Disable top-level-realm self-service registration until Ping's SECADV202609 guidance is applied, and review recently self-registered accounts.",
+          "url": "https://securityaffairs.com/205827/hacking/u-s-cisa-adds-barracuda-drupal-and-ping-identity-pingam-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+          "image": "https://d7umqicpi7263.cloudfront.net/img/product/7b689861-5721-4327-96e7-7872588c40fa.png"
+        },
+        {
+          "title": "Drupal core JSON:API flaw CVE-2026-154269 exploited to read restricted data",
+          "severity": "High",
+          "summary": "Drupal says CVE-2026-154269, a missing-authorization flaw in the core JSON:API module, is being exploited in the wild; CISA added it to KEV on Dec 17 with a Dec 20 federal deadline.",
+          "details": "Sites without the JSON:API module are not vulnerable. Fixed releases are 12.0.1, 11.5.1, 11.4.15 and the exceptional 10.6.24 for end-of-life Drupal 10.",
+          "action": "Update Drupal core to the fixed release for your branch, or uninstall JSON:API until you can.",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+          "image": "https://securityaffairs.com/wp-content/uploads/2020/07/CISA.jpeg"
+        }
+      ]
+    },
+    {
+      "title": "Breaches & Ransomware",
+      "items": [
+        {
+          "title": "Ardian confirms major cyber incident; WhiteArmor claims 581 GB, $10 million demand",
+          "severity": "Critical",
+          "summary": "French investment manager Ardian confirmed on Dec 17 it is responding to a major cybersecurity incident on some internal systems and took its Trustview investor platform offline, a day after WhiteArmor claimed 581 GB of Dynamics 365 CRM data.",
+          "details": "WhiteArmor claims 135,934 investor contacts, 232,518 emails and KYC records, demanding $10 million in cryptocurrency with a Jan 5, 2027 deadline. Ardian has not confirmed data theft, and Reuters could not authenticate the sample.",
+          "action": "Treat investor-contact data as potentially circulating and watch for fraudulent messages impersonating Ardian.",
+          "url": "https://www.channelnewsasia.com/business/french-investment-manager-ardian-hit-major-cybersecurity-incident-6723546",
+          "image": "https://dam.mediacorp.sg/image/upload/s--2Y1Nz9tD--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-17T234107Z_1_LYNXNPEMBG2EV_RTROPTP_3_CZECH-CYBERSECURITY.JPG?itok=V1Fi6XLX"
+        },
+        {
+          "title": "Emperador lists Blackstone, Bain Capital and eToro in one burst (unverified)",
+          "severity": "High",
+          "summary": "On Dec 17 the Emperador extortion group listed Blackstone, Bain Capital and eToro within minutes of each other, demanding $400,000-$450,000 each; none of the three has confirmed an incident.",
+          "details": "The Bain Capital listing claims CRM contacts with names, titles, birth dates and phone numbers; the Blackstone listing claims 1,156 gated document-library submissions and itself says there is no personal PII. Claims are unverified.",
+          "url": "https://www.hallattorneys.com/investigations/blackstone",
+          "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/icEroJ6SMAlA/v1/1200x-1.jpg"
+        },
+        {
+          "title": "N0n names 23 organisations including Amazon, Ford and Shopify (unverified)",
+          "severity": "High",
+          "summary": "Extortion group N0n named 23 organisations on Dec 17 - including Amazon, CVS Health, Ford, Shopify, Harman and Kinsa - with a Dec 22 publication deadline; none has confirmed a breach.",
+          "details": "Several claims describe older advertising audience files rather than account systems, but the Kinsa claim (temperature, symptom and viral-test records) and Harman claim (GPS tracks and voice recordings) would be sensitive if genuine.",
+          "url": "https://www.privacyaffairs.com/n0n-amazon-cvs-ford-shopify-data-breach-claims/",
+          "image": "https://www.privacyaffairs.com/wp-content/uploads/2026/12/phones-adtech-c1.webp"
+        }
+      ]
+    },
+    {
+      "title": "India",
+      "items": [
+        {
+          "title": "MedusaLocker lists GSTN on leak site (unverified, no proof shown)",
+          "severity": "High",
+          "summary": "MedusaLocker added GSTN, the Goods and Services Tax Network, to its leak site on Dec 17, saying data is being prepared for publication; GSTN has not confirmed any incident.",
+          "details": "The listing names no data type, volume, samples or deadline. Treat it as an unverified threat-actor claim, not a confirmed breach of India's GST platform.",
+          "action": "Monitor GSTN advisories and watch for GST-themed phishing trading on the claim.",
+          "url": "https://hify.ai/radar/en/medusalocker-lists-gstn-it-backbone-of-india-s-gst-system",
+          "image": "https://hify.ai/radar/img/medusalocker-lists-gstn-it-backbone-of-india-s-gst-system.og.jpg?v=1797550227817"
+        },
+        {
+          "title": "CERT-In completes Cyber NidhiNetra-2026 drill for 400+ BFSI organisations",
+          "severity": "Medium",
+          "summary": "CERT-In ran the Cyber NidhiNetra-2026 technical drill across 13 batches on Dec 9, 10, 11 and 16, with over 1,800 professionals from more than 400 BFSI organisations, focused on AI-driven cyber threats.",
+          "details": "The exercise, supported by RBI, SEBI, IRDAI and NABARD, also highlighted quantum-computing risks to existing cryptographic mechanisms. No scores or scenario detail were published.",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2350901&reg=3&lang=1",
+          "image": "https://globalotsummit.com/assets/images/participant-logos/Cert_In_2023.png"
+        },
+        {
+          "title": "Delhi Police arrest three in Rs 2.28 crore NBFC cyber fraud; petrol pump used as cash-out",
+          "severity": "Medium",
+          "summary": "Delhi Police's IFSO unit arrested three men on Dec 17 in an alleged Rs 2.28 crore cyber fraud linked to an NBFC, uncovering mule accounts, QR-code transactions at an Agra petrol pump and cryptocurrency used to route the money.",
+          "details": "Police put about Rs 77 lakh on hold, say over Rs 50 lakh was converted to cash through the petrol pump QR scanner over two years, and recovered four phones, 10 SIM cards and two ATM cards. Allegations are untested in court.",
+          "url": "https://www.newindianexpress.com/cities/delhi/2026/Dec/18/petrol-pump-used-to-transfer-cyber-fraud-cash",
+          "image": "https://cf-images.assettype.com/newindianexpress%2F2026-12-17%2F15c17yz6%2FANI_20261217122205.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+        }
+      ]
+    }
+  ]
+}
