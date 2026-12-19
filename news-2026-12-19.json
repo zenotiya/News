@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-19",
+  "title": "Morning Cybersecurity Digest",
+  "subtitle": "Saturday, December 19 - Here's what's worth your attention today.",
+  "sections": [
+    {
+      "title": "Act on Today",
+      "items": [
+        {
+          "title": "Eight exploited Mitel MiCollab flaws added to CISA KEV; fix by Dec 21",
+          "severity": "Critical",
+          "summary": "CISA added eight actively exploited Mitel MiCollab and MiVB SVI flaws from advisory MISA-2026-0015 to KEV on Dec 18, including CVE-2026-146868 (CVSS 9.9), an authenticated arbitrary file upload leading to code execution as the web server.",
+          "details": "Mitel first warned of exploitation on Dec 2 and published 15 CVEs with fixes on Dec 17; eight are marked exploited. No indicators of compromise have been published.",
+          "action": "Upgrade MiCollab to 10.3 HF1 (10.3.0.105) and MiVB SVI to R2.1.0.9-6, then treat internet-facing servers as suspect and check for compromise.",
+          "url": "https://kyberkit.com/en/articles/mitel-micollab-mivb-svi-exploited-no-patch-misa-2026-0015",
+          "image": "https://townerkc.com/wp-content/uploads/2023/07/A4-MiVB-720x480-1.png"
+        },
+        {
+          "title": "Acronis cPanel plugin flaws CVE-2026-152070 and CVE-2026-152079 exploited",
+          "severity": "High",
+          "summary": "Acronis says two local privilege-escalation flaws in its Backup plugin for cPanel & WHM, each CVSS 8.8, were exploited in limited, targeted attacks; CISA added both to KEV on Dec 18 with a Jan 1, 2027 federal deadline.",
+          "details": "All plugin builds before 1.9.3.1039 are affected. This is the third and fourth exploited flaw in the same plugin since September.",
+          "action": "Update 1.9.3 to build 1.9.3.1039 or later, downgrade 1.9.4 to the fixed 1.9.3 build until a fixed 1.9.4 ships, and review protection plans for unexpected commands.",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+          "image": "https://blog.ptisp.pt/wp-content/uploads/2019/07/8-Acronis-Backup-PTisp-Operation-Log-1024x397.png"
+        },
+        {
+          "title": "ServiceNow AI Platform sandbox escape CVE-2026-138442 exploited before patch",
+          "severity": "Critical",
+          "summary": "ServiceNow patched CVE-2026-138442 (CVSS 9.3), an unauthenticated script sandbox escape in its AI Platform that allows arbitrary code execution, and says it detected limited exploitation before remediation.",
+          "details": "Hosted instances were patched by ServiceNow. Self-hosted customers and partners must apply the fixed releases listed in advisory KB3241765 themselves; no public proof of concept has been reported.",
+          "action": "Patch self-hosted instances to a fixed release now and check logs for script execution with no authenticated user.",
+          "url": "https://kyberkit.com/en/articles/servicenow-ai-platform-sandbox-escape-cve-2026-138442-exploited",
+          "image": "https://teivasystems.com/wp-content/uploads/2026/03/1_Latest-Articles_How-to-Build-AI-Applications-on-ServiceNow-800x520.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Breaches & Ransomware",
+      "items": [
+        {
+          "title": "Rhysida claims AidKit breach: 38,704 applicant profiles (unverified)",
+          "severity": "Critical",
+          "summary": "Rhysida listed AidKit on its leak site on Dec 18, claiming profiles of 38,704 applicants with names, dates of birth, addresses, pregnancy status and due dates, plus 1,949 links to medical documents; AidKit has not confirmed a breach.",
+          "details": "The claim also lists 96,490 US Bank card events, call recordings and AI-assistant conversation rows, with a Dec 24 publication deadline. The data has not been independently verified.",
+          "action": "Watch for targeted phishing using applicant and medical details, and monitor for publication after the Dec 24 deadline.",
+          "url": "https://qpulse.quasarcybertech.com/news/11282/rhysida-ransomware-group-claims-breach-of-aidkit",
+          "image": "https://cdn.sanity.io/images/0vv8moc6/mhe/24b13666013b3d6fde0f921eed03c63f230e1f8e-4607x3256.jpg?fit=crop&auto=format"
+        },
+        {
+          "title": "Rhysida claims 978 GB from Shelby County, Indiana, contradicting officials",
+          "severity": "High",
+          "summary": "Rhysida added Shelby County, Indiana to its auction site on Dec 18, claiming 978 GB and 837,489 files from courts, sheriff, jail and 911 servers, after county officials initially said no information appeared compromised in November.",
+          "details": "The listing prices the archive at 25 BTC with a countdown through Dec 25. The authenticity and scope of the archive have not been independently verified, and officials had not responded to the listing at publication.",
+          "url": "https://breachnews.com/ransomware/shelby-county-indiana-rhysida-ransomware-claim/",
+          "image": "https://atlasofseasons.com/img/960/Hardin_County_Courthouse_in_Elizabethtown.jpg"
+        },
+        {
+          "title": "2027 Dataleaks claims 56,934 IQVIA employee records (unverified)",
+          "severity": "High",
+          "summary": "Extortion group 2027 Dataleaks listed IQVIA on Dec 18, claiming an employee-migration export with 56,934 personnel records plus expense and payables ledgers; IQVIA has not confirmed an incident.",
+          "details": "The group does not claim Social Security numbers, bank account numbers or patient medical records. The claim has not been independently verified.",
+          "url": "https://www.hallattorneys.com/investigations/iqvia",
+          "image": "https://www.iqvia.com/-/media/iqvia/images/body/research-and-development/pscs/clinical-research.png"
+        }
+      ]
+    },
+    {
+      "title": "India",
+      "items": [
+        {
+          "title": "Hacktivist group claims 8 TB Coal India breach; no official confirmation",
+          "severity": "High",
+          "summary": "A Telegram channel calling itself Naxalites Cyber Force claims it breached Coal India and nine subsidiaries and exfiltrated 8 TB, including 1,577,695 invoices and 13,559 purchase orders; Coal India, the Ministry of Coal and CERT-In have not confirmed a breach.",
+          "details": "Northern Coalfields, named in the original claim, said no data was lost after flagging activity on three project networks. The posted samples are contractor payroll documents, not proof of the claimed scale.",
+          "action": "Treat the claim as unverified, but watch for Coal India-themed phishing and credential misuse using any genuine payroll data.",
+          "url": "https://dailypioneer.com/amp/story/technology/hacktivist-group-claims-8-tb-breach-of-coal-india-and-nine-subsidiaries",
+          "image": "https://images.assettype.com/fortuneindia/2021-10/cb99fc23-2cbc-4349-83ba-54fdcfe83ddf/coal_pic.jpg?w=1250&q=60"
+        },
+        {
+          "title": "CERT-In updates warning: attackers rewrite who gets paid, then use real payment systems",
+          "severity": "High",
+          "summary": "CERT-In updated advisory CIAD-2026-0062 on Dec 18, warning that attackers change vendor bank details and beneficiary approvals so fraudulent payments pass through normal, trusted workflows; technology providers for government-linked and vendor payouts have lost money.",
+          "details": "The advisory also warns AI tools are being used to scan for weaknesses and prepare attacks quickly after updates. CERT-In has not published incident counts or amounts lost.",
+          "action": "Separate who can change bank details from who approves payments, confirm changes out of band, alert on beneficiary changes, and report incidents to CERT-In within six hours.",
+          "url": "https://www.whiteinfotech.com/news/cert-in-business-payment-fraud-warning/",
+          "image": "https://www.csk.gov.in/tips/csp25_d14-1.png"
+        },
+        {
+          "title": "Archive capture contradicts SBI denial of homepage defacement claim",
+          "severity": "Medium",
+          "summary": "Alt News reported on Dec 18 that an Internet Archive capture of SBI's homepage from the early hours of Dec 8 shows a defaced page, after SBI called defacement claims false and misleading later that day.",
+          "details": "A defacement is not a data breach, and no customer record has been shown to be touched. How the page was replaced, and whether SBI reported it to CERT-In within six hours, remains unclear.",
+          "action": "Rely only on official SBI channels and watch for phishing trading on the defacement story.",
+          "url": "https://dossier.themuslim.company/article/sbi-said-the-defacement-claim-was-fake-news-the-archive/",
+          "image": "https://admin.basispointinsight.com/public/mediaImages/1771043600618.jpg?v=1789350995430"
+        }
+      ]
+    }
+  ]
+}

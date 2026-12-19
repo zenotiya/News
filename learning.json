@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-18",
-  "count": 78,
+  "updated": "2026-12-19",
+  "count": 79,
   "items": [
+    {
+      "date": "2026-12-19",
+      "topic": "Hardware & firmware security",
+      "title": "CHERI capability hardware",
+      "what": "pointers carry unforgeable bounds and permissions in hardware (128-bit capabilities on Morello/CHERIoT), so a buffer overflow cannot manufacture a pointer to adjacent memory - deterministic spatial memory safety vs ARM MTE's probabilistic 1/16 tag guess (3 Dec); compartmentalisation lets libraries run in-process with hardware-enforced isolation instead of separate processes;",
+      "takeaway": "in firmware/IoT reviews ask whether the SoC offers capability or MTE enforcement and whether it is enabled in production builds, because memory-corruption RCE classes shrink only when the hardware check is actually on"
+    },
     {
       "date": "2026-12-18",
       "topic": "Network security & pivoting",
