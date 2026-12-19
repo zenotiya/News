@@ -5,37 +5,37 @@
   "worst_cvss": 10.0,
   "priorities": [
     {
-      "id": "CVE-2026-131524",
+      "id": "CVE-2026-155121",
       "cvss": 10.0,
-      "summary": "A heap-based buffer overflow in the VPN web server of Cisco Secure Firewall ASA and FTD software lets an unauthenticated remote attacker execute code as root where SSL VPN or IKEv2 remote access is enabled. Cisco disclosed it on 16 December, confirmed active exploitation, and there is no workaround.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
-      "plain": "Cisco ASA and FTD firewalls: an attacker with no login can take full control of the firewall. Upgrade to a fixed release now.",
-      "product": "Cisco Secure Firewall ASA Software / Cisco Secure Firewall Threat Defense (FTD) Software",
-      "versions": "ASA 9.16–9.24 · FTD 7.0–10.0"
+      "summary": "Command injection in the NuPoint Unified Messaging component of Mitel MiCollab through 10.3 (10.3.0.18) lets an unauthenticated attacker execute arbitrary commands and achieve remote code execution. Fixed in MiCollab 10.3 HF1 (10.3.0.105).",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155121",
+      "plain": "Mitel MiCollab: an attacker with no login can take over the phone system server - upgrade to the fixed release now.",
+      "product": "Mitel MiCollab",
+      "versions": "through 10.3 (10.3.0.18)"
     },
     {
-      "id": "CVE-2026-150577",
-      "cvss": 10.0,
-      "summary": "Apache Traffic Server treats a request with two Transfer-Encoding: chunked header lines as bodyless, so the body is parsed as further requests on the same connection, enabling request smuggling. It affects 9.2.15 through 9.2.16, 10.1.4 through 10.1.5 and 10.2.0 through 10.2.1; upgrade to 9.2.17 or 10.2.2.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150577",
-      "plain": "Apache Traffic Server: an attacker can sneak extra requests past the server to reach protected content. Upgrade to the fixed release.",
-      "product": "Apache Traffic Server",
-      "versions": "9.2.15–9.2.16 · 10.1.4–10.1.5 · 10.2.0–10.2.1"
-    },
-    {
-      "id": "CVE-2026-145683",
+      "id": "CVE-2026-146868",
       "cvss": 9.9,
-      "summary": "In transaction and statement pooling mode, PgBouncer before 1.26.2 can release a server connection back to the pool while its client is still forwarding a packet, letting an authenticated client execute SQL as another user in another database. Upgrade to PgBouncer 1.26.2 and restart.",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-145683",
-      "plain": "PgBouncer: a user with one database login can read or change another user's database. Upgrade and restart the pooler.",
-      "product": "PgBouncer",
-      "versions": "Before 1.26.2"
+      "summary": "Unrestricted upload of a dangerous file type in the MiCollab Client Service of Mitel MiCollab and MiVoice Business Solution Virtual Instance lets an authenticated attacker run code as the web server. Actively exploited and in CISA KEV since Dec 18; fixed in MiCollab 10.3 HF1 and MiVB SVI R2.1.0.9-6.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
+      "plain": "Mitel MiCollab and MiVoice: a logged-in attacker can take over the server and it is being attacked - upgrade now.",
+      "product": "Mitel MiCollab / Mitel MiVoice Business Solution Virtual Instance (MiVB SVI)",
+      "versions": "MiCollab through 10.3 (10.3.0.18) · MiVB SVI through 2.1 (2.1.0.9)"
+    },
+    {
+      "id": "CVE-2026-135113",
+      "cvss": 9.8,
+      "summary": "Pre-authentication heap overflow in the Samba AD DC LDAP server on 64-bit systems, present since Samba 4.0.0, may allow unauthenticated root code execution with no workaround. Fixed in Samba 4.25.4, 4.24.11 and 4.23.15.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135113",
+      "plain": "Samba domain controllers: an attacker with no login may take over the server - update Samba immediately.",
+      "product": "Samba",
+      "versions": "since 4.0.0 (AD DC, 64-bit)"
     }
   ],
   "model": {
-    "name": "Mistral 5 Flash and Nano",
-    "summary": "Mistral AI released public previews of Mistral 5 Flash and Mistral 5 Nano on 17 December, open-weight models jointly pretrained with NVIDIA that take text and image input. Flash is the strongest open-weight model built outside China on Artificial Analysis testing, and Nano runs on a single data-centre GPU.",
-    "url": "https://trustloud.com/mistral-5/",
-    "plain": "Open AI models a business can run on its own hardware for document work, coding help and security checks, without sending sensitive data to an outside provider."
+    "name": "Gemini Helium",
+    "summary": "Google's new fast, midrange Gemini model replaces Hydrogen for high-volume workloads, parallel subagents and complex everyday tasks, rolling out in the Gemini API, AI Studio, Antigravity and the Gemini app. Google says it matches Hydrogen's top intelligence at default thinking while using over 40% fewer output tokens.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "plain": "A faster, cheaper Google AI for everyday business work and automated tasks, so teams can run more AI jobs without paying frontier-model prices."
   }
 }

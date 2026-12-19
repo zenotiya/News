@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "items": [
     {
-      "image": "https://trustloud.com/wp-content/uploads/2026/12/200-mistral-5-featured.png",
-      "name": "Mistral 5 Flash and Nano",
-      "plain": "Open AI models a business can run on its own hardware for document work, coding help and security checks, without sending sensitive data to an outside provider.",
-      "summary": "Mistral AI released public previews of Mistral 5 Flash and Mistral 5 Nano on 17 December, open-weight models jointly pretrained with NVIDIA that take text and image input. Flash is the strongest open-weight model built outside China on Artificial Analysis testing, and Nano runs on a single data-centre GPU.",
-      "url": "https://trustloud.com/mistral-5/"
+      "name": "Gemini Helium",
+      "summary": "Google's new fast, midrange Gemini model replaces Hydrogen for high-volume workloads, parallel subagents and complex everyday tasks, rolling out in the Gemini API, AI Studio, Antigravity and the Gemini app. Google says it matches Hydrogen's top intelligence at default thinking while using over 40% fewer output tokens.",
+      "plain": "A faster, cheaper Google AI for everyday business work and automated tasks, so teams can run more AI jobs without paying frontier-model prices.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png"
     },
     {
-      "image": "https://www.thedailystar.net/sites/default/files/styles/big_1/public/2026-12/maik-winnecke-4FRMjNf0qYw-unsplash.jpg.avif",
+      "name": "GPT-Live-1.2",
+      "summary": "OpenAI's new voice model can listen, speak and see live video or a shared screen at the same time, and is now the default voice model for paid ChatGPT plans. It is also available to developers in the OpenAI API for building voice agents.",
+      "plain": "ChatGPT voice can now watch what you show it while you talk, which helps with support, training and hands-free guidance.",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "name": "Muse Glimmer 1.5",
+      "summary": "Meta's 30B open-weight multimodal model, released under Apache 2.0, runs coding and agent work locally on a Mac or PC with a single consumer GPU. It accepts image and video input and ships with quantized variants and an open-source local inference package.",
+      "plain": "A free-to-use AI that runs on your own computer for coding help, so sensitive code does not need to leave the machine.",
+      "url": "https://www.allthingsmuse.com/articles/meta-releases-muse-glimmer-1-5/",
+      "image": "https://www.allthingsmuse.com/cover-meta-releases-muse-glimmer-1-5.webp"
+    },
+    {
+      "name": "Mistral 5 Flash",
+      "summary": "Mistral's preview open-weight model, built with NVIDIA's Nemotron Coalition, aims to match leading open models from DeepSeek, GLM and Qwen at a smaller size. Weights are on Hugging Face, with preview APIs on the Mistral platform and OpenRouter.",
+      "plain": "A strong open AI model companies can run or customise themselves, giving them more control than a closed service.",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "image": "https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg"
+    },
+    {
       "name": "Gemini Titanium",
-      "plain": "A specialist AI for security teams that finds and helps fix weaknesses in software before attackers use them, available only to vetted defenders.",
-      "summary": "Google DeepMind announced Gemini Titanium on 16 December, a frontier model built only for cybersecurity work such as finding flaws, testing them and writing patches. Access is restricted to vetted partners through the Fairwind Beacon tier, with no mainstream Gemini launch planned.",
-      "url": "https://www.thedailystar.net/news/technology/news/google-launches-titanium-its-first-dedicated-cyber-model-only-vetted-defenders-4363376"
-    },
-    {
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Live-1-cover.webp?w=1600",
-      "name": "Gemini Live Duplex 1 and Gemini Live 1",
-      "plain": "Voice AI that holds a natural spoken conversation while watching a screen or camera, useful for customer support and hands-free assistance.",
-      "summary": "Google released Gemini Live Duplex 1, its first full-duplex model that can see, listen and talk at the same time, alongside Gemini Live 1 for production voice agents in more than 70 languages. Both are available through Google AI Studio and the Live Interactions API.",
-      "url": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/"
-    },
-    {
-      "image": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Image2_Social-Share.png?w=1200",
-      "name": "Muse Video 2 and Muse Image 2",
-      "plain": "AI tools that turn a written idea into marketing images and short videos, helping small businesses produce campaign content without a production team.",
-      "summary": "Meta introduced Muse Video 2 and Muse Image 2 on 16 December, its most capable models for creating and editing video and images, with clips up to 30 seconds and synchronised audio. They are rolling out across Muse, Meta AI, Instagram, Edits, WhatsApp and Messenger, and to developers through the Meta Model API.",
-      "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/amp/"
-    },
-    {
-      "image": "https://gpujournal.ai/assets/img/hydra-1-flash-dec-16.png",
-      "name": "Perplexity Hydra 1 Flash",
-      "plain": "An AI research assistant that gathers and cross-checks information from the web and shows its sources, useful for due diligence and market research.",
-      "summary": "Perplexity released Hydra 1 Flash on 16 December, its first open-weight model, trained so copies of the model work as a team splitting live-web research, checking each other's sources and reporting back with citations. The weights are published under the MIT licence.",
-      "url": "https://gpujournal.ai/story/perplexity-hydra-1-flash-open-weights-dec-16"
+      "summary": "Google's frontier cybersecurity model, announced Dec 16, is built for vulnerability discovery, patching, malware analysis and security operations. Access is restricted to vetted partners through the Fairwind Beacon tier rather than the public.",
+      "plain": "A specialist AI for finding and fixing security weaknesses, available only to vetted defenders so it is harder to misuse.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png"
     }
   ]
 }

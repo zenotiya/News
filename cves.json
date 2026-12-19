@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "items": [
     {
+      "id": "CVE-2026-155121",
+      "summary": "Command injection in the NuPoint Unified Messaging component of Mitel MiCollab through 10.3 (10.3.0.18) lets an unauthenticated attacker execute arbitrary commands and achieve remote code execution. Fixed in MiCollab 10.3 HF1 (10.3.0.105).",
+      "plain": "Mitel MiCollab: an attacker with no login can take over the phone system server - upgrade to the fixed release now.",
+      "product": "Mitel MiCollab",
+      "versions": "through 10.3 (10.3.0.18)",
       "cvss": 10.0,
-      "id": "CVE-2026-131524",
-      "plain": "Cisco ASA and FTD firewalls: an attacker with no login can take full control of the firewall. Upgrade to a fixed release now.",
-      "product": "Cisco Secure Firewall ASA Software / Cisco Secure Firewall Threat Defense (FTD) Software",
       "severity": "Critical",
-      "summary": "A heap-based buffer overflow in the VPN web server of Cisco Secure Firewall ASA and FTD software lets an unauthenticated remote attacker execute code as root where SSL VPN or IKEv2 remote access is enabled. Cisco disclosed it on 16 December, confirmed active exploitation, and there is no workaround.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
-      "versions": "ASA 9.16–9.24 · FTD 7.0–10.0"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155121"
     },
     {
-      "cvss": 10.0,
-      "id": "CVE-2026-150577",
-      "plain": "Apache Traffic Server: an attacker can sneak extra requests past the server to reach protected content. Upgrade to the fixed release.",
-      "product": "Apache Traffic Server",
-      "severity": "Critical",
-      "summary": "Apache Traffic Server treats a request with two Transfer-Encoding: chunked header lines as bodyless, so the body is parsed as further requests on the same connection, enabling request smuggling. It affects 9.2.15 through 9.2.16, 10.1.4 through 10.1.5 and 10.2.0 through 10.2.1; upgrade to 9.2.17 or 10.2.2.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150577",
-      "versions": "9.2.15–9.2.16 · 10.1.4–10.1.5 · 10.2.0–10.2.1"
-    },
-    {
+      "id": "CVE-2026-146868",
+      "summary": "Unrestricted upload of a dangerous file type in the MiCollab Client Service of Mitel MiCollab and MiVoice Business Solution Virtual Instance lets an authenticated attacker run code as the web server. Actively exploited and in CISA KEV since Dec 18; fixed in MiCollab 10.3 HF1 and MiVB SVI R2.1.0.9-6.",
+      "plain": "Mitel MiCollab and MiVoice: a logged-in attacker can take over the server and it is being attacked - upgrade now.",
+      "product": "Mitel MiCollab / Mitel MiVoice Business Solution Virtual Instance (MiVB SVI)",
+      "versions": "MiCollab through 10.3 (10.3.0.18) · MiVB SVI through 2.1 (2.1.0.9)",
       "cvss": 9.9,
-      "id": "CVE-2026-145683",
-      "plain": "PgBouncer: a user with one database login can read or change another user's database. Upgrade and restart the pooler.",
-      "product": "PgBouncer",
       "severity": "Critical",
-      "summary": "In transaction and statement pooling mode, PgBouncer before 1.26.2 can release a server connection back to the pool while its client is still forwarding a packet, letting an authenticated client execute SQL as another user in another database. Upgrade to PgBouncer 1.26.2 and restart.",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-145683",
-      "versions": "Before 1.26.2"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868"
     },
     {
+      "id": "CVE-2026-135113",
+      "summary": "Pre-authentication heap overflow in the Samba AD DC LDAP server on 64-bit systems, present since Samba 4.0.0, may allow unauthenticated root code execution with no workaround. Fixed in Samba 4.25.4, 4.24.11 and 4.23.15.",
+      "plain": "Samba domain controllers: an attacker with no login may take over the server - update Samba immediately.",
+      "product": "Samba",
+      "versions": "since 4.0.0 (AD DC, 64-bit)",
       "cvss": 9.8,
-      "id": "CVE-2026-151754",
-      "plain": "Barracuda Email Security Gateway: an attacker with no login can run commands on the mail appliance. Patch it and check for compromise.",
-      "product": "Barracuda Email Security Gateway (ESG)",
       "severity": "Critical",
-      "summary": "Improper neutralisation of special elements in a mail-log web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 lets unauthenticated remote attackers run operating-system commands with the web service's privileges. Barracuda reports exploitation on a limited number of appliances; apply patch BNSF-40690 or upgrade to 9.4.0.033.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
-      "versions": "Before 9.4.0.033"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135113"
     },
     {
-      "cvss": 9.5,
-      "id": "CVE-2026-133146",
-      "plain": "PingAM: an outsider can sign up and gain higher access than intended on default setups. Harden registration and follow Ping's advisory.",
-      "product": "Ping Identity PingAM",
+      "id": "CVE-2026-143945",
+      "summary": "Use-after-free in the V8 JSON parser bundled with Node.js 26 lets a remote unauthenticated attacker who can submit JSON crash the process and, under specific conditions, run code on the server. Fixed in Node.js 26.15.1; Node.js 22 and 24 are not affected.",
+      "plain": "Node.js 26 apps: an attacker sending crafted data may crash or take over the app - upgrade and restart services.",
+      "product": "Node.js",
+      "versions": "26.0.0-26.15.0 · 27 alpha through 27.0.0-alpha.0.3.0",
+      "cvss": 9.8,
       "severity": "Critical",
-      "summary": "An improper validation flaw in default, unhardened self-hosted PingAM deployments with self-service registration exposed in the top-level realm allows privilege escalation. Ping Identity published the record on 17 December, CISA added it to its Known Exploited Vulnerabilities catalog the same day, and the public record lists no fixed version.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
-      "versions": "7.0.0–7.5.3 · 8.0.0–8.0.2 · 8.1.0–8.1.1"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143945"
+    },
+    {
+      "id": "CVE-2026-128891",
+      "summary": "Externally controlled format string in IBM Netezza Appliance lets a remote unauthenticated attacker execute arbitrary code, rated CVSS 9.8 by IBM. Affected components include CallHome, NPS, Cyclops and Platform; IBM lists fixed releases and no workarounds.",
+      "plain": "IBM Netezza Appliance: an attacker with no login can run code on the appliance - apply IBM's fixed releases now.",
+      "product": "IBM Netezza Appliance",
+      "versions": "CallHome 1.0.0.0-1.0.2.7 · NPS 11.3.0.2-IF2-11.3.1.5 · Cyclops 11.3.0.2-IF2-11.3.1.5 · Platform 1.0.0.0-1.0.2.0 SP04",
+      "cvss": 9.8,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128891"
     }
   ]
 }
