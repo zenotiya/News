@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-20",
+  "title": "Morning Cybersecurity Digest",
+  "subtitle": "Sunday, December 20 - Here's what's worth your attention today.",
+  "sections": [
+    {
+      "title": "Act on Today",
+      "items": [
+        {
+          "title": "ConnectWise R1Soft auth bypass CVE-2026-155756 (CVSS 9.8); patch backup agents now",
+          "severity": "Critical",
+          "summary": "ConnectWise disclosed on Dec 18 a critical authentication flaw in the R1Soft Server Backup and Continuity Agent that can let an unauthenticated remote party pose as a trusted Backup Manager and run commands with the agent's privileges.",
+          "details": "The weakness is CWE-337, a predictable seed in the pseudo-random number generator used in agent authentication, reachable over TCP port 1167. No confirmed in-the-wild exploitation was reported in the bulletin, and it was not in CISA KEV as of Dec 19 reporting.",
+          "action": "Upgrade the Backup Manager to 6.18.8.275 first, then Linux agents to 6.18.8.275 and Windows agents to 6.18.8.274. Until then, restrict inbound TCP 1167 to trusted management networks only.",
+          "url": "https://www.connectwise.com/company/trust/security-bulletins/2026-12-18-r1soft-vulnerability-bulletin",
+          "image": "https://www.bleepstatic.com/images/news/u/1109292/2022/Internet-exposed%20ConnectWise%20servers.jpg"
+        },
+        {
+          "title": "PingAM, Barracuda ESG and Drupal KEV flaws fall due today, Dec 20",
+          "severity": "Critical",
+          "summary": "CISA added three actively exploited flaws to KEV on Dec 17 with a Dec 20 federal remediation date: Ping Identity PingAM CVE-2026-133146 (CVSS 9.5), Barracuda Email Security Gateway CVE-2026-151754 (CVSS 9.2) and Drupal Core JSON:API CVE-2026-154269 (CVSS 7.5).",
+          "details": "Barracuda confirmed exploitation against a limited number of ESG appliances on builds before 9.4.0.033. Drupal confirmed its JSON:API missing-authorization flaw is already being exploited in the wild.",
+          "action": "Treat today as the deadline even outside federal networks: patch Barracuda ESG, update Drupal where JSON:API is enabled, and check PingAM self-service registration exposure.",
+          "url": "https://cyber.murati.net/posts/u-s-cisa-adds-barracuda-drupal-and-ping-identity-pingam-flaws-to-its-known-exploited-vulnerabilities-catalog",
+          "image": "https://mnd-assets.mynewsdesk.com/image/upload/b_auto,c_pad,f_jpeg,h_630,q_auto:good,w_1200/ba2kjeooltbfhtjhjwbf"
+        },
+        {
+          "title": "SAP NetWeaver SAML bypass CVE-2026-120017 (CVSS 10.0) exploited; KEV deadline passed",
+          "severity": "Critical",
+          "summary": "Attackers are forging SAML logins against SAP NetWeaver AS ABAP using CVE-2026-120017, a maximum-severity authentication bypass in the SAML 2.0 Service Provider component.",
+          "details": "SAP shipped Security Note 3849308 on Nov 10. Onapsis saw exploitation in the second week of December, CISA added it to KEV on Dec 16, and the reported federal deadline was Dec 19. No workaround is listed, so patching is the fix.",
+          "action": "Confirm every NetWeaver AS ABAP system has the Nov 10 note applied, then hunt SAML authentication logs for forged or anomalous logins from early December onward.",
+          "url": "https://tech-insider.org/sap-netweaver-cve-2026-120017-saml-bypass-cvss-10-exploited-kev/",
+          "image": "https://www.tutorialscampus.com/sap-basis/img/nw-architecture.png"
+        }
+      ]
+    },
+    {
+      "title": "Breaches & Ransomware",
+      "items": [
+        {
+          "title": "Exalate Cloud breach: Jira, Salesforce, ServiceNow and Zendesk apps disabled, tokens revoked",
+          "severity": "Critical",
+          "summary": "Exalate confirmed an unauthorized party accessed part of its Cloud hosting environment on Dec 16; Atlassian, Salesforce, ServiceNow and Zendesk have temporarily disabled the Exalate apps and revoked related access tokens.",
+          "details": "Exalate identified the incident on Dec 17, closed the access routes, and says sync is unavailable for Jira Cloud, Salesforce, ServiceNow and Zendesk, with Dec 19-20 maintenance pausing all Cloud nodes and no confirmed restoration timeline. A light root-cause analysis is planned for Dec 21.",
+          "action": "Review audit logs from Dec 16 onward for activity by the Exalate integration user, rotate integration credentials, and do not uninstall the apps unless Exalate tells you to.",
+          "url": "https://status.exalate.com/incidents/l5vdzxzzg0pr",
+          "image": "https://exalate.com/wp-content/uploads/2022/11/UI-Sync-Inside-Logo-Jira-Salesforce@2x.png"
+        },
+        {
+          "title": "Emperador claims GoJitsu breach: 3.37 million shipment records (unverified)",
+          "severity": "High",
+          "summary": "On Dec 20 the Emperador ransomware group claimed it exfiltrated 2.4 GB from US last-mile delivery carrier GoJitsu, formerly AxleHire, including 3,377,644 shipment records.",
+          "details": "The group claims 1,168,479 records contain exact street addresses, apartment numbers and full mobile numbers, and demands $475,000 in Bitcoin or Monero by Jan 9, 2027. The claim is unverified and GoJitsu has not confirmed it.",
+          "action": "Treat this as a leak-site claim, not a confirmed breach. Logistics clients should watch for address-and-phone phishing tied to recent deliveries.",
+          "url": "https://qpulse.quasarcybertech.com/news/11325/emperador-ransomware-group-claims-breach-of-us-delivery-carrier-gojitsu",
+          "image": "https://htworld.co.uk/wp-content/uploads/2022/10/AdobeStock_457515935-1024x576.jpeg"
+        },
+        {
+          "title": "Ven0m claims Grand-Saint-Bernard tunnel control-room system leak (unverified)",
+          "severity": "High",
+          "summary": "The ven0m group claimed on Dec 19 a 30 MB leak from letunnel.com, described as the maintenance and control-room system of the Grand-Saint-Bernard tunnel.",
+          "details": "The claim, part of a wider JMCO.ch leak allegation, says the archive holds the full source of the tunnel maintenance-management system and control-room credentials. It has not been independently verified by the operator.",
+          "action": "Use it as a supplier-risk prompt: hosted maintenance systems for critical infrastructure need the same credential rotation and access review as the operator's own systems.",
+          "url": "https://www.hookphish.com/blog/ransomware-group-ven0m-hits-letunnel-com/",
+          "image": "https://media.lenouvelliste.ch/media/image/40/nf_normal_16_9/mart_tunnelstbernardsecours4.jpg"
+        }
+      ]
+    },
+    {
+      "title": "India",
+      "items": [
+        {
+          "title": "Bank of Maharashtra: Rs.92.5 crore siphoned from BCCI and state scheme accounts via MahaPay",
+          "severity": "Critical",
+          "summary": "Pune police say fraudsters breached Bank of Maharashtra's MahaPay corporate payment portal and moved Rs.92.5 crore from three corporate accounts between Dec 14 and 17.",
+          "details": "About Rs.88 crore came from a Maharashtra Rural Road Development Agency account tied to the Chief Minister Gram Sadak Yojana and Rs.3.5 crore from a BCCI account, with funds pushed through nearly 1,100 accounts. The bank disclosed a cybersecurity incident to BSE and NSE on Dec 19 and said it expects no material impact on operations; a 200-person police team is tracing the money.",
+          "action": "For banking clients, this is the payment-portal pattern CERT-In has been warning about: review corporate portal authentication, OTP controls and high-value transfer limits, not just retail fraud controls.",
+          "url": "https://www.outlookindia.com/national/bank-of-maharashtra-cyber-theft-how-hackers-siphoned-925-crore",
+          "image": "https://d2zfbyesi0qka0.cloudfront.net/wp-content/uploads/2025/08/bom.jpg"
+        },
+        {
+          "title": "Bank of India takes Kenya mobile app offline after unauthorised access attempt",
+          "severity": "High",
+          "summary": "Hours after Bank of Maharashtra's disclosure on Dec 19, Bank of India reported an unauthorised access attempt on its Kenya mobile banking app and suspended the app plus core banking operations at its Kenya Centre.",
+          "details": "The Kenya app is hosted on third-party cloud infrastructure connected to the bank's dedicated, separate IT infrastructure. Bank of India said the incident has no material impact on domestic operations, financial performance or business continuity, and has not said whether customer data was compromised.",
+          "action": "Check third-party-hosted banking apps as their own blast radius: separate infrastructure helped here, but the app still had to come offline.",
+          "url": "https://www.ndtvprofit.com/business/two-psu-banks-one-day-bank-of-india-reports-cyber-incident-hours-after-bank-of-maharashtra-12488268/amp/1",
+          "image": "https://mahamoney.s3.ap-south-1.amazonaws.com/bank-of-india-1-1.jpg"
+        },
+        {
+          "title": "RBI penalties on 14 banks total Rs.6.62 crore, KYC and unauthorised-transaction lapses",
+          "severity": "Medium",
+          "summary": "An ETBFSI compilation of RBI penalty announcements up to Dec 17, reported Dec 19, puts penalties on 14 scheduled commercial banks at Rs.6.62 crore in total, from Rs.10.10 lakh to Rs.95.40 lakh.",
+          "details": "Union Bank of India drew the highest penalty, Rs.95.40 lakh, including delays in crediting customers after unauthorised electronic banking transactions and not providing round-the-clock reporting channels. KYC record delays to the Central KYC Records Registry recur across several banks.",
+          "action": "Worth noting in BFSI assessments: regulators are fining the response process around unauthorised transactions and KYC hygiene, not only the breach itself.",
+          "url": "https://www.ibtimes.co.in/rbi-imposes-rs-6-62-crore-penalty-14-banks-2026-check-full-list-banks-violations-909274?utm_source=Internal&utm_medium=article&utm_campaign=mostpopular",
+          "image": "https://thinkbengal.com/wp-content/uploads/2026/11/rbi-gdp-1280x720-1.jpg"
+        }
+      ]
+    }
+  ]
+}

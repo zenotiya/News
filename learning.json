@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-19",
-  "count": 79,
+  "updated": "2026-12-20",
+  "count": 80,
   "items": [
+    {
+      "date": "2026-12-20",
+      "topic": "DFIR",
+      "title": "Cloud data-plane logging gaps",
+      "what": "CloudTrail management events are on by default but data events (S3 GetObject/PutObject, DynamoDB item reads, Lambda Invoke, Secrets Manager GetSecretValue via data plane in some setups) are opt-in and billed per event, so many accounts can prove who changed a policy but not who read the data; attackers exploit this by using legitimate read APIs - exfiltration looks like normal application traffic and leaves no object-level trail;",
+      "takeaway": "in every cloud assessment check CloudTrail trails for data-event selectors per bucket/table, S3 server access logging / Storage Lens, VPC flow + DNS logs, and GuardDuty S3 Protection status, and recommend selective data-event logging on crown-jewel buckets only to control cost - forensic readiness is a config finding before it is an incident problem"
+    },
     {
       "date": "2026-12-19",
       "topic": "Hardware & firmware security",
