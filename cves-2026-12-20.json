@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-20",
+  "items": [
+    {
+      "cvss": 10.0,
+      "id": "CVE-2026-150577",
+      "plain": "Apache Traffic Server can be tricked into mixing up web requests, so upgrade to the fixed release now.",
+      "product": "Apache Traffic Server",
+      "severity": "Critical",
+      "summary": "Apache Traffic Server treats a request with two Transfer-Encoding: chunked header lines as having no body, so the body is parsed as further requests on the same connection (request smuggling). Fixed in 9.2.17 and 10.2.2 as part of a 39-flaw December security release.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150577",
+      "versions": "9.2.15-9.2.16 · 10.1.4-10.1.5 · 10.2.0-10.2.1"
+    },
+    {
+      "cvss": 9.9,
+      "id": "CVE-2026-155441",
+      "plain": "MIT Kerberos login servers can be crashed or taken over by a signed-in user, so upgrade to the fixed release.",
+      "product": "MIT krb5 (Kerberos 5)",
+      "severity": "Critical",
+      "summary": "In MIT krb5 (Kerberos 5) 1.22.4, an authenticated attacker can cause kadmind to free an invalid pointer during a password-change request. MIT released 1.22.5 on 18 December to fix the regression and urges operators on 1.22.4 to upgrade.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155441",
+      "versions": "1.22.4"
+    },
+    {
+      "cvss": 9.8,
+      "id": "CVE-2026-155756",
+      "plain": "ConnectWise backup agents can be fooled into trusting an attacker, who can then run commands, so update every agent now.",
+      "product": "ConnectWise R1Soft Server Backup Manager / Continuity Backup",
+      "severity": "Critical",
+      "summary": "Predictable pseudorandom values in the R1Soft Server Backup and Continuity Backup agent authentication process may let an unauthenticated remote party authenticate as a trusted Backup Manager and execute commands with the agent's privileges. Fixed in 6.18.8.275 (Linux) and 6.18.8.274 (Windows); restrict TCP port 1167 until patched.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155756",
+      "versions": "prior to 6.18.8"
+    },
+    {
+      "cvss": 9.8,
+      "id": "CVE-2026-91974",
+      "plain": "Xen Orchestra update service lets a stranger take full control of the appliance, so upgrade it straight away.",
+      "product": "Vatesfr Xen-Orchestra",
+      "severity": "Critical",
+      "summary": "xoa-updater before 0.53.0, the Xen Orchestra Appliance update service, lacks authentication on its /api/updater WebSocket endpoint, letting an unauthenticated attacker install an arbitrary package and execute code as root. Published 19 December; upgrade to 0.53.0 or later.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91974",
+      "versions": "before 0.53.0"
+    },
+    {
+      "cvss": 9.1,
+      "id": "CVE-2026-155716",
+      "plain": "HPE server management controllers can be taken over by a privileged user, so update the iLO firmware now.",
+      "product": "HPE Integrated Lights-Out 7 (iLO 7)",
+      "severity": "Critical",
+      "summary": "A vulnerability in HPE Integrated Lights-Out 7 (iLO 7) Firmware Update Manager may allow an authenticated privileged user to cause memory corruption through a specially crafted firmware package, potentially leading to arbitrary code execution or denial of service. HPE's fixed iLO 7 firmware is 1.27 or later.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155716",
+      "versions": "1.19.00-1.25.02"
+    }
+  ]
+}

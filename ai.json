@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "items": [
     {
-      "name": "Gemini Helium",
-      "summary": "Google's new fast, midrange Gemini model replaces Hydrogen for high-volume workloads, parallel subagents and complex everyday tasks, rolling out in the Gemini API, AI Studio, Antigravity and the Gemini app. Google says it matches Hydrogen's top intelligence at default thinking while using over 40% fewer output tokens.",
-      "plain": "A faster, cheaper Google AI for everyday business work and automated tasks, so teams can run more AI jobs without paying frontier-model prices.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png"
+      "image": "https://storage.ghost.io/c/78/0b/780ba906-b1a7-4bf0-873c-bdd5c32e5331/content/images/size/w1200/2026/12/meta-muse-glimmer-15-1219-hero.png",
+      "name": "Meta Muse Glimmer 1.5",
+      "plain": "A capable AI assistant for coding and office work that runs on a company's own computers, so sensitive data need not leave the building.",
+      "summary": "Meta released Muse Glimmer 1.5 on 18 December, a 30-billion-parameter open-weight multimodal model under Apache 2.0 built for coding and agent work on a Mac or PC with a single consumer GPU. It ships with quantized checkpoints and the open-source muse-inference engine for local deployment.",
+      "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
     },
     {
-      "name": "GPT-Live-1.2",
-      "summary": "OpenAI's new voice model can listen, speak and see live video or a shared screen at the same time, and is now the default voice model for paid ChatGPT plans. It is also available to developers in the OpenAI API for building voice agents.",
-      "plain": "ChatGPT voice can now watch what you show it while you talk, which helps with support, training and hands-free guidance.",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill"
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
+      "name": "Google Gemini Helium",
+      "plain": "Google's everyday workhorse AI model, made faster and cheaper to run for businesses automating large volumes of routine tasks.",
+      "summary": "Google introduced Gemini Helium on 18 December as the faster, more efficient successor to Gemini Hydrogen for high-volume workloads, parallel subagents and complex everyday tasks. It is rolling out in the Gemini API, Google AI Studio, Antigravity, the Gemini app and Gemini for business.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
     },
     {
-      "name": "Muse Glimmer 1.5",
-      "summary": "Meta's 30B open-weight multimodal model, released under Apache 2.0, runs coding and agent work locally on a Mac or PC with a single consumer GPU. It accepts image and video input and ships with quantized variants and an open-source local inference package.",
-      "plain": "A free-to-use AI that runs on your own computer for coding help, so sensitive code does not need to leave the machine.",
-      "url": "https://www.allthingsmuse.com/articles/meta-releases-muse-glimmer-1-5/",
-      "image": "https://www.allthingsmuse.com/cover-meta-releases-muse-glimmer-1-5.webp"
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+      "name": "OpenAI GPT-Live-1.2",
+      "plain": "A voice assistant that can watch what you show it and talk you through a task in real time, useful for support and field work.",
+      "summary": "OpenAI released GPT-Live-1.2 on 18 December, a voice model that can listen, speak and see live camera or screen-share video at the same time. It is now the default voice model for paid ChatGPT plans, powers voice in Codex, and is available in the OpenAI API.",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/"
     },
     {
-      "name": "Mistral 5 Flash",
-      "summary": "Mistral's preview open-weight model, built with NVIDIA's Nemotron Coalition, aims to match leading open models from DeepSeek, GLM and Qwen at a smaller size. Weights are on Hugging Face, with preview APIs on the Mistral platform and OpenRouter.",
-      "plain": "A strong open AI model companies can run or customise themselves, giving them more control than a closed service.",
-      "url": "https://mistral.ai/news/mistral-5/",
-      "image": "https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg"
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/nvidia/Nemotron-Labs-Cascade-3-30B-A3B.png",
+      "name": "NVIDIA Nemotron-Labs Cascade-3",
+      "plain": "An open AI model businesses can run themselves to help software teams write and fix code, without depending on a hosted service.",
+      "summary": "NVIDIA released Nemotron-Labs Cascade-3 on 18 December, an open 30B mixture-of-experts model with about 3B active parameters aimed at agentic coding. Weights are on Hugging Face under the OpenMDW 1.1 licence, with support for common coding-agent harnesses.",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
     },
     {
-      "name": "Gemini Titanium",
-      "summary": "Google's frontier cybersecurity model, announced Dec 16, is built for vulnerability discovery, patching, malware analysis and security operations. Access is restricted to vetted partners through the Fairwind Beacon tier rather than the public.",
-      "plain": "A specialist AI for finding and fixing security weaknesses, available only to vetted defenders so it is harder to misuse.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png"
+      "image": "https://docs.mistral.ai/og/en/inference/image.png",
+      "name": "Mistral 5 Nano and Flash",
+      "plain": "European open AI models a business can host itself for document and coding work, an alternative to US and Chinese providers.",
+      "summary": "Mistral previewed Mistral 5 Nano and Mistral 5 Flash on 17 December, open-weight mixture-of-experts models built jointly with NVIDIA that take text and image input. Nano targets high-volume, cost-sensitive work, while Flash balances capability, speed and cost for agentic and coding workloads.",
+      "url": "https://docs.mistral.ai/inference"
     }
   ]
 }

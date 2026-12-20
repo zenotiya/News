@@ -5,37 +5,37 @@
   "worst_cvss": 10.0,
   "priorities": [
     {
-      "id": "CVE-2026-155121",
+      "id": "CVE-2026-150577",
       "cvss": 10.0,
-      "summary": "Command injection in the NuPoint Unified Messaging component of Mitel MiCollab through 10.3 (10.3.0.18) lets an unauthenticated attacker execute arbitrary commands and achieve remote code execution. Fixed in MiCollab 10.3 HF1 (10.3.0.105).",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155121",
-      "plain": "Mitel MiCollab: an attacker with no login can take over the phone system server - upgrade to the fixed release now.",
-      "product": "Mitel MiCollab",
-      "versions": "through 10.3 (10.3.0.18)"
+      "summary": "Apache Traffic Server treats a request with two Transfer-Encoding: chunked header lines as having no body, so the body is parsed as further requests on the same connection (request smuggling). Fixed in 9.2.17 and 10.2.2 as part of a 39-flaw December security release.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150577",
+      "plain": "Apache Traffic Server can be tricked into mixing up web requests, so upgrade to the fixed release now.",
+      "product": "Apache Traffic Server",
+      "versions": "9.2.15-9.2.16 · 10.1.4-10.1.5 · 10.2.0-10.2.1"
     },
     {
-      "id": "CVE-2026-146868",
+      "id": "CVE-2026-155441",
       "cvss": 9.9,
-      "summary": "Unrestricted upload of a dangerous file type in the MiCollab Client Service of Mitel MiCollab and MiVoice Business Solution Virtual Instance lets an authenticated attacker run code as the web server. Actively exploited and in CISA KEV since Dec 18; fixed in MiCollab 10.3 HF1 and MiVB SVI R2.1.0.9-6.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
-      "plain": "Mitel MiCollab and MiVoice: a logged-in attacker can take over the server and it is being attacked - upgrade now.",
-      "product": "Mitel MiCollab / Mitel MiVoice Business Solution Virtual Instance (MiVB SVI)",
-      "versions": "MiCollab through 10.3 (10.3.0.18) · MiVB SVI through 2.1 (2.1.0.9)"
+      "summary": "In MIT krb5 (Kerberos 5) 1.22.4, an authenticated attacker can cause kadmind to free an invalid pointer during a password-change request. MIT released 1.22.5 on 18 December to fix the regression and urges operators on 1.22.4 to upgrade.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155441",
+      "plain": "MIT Kerberos login servers can be crashed or taken over by a signed-in user, so upgrade to the fixed release.",
+      "product": "MIT krb5 (Kerberos 5)",
+      "versions": "1.22.4"
     },
     {
-      "id": "CVE-2026-135113",
+      "id": "CVE-2026-155756",
       "cvss": 9.8,
-      "summary": "Pre-authentication heap overflow in the Samba AD DC LDAP server on 64-bit systems, present since Samba 4.0.0, may allow unauthenticated root code execution with no workaround. Fixed in Samba 4.25.4, 4.24.11 and 4.23.15.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135113",
-      "plain": "Samba domain controllers: an attacker with no login may take over the server - update Samba immediately.",
-      "product": "Samba",
-      "versions": "since 4.0.0 (AD DC, 64-bit)"
+      "summary": "Predictable pseudorandom values in the R1Soft Server Backup and Continuity Backup agent authentication process may let an unauthenticated remote party authenticate as a trusted Backup Manager and execute commands with the agent's privileges. Fixed in 6.18.8.275 (Linux) and 6.18.8.274 (Windows); restrict TCP port 1167 until patched.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155756",
+      "plain": "ConnectWise backup agents can be fooled into trusting an attacker, who can then run commands, so update every agent now.",
+      "product": "ConnectWise R1Soft Server Backup Manager / Continuity Backup",
+      "versions": "prior to 6.18.8"
     }
   ],
   "model": {
-    "name": "Gemini Helium",
-    "summary": "Google's new fast, midrange Gemini model replaces Hydrogen for high-volume workloads, parallel subagents and complex everyday tasks, rolling out in the Gemini API, AI Studio, Antigravity and the Gemini app. Google says it matches Hydrogen's top intelligence at default thinking while using over 40% fewer output tokens.",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-    "plain": "A faster, cheaper Google AI for everyday business work and automated tasks, so teams can run more AI jobs without paying frontier-model prices."
+    "name": "Meta Muse Glimmer 1.5",
+    "summary": "Meta released Muse Glimmer 1.5 on 18 December, a 30-billion-parameter open-weight multimodal model under Apache 2.0 built for coding and agent work on a Mac or PC with a single consumer GPU. It ships with quantized checkpoints and the open-source muse-inference engine for local deployment.",
+    "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+    "plain": "A capable AI assistant for coding and office work that runs on a company's own computers, so sensitive data need not leave the building."
   }
 }

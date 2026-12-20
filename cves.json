@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "items": [
     {
-      "id": "CVE-2026-155121",
-      "summary": "Command injection in the NuPoint Unified Messaging component of Mitel MiCollab through 10.3 (10.3.0.18) lets an unauthenticated attacker execute arbitrary commands and achieve remote code execution. Fixed in MiCollab 10.3 HF1 (10.3.0.105).",
-      "plain": "Mitel MiCollab: an attacker with no login can take over the phone system server - upgrade to the fixed release now.",
-      "product": "Mitel MiCollab",
-      "versions": "through 10.3 (10.3.0.18)",
       "cvss": 10.0,
+      "id": "CVE-2026-150577",
+      "plain": "Apache Traffic Server can be tricked into mixing up web requests, so upgrade to the fixed release now.",
+      "product": "Apache Traffic Server",
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155121"
+      "summary": "Apache Traffic Server treats a request with two Transfer-Encoding: chunked header lines as having no body, so the body is parsed as further requests on the same connection (request smuggling). Fixed in 9.2.17 and 10.2.2 as part of a 39-flaw December security release.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150577",
+      "versions": "9.2.15-9.2.16 · 10.1.4-10.1.5 · 10.2.0-10.2.1"
     },
     {
-      "id": "CVE-2026-146868",
-      "summary": "Unrestricted upload of a dangerous file type in the MiCollab Client Service of Mitel MiCollab and MiVoice Business Solution Virtual Instance lets an authenticated attacker run code as the web server. Actively exploited and in CISA KEV since Dec 18; fixed in MiCollab 10.3 HF1 and MiVB SVI R2.1.0.9-6.",
-      "plain": "Mitel MiCollab and MiVoice: a logged-in attacker can take over the server and it is being attacked - upgrade now.",
-      "product": "Mitel MiCollab / Mitel MiVoice Business Solution Virtual Instance (MiVB SVI)",
-      "versions": "MiCollab through 10.3 (10.3.0.18) · MiVB SVI through 2.1 (2.1.0.9)",
       "cvss": 9.9,
+      "id": "CVE-2026-155441",
+      "plain": "MIT Kerberos login servers can be crashed or taken over by a signed-in user, so upgrade to the fixed release.",
+      "product": "MIT krb5 (Kerberos 5)",
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868"
+      "summary": "In MIT krb5 (Kerberos 5) 1.22.4, an authenticated attacker can cause kadmind to free an invalid pointer during a password-change request. MIT released 1.22.5 on 18 December to fix the regression and urges operators on 1.22.4 to upgrade.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155441",
+      "versions": "1.22.4"
     },
     {
-      "id": "CVE-2026-135113",
-      "summary": "Pre-authentication heap overflow in the Samba AD DC LDAP server on 64-bit systems, present since Samba 4.0.0, may allow unauthenticated root code execution with no workaround. Fixed in Samba 4.25.4, 4.24.11 and 4.23.15.",
-      "plain": "Samba domain controllers: an attacker with no login may take over the server - update Samba immediately.",
-      "product": "Samba",
-      "versions": "since 4.0.0 (AD DC, 64-bit)",
       "cvss": 9.8,
+      "id": "CVE-2026-155756",
+      "plain": "ConnectWise backup agents can be fooled into trusting an attacker, who can then run commands, so update every agent now.",
+      "product": "ConnectWise R1Soft Server Backup Manager / Continuity Backup",
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135113"
+      "summary": "Predictable pseudorandom values in the R1Soft Server Backup and Continuity Backup agent authentication process may let an unauthenticated remote party authenticate as a trusted Backup Manager and execute commands with the agent's privileges. Fixed in 6.18.8.275 (Linux) and 6.18.8.274 (Windows); restrict TCP port 1167 until patched.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155756",
+      "versions": "prior to 6.18.8"
     },
     {
-      "id": "CVE-2026-143945",
-      "summary": "Use-after-free in the V8 JSON parser bundled with Node.js 26 lets a remote unauthenticated attacker who can submit JSON crash the process and, under specific conditions, run code on the server. Fixed in Node.js 26.15.1; Node.js 22 and 24 are not affected.",
-      "plain": "Node.js 26 apps: an attacker sending crafted data may crash or take over the app - upgrade and restart services.",
-      "product": "Node.js",
-      "versions": "26.0.0-26.15.0 · 27 alpha through 27.0.0-alpha.0.3.0",
       "cvss": 9.8,
+      "id": "CVE-2026-91974",
+      "plain": "Xen Orchestra update service lets a stranger take full control of the appliance, so upgrade it straight away.",
+      "product": "Vatesfr Xen-Orchestra",
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143945"
+      "summary": "xoa-updater before 0.53.0, the Xen Orchestra Appliance update service, lacks authentication on its /api/updater WebSocket endpoint, letting an unauthenticated attacker install an arbitrary package and execute code as root. Published 19 December; upgrade to 0.53.0 or later.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91974",
+      "versions": "before 0.53.0"
     },
     {
-      "id": "CVE-2026-128891",
-      "summary": "Externally controlled format string in IBM Netezza Appliance lets a remote unauthenticated attacker execute arbitrary code, rated CVSS 9.8 by IBM. Affected components include CallHome, NPS, Cyclops and Platform; IBM lists fixed releases and no workarounds.",
-      "plain": "IBM Netezza Appliance: an attacker with no login can run code on the appliance - apply IBM's fixed releases now.",
-      "product": "IBM Netezza Appliance",
-      "versions": "CallHome 1.0.0.0-1.0.2.7 · NPS 11.3.0.2-IF2-11.3.1.5 · Cyclops 11.3.0.2-IF2-11.3.1.5 · Platform 1.0.0.0-1.0.2.0 SP04",
-      "cvss": 9.8,
+      "cvss": 9.1,
+      "id": "CVE-2026-155716",
+      "plain": "HPE server management controllers can be taken over by a privileged user, so update the iLO firmware now.",
+      "product": "HPE Integrated Lights-Out 7 (iLO 7)",
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128891"
+      "summary": "A vulnerability in HPE Integrated Lights-Out 7 (iLO 7) Firmware Update Manager may allow an authenticated privileged user to cause memory corruption through a specially crafted firmware package, potentially leading to arbitrary code execution or denial of service. HPE's fixed iLO 7 firmware is 1.27 or later.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155716",
+      "versions": "1.19.00-1.25.02"
     }
   ]
 }
