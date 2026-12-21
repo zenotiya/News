@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-20",
-  "count": 80,
+  "updated": "2026-12-21",
+  "count": 81,
   "items": [
+    {
+      "date": "2026-12-21",
+      "topic": "Mobile security",
+      "title": "Android Verified Boot (AVB) and rollback protection",
+      "what": "vbmeta signatures chain trust from bootloader to boot/system/vendor partitions, rollback indexes in tamper-evident storage stop flashing an older signed-but-vulnerable build, and relocking with a custom key (Pixel-style) is different from unlocking -",
+      "takeaway": "in mobile assessments check verified-boot state (green/yellow/orange/red), whether the bootloader is locked, security patch level vs rollback index, and treat an unlocked/orange device holding corporate data as a finding even if MDM says compliant"
+    },
     {
       "date": "2026-12-20",
       "topic": "DFIR",

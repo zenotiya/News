@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-21",
+  "title": "Morning Cybersecurity Digest",
+  "subtitle": "Monday, December 21 - Here's what's worth your attention today.",
+  "sections": [
+    {
+      "title": "Act on Today",
+      "items": [
+        {
+          "title": "Mitel MiCollab: 8 exploited flaws, CISA KEV deadline falls today, Dec 21",
+          "severity": "Critical",
+          "summary": "Mitel confirmed eight MiCollab flaws are being exploited, led by CVE-2026-146868 (CVSS 9.9, authenticated file upload to code execution, also hitting MiVB SVI) and CVE-2026-146888 (CVSS 9.0, unauthenticated command injection needing a known active conference ID). CISA added all eight to KEV on Dec 18 with a Dec 21 federal deadline.",
+          "details": "Advisory MISA-2026-0015 lists 15 CVEs in total. Affected: MiCollab 10.3 (10.3.0.18) and earlier, MiVB SVI R2.1.0.9-5 and earlier. November's MISA-2026-0012 patch does not close these.",
+          "action": "Upgrade MiCollab to 10.3 HF1 (10.3.0.105) and MiVB SVI to R2.1.0.9-6, remove internet exposure where possible, and hunt for compromise on any server that was reachable since early December.",
+          "url": "https://otecosystem.com/mitel-micollab-exploited-cve-2026-146888/",
+          "image": "https://townerkc.com/wp-content/uploads/2023/07/A4-MiVB-720x480-1.png"
+        },
+        {
+          "title": "SonicWall SMA 1000 auth bypass CVE-2026-152654 (CVSS 9.8), suspected exploit attempts",
+          "severity": "Critical",
+          "summary": "SonicWall advisory SNWLID-2026-0024 (Dec 17) covers an authentication bypass in the SMA 1000 management console REST API on 12.4.x firmware. A remote attacker who can reach the management interface can read the configuration and change security settings without a password; SonicWall reports suspected exploitation attempts, with customer compromise unconfirmed.",
+          "details": "Affected models 6210, 7210 and 8200v on 12.4.3-03670 and older 12.4.x builds. The 12.5.x line and SMA 100 Series are not affected. Not in CISA KEV as of Dec 21 checks.",
+          "action": "Install platform hotfix 12.4.3-04052 or later, export logs and config first if TCP 8443 was ever reachable from untrusted networks, and keep management and SSH closed except to admin networks.",
+          "url": "https://patronum.si/blog/sonicwall-sma1000-management-api-auth-bypass",
+          "image": "https://cdn.blueally.com/sonicguard/images/sma/sma7200/sma7200-front.jpg"
+        },
+        {
+          "title": "Acronis Backup cPanel plugin: 2 exploited privilege-escalation flaws on KEV",
+          "severity": "High",
+          "summary": "CVE-2026-152070 and CVE-2026-152079 (both CVSS 8.8) in the Acronis Backup plugin for cPanel and WHM on Linux were exploited in limited, targeted attacks, Acronis said Dec 17. CISA added both to KEV on Dec 18, federal due date Jan 1, 2027.",
+          "details": "Both let a low-privileged local user escalate privileges on shared hosting servers. HF6 build 1.9.3.1040 (Dec 18) also fixes three more flaws, including two more high-severity local privilege escalations.",
+          "action": "Update 1.9.3 hosts to build 1.9.3.1040, follow Acronis rollback guidance for 1.9.4 hosts, and rotate the plugin API client credentials if compromise is suspected.",
+          "url": "https://breachnews.com/cyber-attacks/acronis-cpanel-backup-plugin-cve-2026-152070-cve-2026-152079/",
+          "image": "https://blog.ptisp.pt/wp-content/uploads/2019/07/8-Acronis-Backup-PTisp-Operation-Log-1024x397.png"
+        }
+      ]
+    },
+    {
+      "title": "Breaches & Ransomware",
+      "items": [
+        {
+          "title": "Syntax claims 450,000+ Bolttech records, Dec 25 publication threat (unverified)",
+          "severity": "High",
+          "summary": "On Dec 20 the Syntax group listed Singapore-headquartered insurtech Bolttech on its leak site, claiming a 34 MB dataset with more than 450,000 records tied to its embedded-insurance partners. Bolttech had not publicly confirmed any incident as of Dec 21 reporting.",
+          "details": "Trackers recorded the listing at 06:30 UTC on Dec 20 with a Dec 25 publication countdown. Claimed fields in partner reporting include identities, contact details, dates of birth, banking details, orders and invoices; none of it is independently verified.",
+          "action": "Partners selling Bolttech-backed cover should ask Bolttech directly whether their customer data is in scope and brief support teams for targeted insurance scams.",
+          "url": "https://neononsecurity.com/article/syntax-ransomware-lists-bolttech-global-insurtech",
+          "image": "https://cdn-res.keymedia.com/cms/images/us/024/0305_638682924128142422.png"
+        },
+        {
+          "title": "2027 Dataleaks claims IQVIA employee and finance archive (unverified)",
+          "severity": "High",
+          "summary": "The 2027 Dataleaks group listed iqvia.com, claiming an archive with 56,934 personnel rows covering more than 55,000 employee IDs and work emails, plus expense and payables ledgers with 470,126 and 99,704 entries. IQVIA has not confirmed an incident.",
+          "details": "Ransomware.live first recorded the listing Dec 18; trackers resurfaced it Dec 20. The claim names no Social Security numbers, bank accounts or patient records, and no data size or deadline was given.",
+          "action": "Treat IQVIA staff and vendor contact data as potentially circulating for phishing; sponsors should ask IQVIA for a direct statement before sharing trial data through new channels.",
+          "url": "https://securlabs.org/incident/rw_d73931c819ef34f1",
+          "image": "https://content.i4cp.com/images/image_uploads/0000/4486/hero-IQVIA_Building_Hero.jpg?1597304626"
+        },
+        {
+          "title": "Rhysida claims 867 GB from Neptune Marine, offered for 30 BTC (unverified)",
+          "severity": "High",
+          "summary": "Rhysida listed Dutch maritime contractor Neptune Marine on Dec 20, claiming 315,097 files totalling 867 GB including project and HR archives and financial administration for 15+ legal entities. The company has not publicly confirmed a breach.",
+          "details": "The listing claims 393 personnel folders and about 900 scanned identity documents among the files, with the dataset offered to a single buyer for 30 BTC on a roughly seven-day countdown. All figures are the group's claim.",
+          "action": "Shipyard and offshore partners should watch for invoice and payroll fraud using Neptune Marine letterheads and verify bank-detail changes by phone.",
+          "url": "https://undercodenews.com/rhysida-ransomware-group-claims-867-gb-data-theft-from-dutch-maritime-contractor-neptune-marine-video/",
+          "image": "https://118.wpcdnnode.com/neptunemarine.com/wp-content/uploads/2025/09/dji_20250228132142_0018_d-scaled-1-scaled.jpg"
+        }
+      ]
+    },
+    {
+      "title": "India",
+      "items": [
+        {
+          "title": "Bank of Maharashtra heist update: Rs.9 crore frozen, maker-checker and OTP tampered",
+          "severity": "Critical",
+          "summary": "Pune police said on Dec 20 that Rs.9 crore of the Rs.92.54 crore siphoned from Bank of Maharashtra has been traced and frozen, with Rs.2.5 crore returned to original accounts after incomplete transactions. Attackers tampered with the maker-checker system and OTP facility between Dec 14 and 17.",
+          "details": "The money moved in 1,113 transactions to accounts in 57 banks, through 10 to 15 layers traced so far. BCCI said its full Rs.3.92 crore debit was reversed. The fraud surfaced after a corporate customer spotted an unauthorised Rs.4.5 lakh debit.",
+          "action": "Corporate banking customers should reconcile MahaPay beneficiaries and maker-checker mappings now; banks should audit admin-privilege changes and OTP diversion paths, not just customer credentials.",
+          "url": "https://www.thehindubusinessline.com/money-and-banking/bank-of-maharashtra-cyber-heist-9-crore-frozen-25-crore-returns-to-original-accounts/article71839154.ece",
+          "image": "https://d2zfbyesi0qka0.cloudfront.net/wp-content/uploads/2025/08/bom.jpg"
+        },
+        {
+          "title": "Wockhardt repeats ransomware disclosure; scope still undisclosed",
+          "severity": "High",
+          "summary": "Mumbai drugmaker Wockhardt told stock exchanges again on Dec 18 that ransomware hit its IT infrastructure, reiterating its Dec 7 awareness date, with containment, restoration and outside experts under way. It has not named the group, affected systems, or whether data was taken.",
+          "details": "The Dec 18 update is a repeat confirmation, not a second attack. Manufacturing impact, patient or research data exposure, and recovery milestones remain undisclosed in both filings.",
+          "action": "Pharma suppliers and distributors should confirm order and payment channels with Wockhardt contacts directly and watch for lookalike-domain invoice fraud.",
+          "url": "https://medicaldialogues.in/news/industry/pharma/wockhardt-confirms-ransomware-attack-on-it-infrastructure-185656",
+          "image": "https://jll-global-gdim-res.cloudinary.com/image/upload/c_fill,h_600,w_1200/v1505557655/IN_ML20170916/Wockhardt_7743_20170916_007.jpg"
+        },
+        {
+          "title": "Bhopal police bust mule account and SIM network, Delhi agent arrested",
+          "severity": "Medium",
+          "summary": "State cyber police and Ayodhya Nagar police busted a network trading mule bank accounts and SIM cards used by cyber fraudsters, arresting a 36-year-old Delhi-based agent on Sunday, Dec 20. Police say he procured details of about 50 bank accounts and 30 to 40 SIM cards in other people's names.",
+          "details": "The network has links to Delhi, Dehradun, Punjab and Nepal, including a Nepal-based virtual WhatsApp number. Investigation continues into fake document sources and final beneficiaries.",
+          "action": "Never rent out a bank account or SIM for commission; accounts used to layer fraud proceeds face freezes and criminal liability even if the holder never spoke to a victim.",
+          "url": "https://www.freepressjournal.in/amp/bhopal/mule-bank-account-sim-card-network-busted-in-bhopal-delhi-based-agent-arrested-nepal-link-emerges",
+          "image": "https://etvbharatimages.akamaized.net/etvbharat/prod-images/768-512-9367685-thumbnail-3x2-a.jpg??imwidth=1200"
+        }
+      ]
+    }
+  ]
+}
