@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-21",
+  "items": [
+    {
+      "id": "CVE-2026-155980",
+      "summary": "An unauthenticated OS command injection in the TRENDnet TEW-921DAP access point (ezmesh_connect.lua, dpp_info argument) was published 20 December with public exploit code and no fixed firmware. Isolate the management interface from untrusted networks until TRENDnet ships a fix.",
+      "cvss": 10.0,
+      "severity": "Critical",
+      "plain": "TRENDnet wireless access points can be taken over by a stranger, so keep them off untrusted networks until a fix appears.",
+      "product": "TRENDnet TEW-921DAP",
+      "versions": "firmware 2.13B02 · 2.18B03",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155980"
+    },
+    {
+      "id": "CVE-2026-146868",
+      "summary": "An arbitrary file upload in the MiCollab Client Service lets an authenticated attacker execute code on Mitel MiCollab and MiVB SVI; Mitel confirms active exploitation and CISA KEV set a 21 December deadline. Upgrade MiCollab to 10.3 HF1 (10.3.0.105) and MiVB SVI to R2.1.0.9-6, and hunt for compromise.",
+      "cvss": 9.9,
+      "severity": "Critical",
+      "plain": "Mitel phone-system servers are being broken into in real attacks, so upgrade them today and check for intruders.",
+      "product": "Mitel MiCollab / MiVoice Business Solution Virtual Instance (MiVB SVI)",
+      "versions": "MiCollab through 10.3 (10.3.0.18) · MiVB SVI through R2.1.0.9-5",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868"
+    },
+    {
+      "id": "CVE-2026-152654",
+      "summary": "An authentication bypass in the SonicWall SMA 1000 management console REST API on 12.4.x firmware lets a remote attacker read the configuration and change security settings without a password; SonicWall reports suspected exploitation attempts. Install platform hotfix 12.4.3-04052 or later and restrict management access.",
+      "cvss": 9.8,
+      "severity": "Critical",
+      "plain": "SonicWall remote-access appliances can be reconfigured by a stranger without a password, so install the hotfix now.",
+      "product": "SonicWall SMA 1000 Series",
+      "versions": "12.4.3-03670 and older 12.4.x",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654"
+    },
+    {
+      "id": "CVE-2026-108370",
+      "summary": "A deserialization flaw in IBM TRIRIGA Application Platform allows a remote unauthenticated attacker to execute arbitrary code; IBM published the advisory on 17 December with no workaround. Upgrade to 5.0.11 or later, or restrict network access until upgraded.",
+      "cvss": 9.8,
+      "severity": "Critical",
+      "plain": "IBM workplace-management servers can be taken over by a stranger, so upgrade them or lock down access now.",
+      "product": "IBM TRIRIGA Application Platform",
+      "versions": "5.0.0-5.0.10",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108370"
+    },
+    {
+      "id": "CVE-2026-156125",
+      "summary": "Grokability Snipe-IT before 8.8.1 has an authentication bypass in remote-user login when the configured header name is HTTP_-prefixed, letting an unauthenticated attacker sign in as any user including a superuser, skipping MFA and audit logging. Upgrade to 8.8.1 or later, or disable remote-user login until patched.",
+      "cvss": 9.8,
+      "severity": "Critical",
+      "plain": "Snipe-IT asset registers can be entered as an admin without a password in some setups, so upgrade to the fixed release.",
+      "product": "Grokability Snipe-IT",
+      "versions": "before 8.8.1",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156125"
+    }
+  ]
+}

@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "items": [
     {
-      "image": "https://storage.ghost.io/c/78/0b/780ba906-b1a7-4bf0-873c-bdd5c32e5331/content/images/size/w1200/2026/12/meta-muse-glimmer-15-1219-hero.png",
-      "name": "Meta Muse Glimmer 1.5",
-      "plain": "A capable AI assistant for coding and office work that runs on a company's own computers, so sensitive data need not leave the building.",
-      "summary": "Meta released Muse Glimmer 1.5 on 18 December, a 30-billion-parameter open-weight multimodal model under Apache 2.0 built for coding and agent work on a Mac or PC with a single consumer GPU. It ships with quantized checkpoints and the open-source muse-inference engine for local deployment.",
-      "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+      "name": "Prime Intellect INTELLECT-4",
+      "summary": "Prime Intellect released INTELLECT-4 on 18 December, a 284B-parameter open-weight mixture-of-experts model with 13B active parameters, post-trained from DeepSeek-V4-Flash-Base for long-running agent work. Weights are on Hugging Face under the MIT licence alongside its open training and agent stack.",
+      "plain": "An open AI model companies can run and adapt themselves for long, multi-step coding and office tasks without depending on a closed vendor.",
+      "url": "https://www.primeintellect.ai/blog/intellect-4",
+      "image": "https://www.primeintellect.ai/blog/intellect-4/cover.jpg?v=aed4d9016b1f"
     },
     {
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
-      "name": "Google Gemini Helium",
-      "plain": "Google's everyday workhorse AI model, made faster and cheaper to run for businesses automating large volumes of routine tasks.",
-      "summary": "Google introduced Gemini Helium on 18 December as the faster, more efficient successor to Gemini Hydrogen for high-volume workloads, parallel subagents and complex everyday tasks. It is rolling out in the Gemini API, Google AI Studio, Antigravity, the Gemini app and Gemini for business.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+      "name": "Google Gemini Titanium",
+      "summary": "Google introduced Gemini Titanium on 16 December, a frontier model built for cybersecurity work including vulnerability discovery, patching, penetration testing and malware analysis. Access is limited to vetted defenders through the new Fairwind Beacon tier, with no mainstream release planned.",
+      "plain": "A specialist AI for security teams to find and fix software flaws faster, kept to vetted defenders because the same skills could be misused.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png"
     },
     {
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
-      "name": "OpenAI GPT-Live-1.2",
-      "plain": "A voice assistant that can watch what you show it and talk you through a task in real time, useful for support and field work.",
-      "summary": "OpenAI released GPT-Live-1.2 on 18 December, a voice model that can listen, speak and see live camera or screen-share video at the same time. It is now the default voice model for paid ChatGPT plans, powers voice in Codex, and is available in the OpenAI API.",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+      "name": "Thinking Machines Inkling Interaction",
+      "summary": "Thinking Machines Lab opened a limited preview of Inkling Interaction on 17 December, a real-time model that listens, watches video or a shared screen, talks, and forks background tasks without breaking the conversation. A free US playground is open and developers can join the API waitlist.",
+      "plain": "An AI you can talk to naturally while it watches your screen and quietly gets on with tasks in the background, useful for support and hands-on work.",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "image": "https://thinkingmachines.ai/news/inkling-interaction/images/cover-social.jpg"
     },
     {
-      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/nvidia/Nemotron-Labs-Cascade-3-30B-A3B.png",
-      "name": "NVIDIA Nemotron-Labs Cascade-3",
-      "plain": "An open AI model businesses can run themselves to help software teams write and fix code, without depending on a hosted service.",
-      "summary": "NVIDIA released Nemotron-Labs Cascade-3 on 18 December, an open 30B mixture-of-experts model with about 3B active parameters aimed at agentic coding. Weights are on Hugging Face under the OpenMDW 1.1 licence, with support for common coding-agent harnesses.",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+      "name": "ByteDance Seedance 2.6",
+      "summary": "ByteDance announced Seedance 2.6 on 16 December in flagship and Flash tiers, its latest video generation model with native 4K on the flagship and clips of up to 30 seconds with synchronised sound. It reached CapCut and third-party platforms in the days after launch.",
+      "plain": "A video-making AI that turns a written brief into short, polished clips with sound, cutting the cost and time of marketing and training videos.",
+      "url": "https://www.heygen.com/en-in/models/seedance-2-6",
+      "image": "https://www.imaci.am/promo/seedance-2-6/banner-en.webp"
     },
     {
-      "image": "https://docs.mistral.ai/og/en/inference/image.png",
-      "name": "Mistral 5 Nano and Flash",
-      "plain": "European open AI models a business can host itself for document and coding work, an alternative to US and Chinese providers.",
-      "summary": "Mistral previewed Mistral 5 Nano and Mistral 5 Flash on 17 December, open-weight mixture-of-experts models built jointly with NVIDIA that take text and image input. Nano targets high-volume, cost-sensitive work, while Flash balances capability, speed and cost for agentic and coding workloads.",
-      "url": "https://docs.mistral.ai/inference"
+      "name": "DeepSeek-V4.1-Flash-1214",
+      "summary": "DeepSeek updated its V4.1 Flash model to the 1214 checkpoint on 14 December, adding parallel tool calls and long-horizon computer use for agent work. It replaced the previous version across the DeepSeek app, website and API, with MIT-licensed weights on Hugging Face.",
+      "plain": "A low-cost open AI assistant that can operate a computer and complete multi-step office tasks, which businesses can also run under their own control.",
+      "url": "https://api-docs.deepseek.com/news/news261214/",
+      "image": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg"
     }
   ]
 }
