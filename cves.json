@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "items": [
     {
-      "id": "CVE-2026-155980",
-      "summary": "An unauthenticated OS command injection in the TRENDnet TEW-921DAP access point (ezmesh_connect.lua, dpp_info argument) was published 20 December with public exploit code and no fixed firmware. Isolate the management interface from untrusted networks until TRENDnet ships a fix.",
+      "id": "CVE-2026-131524",
+      "summary": "A heap-based buffer overflow in the VPN web server of Cisco Secure Firewall ASA and FTD Software lets an unauthenticated remote attacker execute code as root or crash the device; Cisco says it was exploited in November and CISA added it to KEV on 16 December. Upgrade to the September 2026 hardening fixed releases or later for your train, with no workaround available.",
       "cvss": 10.0,
       "severity": "Critical",
-      "plain": "TRENDnet wireless access points can be taken over by a stranger, so keep them off untrusted networks until a fix appears.",
-      "product": "TRENDnet TEW-921DAP",
-      "versions": "firmware 2.13B02 · 2.18B03",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155980"
+      "plain": "Cisco firewalls with remote-access VPN can be taken over by a stranger in real attacks, so upgrade them and check for intruders.",
+      "product": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software / Cisco Secure Firewall Threat Defense (FTD) Software",
+      "versions": "ASA 9.16-9.24 · FTD 7.0-10.1 (pre-hardening builds)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524"
     },
     {
-      "id": "CVE-2026-146868",
-      "summary": "An arbitrary file upload in the MiCollab Client Service lets an authenticated attacker execute code on Mitel MiCollab and MiVB SVI; Mitel confirms active exploitation and CISA KEV set a 21 December deadline. Upgrade MiCollab to 10.3 HF1 (10.3.0.105) and MiVB SVI to R2.1.0.9-6, and hunt for compromise.",
-      "cvss": 9.9,
+      "id": "CVE-2026-120017",
+      "summary": "Insufficient verification of SAML authentication assertions in SAP NetWeaver AS ABAP and ABAP Platform lets an unauthenticated attacker forge a response and impersonate any ABAP user, including privileged accounts; exploitation was detected in December and CISA added it to KEV on 16 December. Apply SAP Security Note 3849308 and audit logins.",
+      "cvss": 10.0,
       "severity": "Critical",
-      "plain": "Mitel phone-system servers are being broken into in real attacks, so upgrade them today and check for intruders.",
-      "product": "Mitel MiCollab / MiVoice Business Solution Virtual Instance (MiVB SVI)",
-      "versions": "MiCollab through 10.3 (10.3.0.18) · MiVB SVI through R2.1.0.9-5",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868"
+      "plain": "SAP business systems can be entered as a privileged user without a password, so apply the SAP fix and audit logins.",
+      "product": "SAP NetWeaver AS ABAP and ABAP Platform",
+      "versions": "SAP_BASIS 702 · 731 · 740 · 750-758 · 816 · 920-922",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017"
     },
     {
-      "id": "CVE-2026-152654",
-      "summary": "An authentication bypass in the SonicWall SMA 1000 management console REST API on 12.4.x firmware lets a remote attacker read the configuration and change security settings without a password; SonicWall reports suspected exploitation attempts. Install platform hotfix 12.4.3-04052 or later and restrict management access.",
+      "id": "CVE-2026-142383",
+      "summary": "A path traversal flaw in the Fortinet FortiWeb GUI lets a remote unauthenticated attacker bypass authentication and execute requests as an administrator; CISA added it to KEV on 16 December amid active exploitation. Upgrade to 8.0.6, 7.6.10, 7.4.14 or 7.2.13 or later for your branch and check for rogue admin accounts.",
       "cvss": 9.8,
       "severity": "Critical",
-      "plain": "SonicWall remote-access appliances can be reconfigured by a stranger without a password, so install the hotfix now.",
-      "product": "SonicWall SMA 1000 Series",
-      "versions": "12.4.3-03670 and older 12.4.x",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654"
+      "plain": "Fortinet web-protection appliances can be controlled as an administrator by a stranger, so upgrade and check for rogue accounts.",
+      "product": "Fortinet FortiWeb",
+      "versions": "8.0.2-8.0.5 · 7.6.5-7.6.9 · 7.4.10-7.4.13 · 7.2.12",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383"
     },
     {
-      "id": "CVE-2026-108370",
-      "summary": "A deserialization flaw in IBM TRIRIGA Application Platform allows a remote unauthenticated attacker to execute arbitrary code; IBM published the advisory on 17 December with no workaround. Upgrade to 5.0.11 or later, or restrict network access until upgraded.",
+      "id": "CVE-2026-143945",
+      "summary": "A use-after-free in the V8 JSON parser bundled with Node.js 26 lets malformed nested JSON corrupt process memory, enabling crashes and, as demonstrated to the project, remote code execution; the advisory was published 17 December. Upgrade Node.js 26 to 26.15.1 or later (27 alpha to 27.0.0-alpha.0.4.0) and restart every process.",
       "cvss": 9.8,
       "severity": "Critical",
-      "plain": "IBM workplace-management servers can be taken over by a stranger, so upgrade them or lock down access now.",
-      "product": "IBM TRIRIGA Application Platform",
-      "versions": "5.0.0-5.0.10",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108370"
+      "plain": "Node.js servers can be crashed or taken over through crafted data from strangers, so upgrade and restart every service.",
+      "product": "Node.js",
+      "versions": "26.0.0-26.15.0 · 27 alpha through 27.0.0-alpha.0.3.0",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143945"
     },
     {
-      "id": "CVE-2026-156125",
-      "summary": "Grokability Snipe-IT before 8.8.1 has an authentication bypass in remote-user login when the configured header name is HTTP_-prefixed, letting an unauthenticated attacker sign in as any user including a superuser, skipping MFA and audit logging. Upgrade to 8.8.1 or later, or disable remote-user login until patched.",
+      "id": "CVE-2026-156569",
+      "summary": "Webmin through 2.680 has an authentication bypass in miniserv's full PAM conversation login, published 21 December, that can let an unauthenticated remote attacker gain root command execution when PAM conversation logins and PAM-only users are enabled. Fix commits are upstream but no fixed tagged release was out as of 21 December, so restrict network access to the panel now.",
       "cvss": 9.8,
       "severity": "Critical",
-      "plain": "Snipe-IT asset registers can be entered as an admin without a password in some setups, so upgrade to the fixed release.",
-      "product": "Grokability Snipe-IT",
-      "versions": "before 8.8.1",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156125"
+      "plain": "Webmin server panels can be entered as the top administrator without a password, so restrict access until a fixed release arrives.",
+      "product": "Webmin",
+      "versions": "through 2.680",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156569"
     }
   ]
 }

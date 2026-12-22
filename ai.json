@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "items": [
     {
-      "name": "Prime Intellect INTELLECT-4",
-      "summary": "Prime Intellect released INTELLECT-4 on 18 December, a 284B-parameter open-weight mixture-of-experts model with 13B active parameters, post-trained from DeepSeek-V4-Flash-Base for long-running agent work. Weights are on Hugging Face under the MIT licence alongside its open training and agent stack.",
-      "plain": "An open AI model companies can run and adapt themselves for long, multi-step coding and office tasks without depending on a closed vendor.",
-      "url": "https://www.primeintellect.ai/blog/intellect-4",
-      "image": "https://www.primeintellect.ai/blog/intellect-4/cover.jpg?v=aed4d9016b1f"
+      "name": "Claude Opus 5.6",
+      "summary": "Anthropic launched Claude Opus 5.6 on 21 December, a substantial upgrade over Opus 5.5 for coding, analysis and design, available on the Claude Platform, AWS, Google Cloud and Microsoft Foundry. It ships with stronger safeguards, including a classifier that blocks help with pretraining large language models.",
+      "plain": "Anthropic's strongest everyday work model for demanding coding, analysis and design tasks that businesses can put straight into production workflows.",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "image": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg"
     },
     {
-      "name": "Google Gemini Titanium",
-      "summary": "Google introduced Gemini Titanium on 16 December, a frontier model built for cybersecurity work including vulnerability discovery, patching, penetration testing and malware analysis. Access is limited to vetted defenders through the new Fairwind Beacon tier, with no mainstream release planned.",
-      "plain": "A specialist AI for security teams to find and fix software flaws faster, kept to vetted defenders because the same skills could be misused.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png"
+      "name": "Claude Sonnet 5.6",
+      "summary": "Anthropic launched Claude Sonnet 5.6 alongside Opus 5.6 on 21 December, with greatly improved intelligence over Sonnet 5.5 for coding, analysis and design. It is the new default model on the free Claude plan and is available on all major cloud platforms.",
+      "plain": "A fast, capable assistant for everyday drafting, research and spreadsheet work, now available even on Claude's free plan for staff to try.",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "image": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg"
     },
     {
-      "name": "Thinking Machines Inkling Interaction",
-      "summary": "Thinking Machines Lab opened a limited preview of Inkling Interaction on 17 December, a real-time model that listens, watches video or a shared screen, talks, and forks background tasks without breaking the conversation. A free US playground is open and developers can join the API waitlist.",
-      "plain": "An AI you can talk to naturally while it watches your screen and quietly gets on with tasks in the background, useful for support and hands-on work.",
-      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
-      "image": "https://thinkingmachines.ai/news/inkling-interaction/images/cover-social.jpg"
+      "name": "OpenAI GPT-Ada",
+      "summary": "OpenAI introduced GPT-Ada on 21 December as the first model in its Voyager program, giving a small group of vetted companies and research organisations access to an unreleased frontier model in Codex, the API and partner platforms. Early results include designing a RISC-V processor core from a written specification.",
+      "plain": "OpenAI's most advanced model yet, offered first to selected partners to tackle hard engineering and research problems before any public release.",
+      "url": "https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596",
+      "image": "https://us1.discourse-cdn.com/openai1/optimized/4X/b/d/8/bd809cd21b4ae8cb73a32e1a8fb3b5a301af4af8_2_1024x576.png"
     },
     {
-      "name": "ByteDance Seedance 2.6",
-      "summary": "ByteDance announced Seedance 2.6 on 16 December in flagship and Flash tiers, its latest video generation model with native 4K on the flagship and clips of up to 30 seconds with synchronised sound. It reached CapCut and third-party platforms in the days after launch.",
-      "plain": "A video-making AI that turns a written brief into short, polished clips with sound, cutting the cost and time of marketing and training videos.",
-      "url": "https://www.heygen.com/en-in/models/seedance-2-6",
-      "image": "https://www.imaci.am/promo/seedance-2-6/banner-en.webp"
+      "name": "OpenAI GPT-6.2 Cyber",
+      "summary": "OpenAI introduced GPT-6.2 Cyber on 21 December, calling it its strongest model for finding exploits, patching associated bugs and red-teaming its own patches, including analysis of compiled software and firmware. Access is limited to select Daybreak Red customers, including through Amazon Bedrock.",
+      "plain": "A specialist AI for vetted security teams to find real weaknesses in their own software and prove the fixes hold, before attackers find them.",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill"
     },
     {
-      "name": "DeepSeek-V4.1-Flash-1214",
-      "summary": "DeepSeek updated its V4.1 Flash model to the 1214 checkpoint on 14 December, adding parallel tool calls and long-horizon computer use for agent work. It replaced the previous version across the DeepSeek app, website and API, with MIT-licensed weights on Hugging Face.",
-      "plain": "A low-cost open AI assistant that can operate a computer and complete multi-step office tasks, which businesses can also run under their own control.",
-      "url": "https://api-docs.deepseek.com/news/news261214/",
-      "image": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg"
+      "name": "Google Gemini Helium",
+      "summary": "Google introduced Gemini Helium on 18 December, a fast model built for high-volume workloads, parallel subagents and complex everyday tasks, rolling out in the Gemini API, AI Studio, Antigravity, the Gemini app and Search AI Mode. It replaces Gemini 4 Hydrogen as Google's high-frequency workhorse.",
+      "plain": "Google's fast everyday model for businesses running large volumes of routine AI tasks where speed and cost matter more than maximum reasoning.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png"
     }
   ]
 }
