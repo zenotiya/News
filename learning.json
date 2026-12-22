@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-21",
-  "count": 81,
+  "updated": "2026-12-22",
+  "count": 82,
   "items": [
+    {
+      "date": "2026-12-22",
+      "topic": "Reverse engineering & malware analysis",
+      "title": "io_uring as an EDR blind spot",
+      "what": "Linux io_uring moves file/network operations into shared submission/completion ring buffers, so after io_uring_setup/io_uring_enter the kernel (or an SQPOLL kernel thread) performs reads, writes, connects and sends without a distinct syscall per operation - syscall-hook and auditd-style EDR telemetry sees the ring setup, not the operations inside it; malware and loaders use it to read files, stage payloads and exfiltrate while looking like idle async IO; detection pivots to auditing io_uring_setup by unexpected processes, kernel restrictions (kernel.io_uring_disabled), eBPF tracing of io_uring opcodes, and network/file behaviour correlation rather than syscall names;",
+      "takeaway": "in Linux assessments ask whether EDR actually parses io_uring submissions - if it only lists syscalls, it is blind to this channel, and test in a lab with a benign io_uring file-read to prove it"
+    },
     {
       "date": "2026-12-21",
       "topic": "Mobile security",
