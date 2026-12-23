@@ -2,40 +2,40 @@
   "date": "2026-12-23",
   "news_count": 9,
   "cve_count": 5,
-  "worst_cvss": 10.0,
+  "worst_cvss": 9.8,
   "priorities": [
     {
-      "id": "CVE-2026-131524",
-      "cvss": 10.0,
-      "summary": "A heap-based buffer overflow in the VPN web server of Cisco Secure Firewall ASA and FTD Software lets an unauthenticated remote attacker execute code as root or crash the device; Cisco says it was exploited in November and CISA added it to KEV on 16 December. Upgrade to the September 2026 hardening fixed releases or later for your train, with no workaround available.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
-      "plain": "Cisco firewalls with remote-access VPN can be taken over by a stranger in real attacks, so upgrade them and check for intruders.",
-      "product": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software / Cisco Secure Firewall Threat Defense (FTD) Software",
-      "versions": "ASA 9.16-9.24 · FTD 7.0-10.1 (pre-hardening builds)"
-    },
-    {
-      "id": "CVE-2026-120017",
-      "cvss": 10.0,
-      "summary": "Insufficient verification of SAML authentication assertions in SAP NetWeaver AS ABAP and ABAP Platform lets an unauthenticated attacker forge a response and impersonate any ABAP user, including privileged accounts; exploitation was detected in December and CISA added it to KEV on 16 December. Apply SAP Security Note 3849308 and audit logins.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
-      "plain": "SAP business systems can be entered as a privileged user without a password, so apply the SAP fix and audit logins.",
-      "product": "SAP NetWeaver AS ABAP and ABAP Platform",
-      "versions": "SAP_BASIS 702 · 731 · 740 · 750-758 · 816 · 920-922"
-    },
-    {
-      "id": "CVE-2026-142383",
+      "id": "CVE-2026-152654",
       "cvss": 9.8,
-      "summary": "A path traversal flaw in the Fortinet FortiWeb GUI lets a remote unauthenticated attacker bypass authentication and execute requests as an administrator; CISA added it to KEV on 16 December amid active exploitation. Upgrade to 8.0.6, 7.6.10, 7.4.14 or 7.2.13 or later for your branch and check for rogue admin accounts.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
-      "plain": "Fortinet web-protection appliances can be controlled as an administrator by a stranger, so upgrade and check for rogue accounts.",
-      "product": "Fortinet FortiWeb",
-      "versions": "8.0.2-8.0.5 · 7.6.5-7.6.9 · 7.4.10-7.4.13 · 7.2.12"
+      "summary": "Authentication bypass in the management console REST API of SonicWall SMA 1000 Series appliances on firmware 12.4.x lets a remote unauthenticated attacker read the configuration and change security settings, and possibly take over the operating system where SSH is reachable. Install the fix in SonicWall advisory SNWLID-2026-0024 and restrict management access.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+      "plain": "SonicWall SMA 1000 remote-access gateways can be taken over by an outsider without a password, so patch them and keep management access internal.",
+      "product": "SonicWall SMA1000",
+      "versions": "12.4.3-03670 and older"
+    },
+    {
+      "id": "CVE-2026-143945",
+      "cvss": 9.8,
+      "summary": "A use-after-free in the V8 JSON parser in Node.js 26 lets malformed nested JSON crash applications and, under specific conditions, execute code on the server without authentication. Upgrade Node.js 26 to 26.15.1 or later, restart processes and rebuild container images; Node.js 22 and 24 are not affected.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143945",
+      "plain": "Node.js 26 servers can be crashed or taken over by sending them crafted data, so upgrade to the fixed release now.",
+      "product": "Node.js",
+      "versions": "26.0.0-26.15.0"
+    },
+    {
+      "id": "CVE-2026-127507",
+      "cvss": 9.8,
+      "summary": "Improper access control in the XML Database component of Oracle Database Server lets an unauthenticated attacker with HTTPS network access take over XML Database. Apply Oracle's December 2026 Critical Security Patch Update.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127507",
+      "plain": "Oracle Database servers can be taken over by an outsider over the network without a password, so apply Oracle's December security update.",
+      "product": "Oracle Database Server",
+      "versions": "19.3-19.32 · 21.3-21.24 · 23.4.0-23.26.3"
     }
   ],
   "model": {
-    "name": "Claude Opus 5.6",
-    "summary": "Anthropic launched Claude Opus 5.6 on 21 December, a substantial upgrade over Opus 5.5 for coding, analysis and design, available on the Claude Platform, AWS, Google Cloud and Microsoft Foundry. It ships with stronger safeguards, including a classifier that blocks help with pretraining large language models.",
-    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-    "plain": "Anthropic's strongest everyday work model for demanding coding, analysis and design tasks that businesses can put straight into production workflows."
+    "name": "Kimi K3.2 Flash",
+    "summary": "Moonshot AI's first Flash model, released 22 December for fast, lower-cost everyday work with image and video input; it is rolling out in Kimi Work, Kimi Code, Kimi.com and the Kimi app, with API access and open weights planned in the coming weeks.",
+    "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+    "plain": "A faster, cheaper everyday AI assistant for routine coding, research and document work, useful where teams run high volumes of repetitive tasks."
   }
 }

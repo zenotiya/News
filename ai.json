@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "items": [
     {
+      "image": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/3ef3e780-1564-4652-bc42-698e775fc476.webp?x-tos-process=image%2Fresize%2Cm_fill%2Cw_1200%2Ch_630",
+      "name": "Kimi K3.2 Flash",
+      "plain": "A faster, cheaper everyday AI assistant for routine coding, research and document work, useful where teams run high volumes of repetitive tasks.",
+      "summary": "Moonshot AI's first Flash model, released 22 December for fast, lower-cost everyday work with image and video input; it is rolling out in Kimi Work, Kimi Code, Kimi.com and the Kimi app, with API access and open weights planned in the coming weeks.",
+      "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+    },
+    {
+      "image": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg",
       "name": "Claude Opus 5.6",
-      "summary": "Anthropic launched Claude Opus 5.6 on 21 December, a substantial upgrade over Opus 5.5 for coding, analysis and design, available on the Claude Platform, AWS, Google Cloud and Microsoft Foundry. It ships with stronger safeguards, including a classifier that blocks help with pretraining large language models.",
-      "plain": "Anthropic's strongest everyday work model for demanding coding, analysis and design tasks that businesses can put straight into production workflows.",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "image": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg"
+      "plain": "Anthropic's strongest model for hard coding, analysis and design work, aimed at teams that need the most capable assistant for complex projects.",
+      "summary": "Anthropic's flagship upgrade over Opus 5.5 for complex coding, analysis and design, available on paid plans and through AWS, Google Cloud and Microsoft Foundry at the same price as its predecessor, with stronger safeguards in high-risk areas.",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
     },
     {
+      "image": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg",
       "name": "Claude Sonnet 5.6",
-      "summary": "Anthropic launched Claude Sonnet 5.6 alongside Opus 5.6 on 21 December, with greatly improved intelligence over Sonnet 5.5 for coding, analysis and design. It is the new default model on the free Claude plan and is available on all major cloud platforms.",
-      "plain": "A fast, capable assistant for everyday drafting, research and spreadsheet work, now available even on Claude's free plan for staff to try.",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "image": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg"
+      "plain": "A dependable everyday AI assistant for routine coding, reports and office work, now available to every Claude user including free accounts.",
+      "summary": "Anthropic's mid-tier upgrade over Sonnet 5.5 for everyday coding and high-volume professional work at the same price, now the default model on Claude's free plan.",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
     },
     {
-      "name": "OpenAI GPT-Ada",
-      "summary": "OpenAI introduced GPT-Ada on 21 December as the first model in its Voyager program, giving a small group of vetted companies and research organisations access to an unreleased frontier model in Codex, the API and partner platforms. Early results include designing a RISC-V processor core from a written specification.",
-      "plain": "OpenAI's most advanced model yet, offered first to selected partners to tackle hard engineering and research problems before any public release.",
-      "url": "https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596",
-      "image": "https://us1.discourse-cdn.com/openai1/optimized/4X/b/d/8/bd809cd21b4ae8cb73a32e1a8fb3b5a301af4af8_2_1024x576.png"
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill",
+      "name": "GPT-6.2 Cyber",
+      "plain": "A specialist AI for approved security teams to find and fix serious software flaws before attackers can use them.",
+      "summary": "OpenAI's strongest cybersecurity model for finding exploits, patching the underlying bugs and red-teaming its own fixes, including on compiled binaries; access is limited to select vetted Daybreak Red customers, including through Amazon Bedrock.",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber/?ref=testingcatalog.com"
     },
     {
-      "name": "OpenAI GPT-6.2 Cyber",
-      "summary": "OpenAI introduced GPT-6.2 Cyber on 21 December, calling it its strongest model for finding exploits, patching associated bugs and red-teaming its own patches, including analysis of compiled software and firmware. Access is limited to select Daybreak Red customers, including through Amazon Bedrock.",
-      "plain": "A specialist AI for vetted security teams to find real weaknesses in their own software and prove the fixes hold, before attackers find them.",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "name": "Google Gemini Helium",
-      "summary": "Google introduced Gemini Helium on 18 December, a fast model built for high-volume workloads, parallel subagents and complex everyday tasks, rolling out in the Gemini API, AI Studio, Antigravity, the Gemini app and Search AI Mode. It replaces Gemini 4 Hydrogen as Google's high-frequency workhorse.",
-      "plain": "Google's fast everyday model for businesses running large volumes of routine AI tasks where speed and cost matter more than maximum reasoning.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png"
+      "image": "https://us1.discourse-cdn.com/openai1/optimized/4X/b/d/8/bd809cd21b4ae8cb73a32e1a8fb3b5a301af4af8_2_1024x576.png",
+      "name": "GPT-Ada",
+      "plain": "An early-access frontier model for selected partners tackling hard engineering and research problems that current public models cannot handle.",
+      "summary": "The first model in OpenAI's invitation-only Voyager programme, giving selected companies and research organisations early access to frontier capabilities shown in chip design, software engineering, robotics and game development.",
+      "url": "https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596"
     }
   ]
 }
