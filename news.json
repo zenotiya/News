@@ -1,103 +1,103 @@
 {
-  "date": "2026-12-22",
-  "title": "Morning Cybersecurity Digest",
-  "subtitle": "Tuesday, December 22 - Here's what's worth your attention today.",
+  "date": "2026-12-23",
   "sections": [
     {
-      "title": "Act on Today",
       "items": [
         {
-          "title": "Apple patches exploited iOS MobileBackup flaw CVE-2026-145459",
+          "action": "Confirm the build on every ServiceNow instance, including sub-production and clones, patch self-hosted ones now, and hunt for access before the fix - patching alone does not show whether an instance was reached earlier.",
+          "details": "ServiceNow rates the unsafe-reflection flaw CVSS 4.0 9.3 and said it detected limited exploitation before remediation. Hosted instances were patched by ServiceNow; self-hosted and partner-hosted instances still need a fixed build from advisory KB3241765.",
+          "image": "https://techcrunchjapan.com/wp-content/uploads/2020/01/gettyimages-1156805372.jpg",
+          "severity": "Critical",
+          "summary": "CISA added CVE-2026-138442, an unauthenticated sandbox escape in the ServiceNow AI Platform, to its Known Exploited Vulnerabilities catalog on Dec 22, with a Dec 25 federal deadline.",
+          "title": "CISA adds exploited ServiceNow flaw CVE-2026-138442 to KEV",
+          "url": "https://recatools.com/news/servicenow-ai-platform-cve-2026-138442-sandbox-escape-exploited-cisa-kev/"
+        },
+        {
+          "action": "Check lockfiles, caches, mirrors and container images for 3.0.6 (and 3.1.0rc122 on TestPyPI), pin 3.0.5, rebuild affected environments, and rotate credentials as a precaution where it was imported.",
+          "details": "Socket flagged it about three and a half minutes after publication and it was removed after roughly 30 minutes; 3.0.5 is clean. The payload came from a commit by the project's sre-ci-robot automation account, and researchers say a bug stopped it before exfiltration in the intended path.",
+          "image": "https://cdn.dennisokeeffe.com/assets/2021-08-09-your-first-pip-package-in-python/1-package-on-pypi.png",
           "severity": "High",
-          "summary": "Apple released iOS 27.3.1 and iPadOS 27.3.1 on Dec 21 for CVE-2026-145459 (CVSS 7.0), a MobileBackup flaw where a crafted SQLite database may lead to arbitrary code execution.",
-          "details": "Apple says it is aware of a report the issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on iOS before 27.3. The same release fixes WebKit CVE-2026-145443, which could reveal a user's IP address with Private Relay on.",
-          "action": "Update iPhones and iPads to 27.3.1; audit managed fleets for older versions.",
-          "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-          "image": "https://static.india.com/wp-content/uploads/2023/12/iphone-update-1.jpg"
+          "summary": "The official Milvus Python SDK release pymilvus 3.0.6, published to PyPI on Dec 22, carried an import-time credential stealer targeting cloud, Git and AI developer tool credentials.",
+          "title": "PyMilvus 3.0.6 shipped a credential stealer via its own release pipeline",
+          "url": "https://socket.dev/blog/pymilvus-compromise"
         },
         {
-          "title": "Quantum CatDV Server zero-days exploited to create admin accounts",
-          "severity": "Critical",
-          "summary": "CVE-2026-156441 (CVSS 9.1) lets an unauthenticated attacker create arbitrary CatDV Server accounts, including administrators; CVE-2026-156442 (CVSS 7.7) is an authenticated SQL injection. Both were exploited in December 2026.",
-          "details": "Quantum confirmed a customer incident on CatDV Server 10.8.0 where attackers created rogue administrator accounts, then used that access further. Versions before 10.8.1 are affected.",
-          "action": "Upgrade CatDV Server to 10.8.1, restrict network access, and audit for administrator accounts created in December - upgrading does not remove rogue accounts.",
-          "url": "https://www.uptycs.com/resources/threat-bulletins/20261221/cve-2026-156441-and-1-more-quantum-catdv-server-fixes-two-actively-exploited-zero-days",
-          "image": "https://www.panoramaaudiovisual.com/wp-content/uploads/2022/04/Quantum-H4000-Essential.jpg"
-        },
-        {
-          "title": "Ivanti cloud ITSM offline after stolen integration credentials hit Microsoft 365",
-          "severity": "Critical",
-          "summary": "Ivanti suspended its cloud-hosted ITSM service after attackers accessed a database of integration credentials customers had shared with the platform and used some against customer Microsoft Entra apps.",
-          "details": "Microsoft tracks the activity as Storm-3429, targeting Ivanti service principals and app integrations since Dec 19, using Microsoft Graph for reconnaissance, mailbox searches and persistent access. Ivanti says it does not believe a zero-day was involved and only a handful of customers may be affected.",
-          "action": "Rotate every secret shared with Ivanti cloud ITSM, email and identity first, check for attacker-added Entra credentials, and hunt unusual app sign-ins and Graph activity since Dec 17.",
-          "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-          "image": "https://www.itsmgroup.com/fileadmin/_processed_/6/7/csm_ivanti-service-manager-desktop-variants_23e17f5c77.jpg"
+          "action": "Audit installed agent skills and their source URLs against the legitimate repositories, remove anything from surge.sh or unknown -kit repos, and rotate credentials on Windows hosts that installed one.",
+          "details": "The skills told coding agents to run a diagnostics script that downloaded a two-stage Windows infostealer for browser passwords, cookies and crypto wallet data. Vercel removed the surge.sh sources and GitHub removed the -kit repositories, but JFrog said the campaign was still rotating to new hosting on Dec 22.",
+          "image": "https://media.mailhop.org/duocircle/images/2025/05/spf-record-checker-4433.jpg",
+          "severity": "High",
+          "summary": "JFrog's LeaderboardCoup campaign flooded the skills.sh directory with about 10,000 malicious AI coding skills that mimicked popular names and inflated install counts to top the trending lists.",
+          "title": "About 10,000 fake skills.sh skills dropped a Windows infostealer",
+          "url": "https://www.csoonline.com/article/4264682/your-ai-coding-agents-next-skill-could-be-a-malware-delivery-system.html"
         }
-      ]
+      ],
+      "title": "Act on Today"
     },
     {
-      "title": "Breaches & Ransomware",
       "items": [
         {
-          "title": "Quest Diagnostics breach exposed data of 2.45 million people",
-          "severity": "High",
-          "summary": "Quest Diagnostics is notifying about 2.45 million people after unauthorised access to its Quanum Lab Services Manager system between Oct 12 and Oct 21, 2026.",
-          "details": "Exposed data may include names, contact details, dates of birth, Social Security numbers, lab tests ordered, diagnosis codes and results, and health insurance details. Quest says no financial information or driver's licence numbers were accessed.",
-          "action": "Expect targeted phishing using test or insurance details; verify requests through official channels.",
-          "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
-          "image": "https://i2.wp.com/njbiz.com/files/2023/03/QuestLab.jpg"
+          "action": "Treat legacy apps, embedded API keys and public proxies as breach paths in assessments, and check whether encryption keys sit reachable from the data they protect.",
+          "details": "The attackers used an API key embedded in a legacy cloud application to reach an internal search component, then a flaw in a publicly reachable legacy server to query the e-commerce transaction database. The stolen file held card numbers, names, addresses, emails, phone numbers and expiry dates, and the encryption key for the card numbers was also taken; most cards had already expired.",
+          "image": "https://www.tdsconstruction.com/assets/images/guitar-center-27-1920x1440.jpg",
+          "severity": "Critical",
+          "summary": "Guitar Center told state regulators that attackers stole payment card and personal data for 4,372,397 online customers, covering orders from 2015 to Nov 27, 2026.",
+          "title": "Guitar Center breach exposed card data of 4.37 million customers",
+          "url": "https://forethreat.com/news/guitar-center-data-breach-dec-2026/"
         },
         {
-          "title": "Eurostar supplier app breach exposed passenger journey details",
+          "action": "For vendor-hosted survey and form systems, ask what customer data accumulates there, how long it is kept, and whether one vendor database is shared across clients.",
+          "details": "Up to 11.62 million records held policyholder names, contact details, birth dates and policy numbers, and 960,000 free-text survey responses may include health information. Sompo said its own systems were not entered and it had found no evidence of publication or misuse; bank, card and national ID data were not in the affected set.",
+          "image": "https://autobacs-tohoku.com/common/images/insurance/logo_sonpo.png",
           "severity": "High",
-          "summary": "Eurostar warned customers after a Dec 17 data security incident involving a supplier app used by its operational teams; names, emails, travel dates, routes, booking references and seat numbers may have been exposed.",
-          "details": "Eurostar says no customer payment, passport or password information was compromised, all affected customers have been contacted, and it has not named the supplier or said how many passengers are affected.",
-          "action": "Treat unexpected emails, texts or calls about a Eurostar journey as suspect and verify through official channels.",
-          "url": "https://www.computerweekly.com/news/366656132/Eurostar-warns-customers-after-cyber-attack",
-          "image": "https://www.tripreporter.co.uk/wp-content/uploads/2024/10/PIC-1-Eurostar-at-St-Pancras-e1730116289825.jpg.webp"
+          "summary": "Sompo Japan said unauthorised access on Dec 4 to contractor Scala Communications' i-entry survey system may have exposed up to 27.57 million customer records, a maximum across overlapping categories rather than unique people.",
+          "title": "Sompo Japan vendor breach may have exposed up to 27.57 million records",
+          "url": "https://www.theinsurer.com/ti/news/sompo-japan-discloses-data-leak-affecting-up-to-2757-million-customer-records-2026-12-22/?utm_source=slipcase&utm_medium=affiliate&utm_campaign=web&utm_content=623943"
         },
         {
-          "title": "2027 Dataleaks claims Craigs Investment Partners breach (unverified)",
+          "action": "Read this as an unconfirmed extortion claim, and note the pattern for financial clients: file, mail and database servers copied together make one leak a full identity-theft kit.",
+          "details": "The group claims the data includes Social Security numbers for 54,076 people and says it published the archive after the credit union refused payment on Dec 19. The credit union had not publicly confirmed the incident in the reporting, and the figures are the attacker's claim.",
+          "image": "https://ai360.azureedge.net/actioncenterapiaristotlecom/de2fc192-b7ee-4781-8ddc-49c1604d707a/228a9959-8364-42df-be36-a308cd79d0a2.png",
           "severity": "High",
-          "summary": "On Dec 21, the emerging group 2027 Dataleaks claimed it breached craigsip.com and obtained 18,665 files including client-linked trust, custodial account, bank and payment records.",
-          "details": "The claim is unconfirmed by the organisation and should be treated with caution until independently verified. The same group posted several other victim claims on Dec 21.",
-          "action": "Clients should watch for phishing or fraudulent communications about financial accounts.",
-          "url": "https://qpulse.quasarcybertech.com/te/news/11422/2027-dataleaks-ransomware-group-claims-breach-of-craigs-investment-partners-craigsip-com",
-          "image": "https://rocket-boys.co.jp/wp-content/uploads/2026/01/what-is-the-world-leaks-ransomware-group.png"
+          "summary": "Rhysida listed First Community Credit Union in North Dakota on its leak site on Dec 20, claiming 1,176 GB across 73,476 files including member, loan and debit card records.",
+          "title": "Rhysida claims 1,176 GB stolen from First Community Credit Union (unverified)",
+          "url": "https://neononsecurity.com/article/rhysida-ransomware-lists-first-community-credit-union"
         }
-      ]
+      ],
+      "title": "Breaches & Ransomware"
     },
     {
-      "title": "India",
       "items": [
         {
-          "title": "Welspun flags breach at group service provider WTSL, CERT-In notified",
+          "action": "For public-sector portals, check defacement and availability monitoring, a clean restore path, and whether dynamic products can stay up while the main site is under attack.",
+          "details": "IMD said the incident was contained with no data loss, most services including satellite, radar and numerical weather prediction products were restored, and the breach was reported to CERT-In with NIC helping on restoration. Attacker identity and method were not disclosed.",
+          "image": "https://tripuratoday.com//img_lib/large/4aca97b1be7a283741c6411b22e82fb7.jpg",
           "severity": "High",
-          "summary": "Welspun Group disclosed on Dec 21 that a cybersecurity incident hit a segregated file server at Welspun Transformation Services Limited (WTSL), potentially exposing employee data across Welspun Living, Welspun Corp and Welspun Enterprises.",
-          "details": "WTSL learned of the incident through a public post, activated containment and incident response, appointed independent advisers and notified CERT-In. Main servers and operations were not disrupted, the group said.",
-          "action": "Watch for employee-data phishing using Welspun identities; shared-services file servers belong in scope for segmentation checks.",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/another-cyberattack-welspun-corp-other-group-companies-in-focus-after-firm-reports-attack-on-subsidiaries/articleshow/136937653.cms",
-          "image": "https://bl-i.thgim.com/public/companies/5fp68e/article36560479.ece/alternates/FREE_1200/welspun"
+          "summary": "The India Meteorological Department confirmed on Dec 22 that its website had faced repeated cyberattacks over the past week, including one on Monday, leaving several features temporarily unavailable.",
+          "title": "IMD portal hit by cyberattacks for nearly a week, no data loss reported",
+          "url": "https://www.millenniumpost.in/nation/imd-portal-hit-by-cyberattacks-687932"
         },
         {
-          "title": "Shree Renuka Sugars discloses ransomware attack",
-          "severity": "High",
-          "summary": "Shree Renuka Sugars told the BSE and NSE on Dec 21 that it experienced a ransomware attack the same day and is assessing the situation and taking remedial measures.",
-          "details": "The company has not disclosed affected systems, data exposure, operational disruption, financial impact or the ransomware group involved.",
-          "action": "No customer action stated; track follow-up filings for scope and recovery details.",
-          "url": "https://www.thehindubusinessline.com/economy/agri-business/shree-renuka-sugars-faces-ransomware-attack-assesses-situation/article71841232.ece",
-          "image": "https://site.dsij.in/Portals/0/PackFlashItemImages/WebReady/shree%20renuka.jpg"
-        },
-        {
-          "title": "Bank of Maharashtra heist: 6 detained, Rs.14-15 crore frozen, 60,000 mule accounts flagged",
+          "action": "Treat as an unconfirmed claim, and watch for patient-targeted phishing using hospital visit details if any sample data circulates.",
+          "details": "The group claims complete records for more than 828,000 patients including names, birth dates, mobile numbers, emails, home addresses, Emirates ID references and clinical data. Aster DM Healthcare had not confirmed the claim in the reporting; Redwire is an emerging group and its listings are unverified.",
+          "image": "https://thebrewnews.com/wp-content/uploads/2023/10/Aster-Hospital-Mankhool-Dubai-TheBrewNews-.jpg",
           "severity": "Critical",
-          "summary": "Pune Police detained six people on Dec 21 who allegedly received over Rs.10 crore of the Rs.92.54 crore stolen from Bank of Maharashtra, and said Rs.14-15 crore has been frozen so far.",
-          "details": "Police said funds moved in 1,113 transfers to 1,103 accounts, then to about 60,000 mule accounts across 200 branches. The Dec 14-17 fraud allegedly tampered with the maker-checker system and OTP facility for corporate accounts.",
-          "action": "For banking clients, test maker-checker and OTP controls as a pair, and alert on rapid multi-branch mule dispersal patterns.",
-          "url": "https://timesofindia.indiatimes.com/city/pune/bom-cyber-heist-police-detain-6-flag-more-than-60000-mule-accounts/articleshow/136931923.cms",
-          "image": "https://d2zfbyesi0qka0.cloudfront.net/wp-content/uploads/2025/08/bom.jpg"
+          "summary": "On Dec 22 the Redwire ransomware group claimed it holds over 7.4 million patient records (6.1 GB) from Aster DM Healthcare hospital systems in the UAE, with a Dec 24 publication deadline.",
+          "title": "Redwire claims 7.4 million Aster DM Healthcare patient records (unverified)",
+          "url": "https://www.ransomware.live/id/QXN0ZXIgRE0gSGVhbHRoY2FyZUBSZWR3aXJl"
+        },
+        {
+          "action": "Read as an unconfirmed leak-site claim. For small manufacturers, the checks that matter are exposed remote access, leaked credentials and tested offline backups.",
+          "details": "The claim was tracked from the group's leak site via Ransomware.live; the company had not confirmed it and no data volume was stated in the reporting.",
+          "image": "https://sanskritiinfotech.com/wp-content/uploads/2026/12/Sanskriti-Infotech-Fire-Extinguisher.webp",
+          "severity": "Medium",
+          "summary": "On Dec 22 the Netrunner ransomware group claimed it locked and exfiltrated data from Usha Fire, a Chennai fire-safety equipment company.",
+          "title": "Netrunner claims ransomware attack on Chennai firm Usha Fire (unverified)",
+          "url": "https://malware.news/t/netrunner-targets-usha-fire-in-ransomware-attack/128579"
         }
-      ]
+      ],
+      "title": "India"
     }
-  ]
+  ],
+  "subtitle": "Wednesday, December 23 - Here's what's worth your attention today.",
+  "title": "Morning Cybersecurity Digest"
 }

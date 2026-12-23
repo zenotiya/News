@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-22",
-  "count": 82,
+  "updated": "2026-12-23",
+  "count": 83,
   "items": [
+    {
+      "date": "2026-12-23",
+      "topic": "Cloud security",
+      "title": "Attestation-based key release for confidential containers (Kata Containers + Trustee/KBS)",
+      "what": "secrets are not baked into the image or handed to the cloud IAM role - a Key Broker Service releases the decryption key only after verifying the workload's TEE attestation evidence (measured boot / launch measurement of the pod VM, e.g. Intel TDX / AMD SEV-SNP quote) against a policy, so a stolen cloud credential or a tampered image gets no key;",
+      "takeaway": "in cloud assessments ask where the key-release decision lives - if any principal with the right IAM role can fetch the secret, attestation adds nothing; the control only works when KBS policy pins the exact measurement and the verifier is outside the cloud operator's control"
+    },
     {
       "date": "2026-12-22",
       "topic": "Reverse engineering & malware analysis",
