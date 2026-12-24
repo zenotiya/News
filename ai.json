@@ -1,6 +1,13 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "items": [
+    {
+      "image": "https://raw.githubusercontent.com/zai-org/GLM-5/refs/heads/main/resources/model_54.png",
+      "name": "GLM-5.4 (open weights)",
+      "plain": "A top-tier AI model businesses can now run on their own servers instead of sending data to an outside provider, useful where data control matters.",
+      "summary": "Z.ai published the open weights of GLM-5.4 on Hugging Face on 23 December, a month after the hosted launch. It is the lab's first flagship on its Loop Transformer design, with local deployment via SGLang, vLLM and Transformers, under a custom licence that requires a Z.ai security review for very large model-as-a-service operators.",
+      "url": "https://huggingface.co/zai-org/GLM-5.4"
+    },
     {
       "image": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/3ef3e780-1564-4652-bc42-698e775fc476.webp?x-tos-process=image%2Fresize%2Cm_fill%2Cw_1200%2Ch_630",
       "name": "Kimi K3.2 Flash",
@@ -28,13 +35,6 @@
       "plain": "A specialist AI for approved security teams to find and fix serious software flaws before attackers can use them.",
       "summary": "OpenAI's strongest cybersecurity model for finding exploits, patching the underlying bugs and red-teaming its own fixes, including on compiled binaries; access is limited to select vetted Daybreak Red customers, including through Amazon Bedrock.",
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber/?ref=testingcatalog.com"
-    },
-    {
-      "image": "https://us1.discourse-cdn.com/openai1/optimized/4X/b/d/8/bd809cd21b4ae8cb73a32e1a8fb3b5a301af4af8_2_1024x576.png",
-      "name": "GPT-Ada",
-      "plain": "An early-access frontier model for selected partners tackling hard engineering and research problems that current public models cannot handle.",
-      "summary": "The first model in OpenAI's invitation-only Voyager programme, giving selected companies and research organisations early access to frontier capabilities shown in chip design, software engineering, robotics and game development.",
-      "url": "https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596"
     }
   ]
 }

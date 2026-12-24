@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-24",
+  "items": [
+    {
+      "cvss": 10.0,
+      "id": "CVE-2026-158912",
+      "plain": "Mitel MiCollab phone systems can be taken over by an outsider without a password, so upgrade them to the fixed release now.",
+      "product": "Mitel MiCollab",
+      "severity": "Critical",
+      "summary": "Command injection in the NuPoint Unified Messaging component of Mitel MiCollab lets an unauthenticated remote attacker run commands in the system context; the CVE was published on 23 December for a flaw Mitel first described in June. Upgrade MiCollab to 10.2 SP1 FP2 (10.2.1.205) or 9.8 SP3 FP2 (9.8.3.203) or later.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158912",
+      "versions": "10.0.0.26-10.2.1.102 · 9.8.3.103 and earlier"
+    },
+    {
+      "cvss": 9.8,
+      "id": "CVE-2026-125351",
+      "plain": "IBM identity gateways can be taken over by an outsider without a password, so upgrade them to IBM's fixed release immediately.",
+      "product": "IBM Verify Identity Access / IBM Security Verify Access",
+      "severity": "Critical",
+      "summary": "Improper neutralisation of special elements in a template engine in IBM Verify Identity Access and IBM Security Verify Access lets a remote unauthenticated attacker execute arbitrary system commands; IBM published the records on 23 December and lists no workaround. Update to Verify Identity Access 11.0.4 or Security Verify Access 10.0.9.5.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125351",
+      "versions": "11.0-11.0.3.2 Interim Fix 001 · 10.0-10.0.9.4 Interim Fix 001"
+    },
+    {
+      "cvss": 9.8,
+      "id": "CVE-2026-125615",
+      "plain": "Movable Type websites can be taken over by an outsider without a password and attackers are using it, so upgrade and remove the setup file.",
+      "product": "Movable Type / PowerCMS",
+      "severity": "Critical",
+      "summary": "OS command injection in the mt-wizard.cgi installation wizard of Movable Type and PowerCMS lets a remote unauthenticated attacker execute arbitrary OS commands; CISA added it to its Known Exploited Vulnerabilities catalog on 23 December with a 26 December federal deadline. Upgrade Movable Type to 9.3.3, 9.0.13 or 8.8.9 and remove mt-wizard.cgi where setup is complete.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+      "versions": "9.3.1 and earlier · 9.0.11 and earlier · 8.8.7 and earlier"
+    },
+    {
+      "cvss": 9.8,
+      "id": "CVE-2026-155101",
+      "plain": "MongoDB Ops Manager consoles can let an outsider reset the top admin's password, so switch registration to invitation-only today.",
+      "product": "MongoDB Ops Manager",
+      "severity": "Critical",
+      "summary": "A Unicode case-handling mismatch in the MongoDB Ops Manager password reset feature lets an unauthenticated attacker set another local user's password, including the Global Owner, where self-registration is enabled (the default); disclosed 22 December with no public fixed version named yet. Turn on invitation-only registration, restrict network access and confirm patch status with MongoDB.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155101",
+      "versions": "8.0.0-8.0.29 · 9.0.0-9.0.3"
+    },
+    {
+      "cvss": 9.1,
+      "id": "CVE-2026-156441",
+      "plain": "Quantum CatDV media servers can let an outsider create their own admin account and attackers are using it, so upgrade and audit accounts.",
+      "product": "Quantum CatDV Server",
+      "severity": "Critical",
+      "summary": "Quantum CatDV Server before 10.8.1 does not properly restrict creation of user accounts, so a remote unauthenticated attacker can create an administrator account and log in; Quantum confirmed exploitation at a customer and CISA added it to KEV on 23 December with a 26 December deadline. Upgrade to CatDV Server 10.8.1 or later and audit admin accounts.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+      "versions": "Before 10.8.1"
+    }
+  ]
+}

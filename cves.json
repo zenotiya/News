@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "items": [
     {
-      "cvss": 9.8,
-      "id": "CVE-2026-152654",
-      "plain": "SonicWall SMA 1000 remote-access gateways can be taken over by an outsider without a password, so patch them and keep management access internal.",
-      "product": "SonicWall SMA1000",
+      "cvss": 10.0,
+      "id": "CVE-2026-158912",
+      "plain": "Mitel MiCollab phone systems can be taken over by an outsider without a password, so upgrade them to the fixed release now.",
+      "product": "Mitel MiCollab",
       "severity": "Critical",
-      "summary": "Authentication bypass in the management console REST API of SonicWall SMA 1000 Series appliances on firmware 12.4.x lets a remote unauthenticated attacker read the configuration and change security settings, and possibly take over the operating system where SSH is reachable. Install the fix in SonicWall advisory SNWLID-2026-0024 and restrict management access.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
-      "versions": "12.4.3-03670 and older"
+      "summary": "Command injection in the NuPoint Unified Messaging component of Mitel MiCollab lets an unauthenticated remote attacker run commands in the system context; the CVE was published on 23 December for a flaw Mitel first described in June. Upgrade MiCollab to 10.2 SP1 FP2 (10.2.1.205) or 9.8 SP3 FP2 (9.8.3.203) or later.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158912",
+      "versions": "10.0.0.26-10.2.1.102 · 9.8.3.103 and earlier"
     },
     {
       "cvss": 9.8,
-      "id": "CVE-2026-143945",
-      "plain": "Node.js 26 servers can be crashed or taken over by sending them crafted data, so upgrade to the fixed release now.",
-      "product": "Node.js",
+      "id": "CVE-2026-125351",
+      "plain": "IBM identity gateways can be taken over by an outsider without a password, so upgrade them to IBM's fixed release immediately.",
+      "product": "IBM Verify Identity Access / IBM Security Verify Access",
       "severity": "Critical",
-      "summary": "A use-after-free in the V8 JSON parser in Node.js 26 lets malformed nested JSON crash applications and, under specific conditions, execute code on the server without authentication. Upgrade Node.js 26 to 26.15.1 or later, restart processes and rebuild container images; Node.js 22 and 24 are not affected.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143945",
-      "versions": "26.0.0-26.15.0"
+      "summary": "Improper neutralisation of special elements in a template engine in IBM Verify Identity Access and IBM Security Verify Access lets a remote unauthenticated attacker execute arbitrary system commands; IBM published the records on 23 December and lists no workaround. Update to Verify Identity Access 11.0.4 or Security Verify Access 10.0.9.5.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125351",
+      "versions": "11.0-11.0.3.2 Interim Fix 001 · 10.0-10.0.9.4 Interim Fix 001"
     },
     {
       "cvss": 9.8,
-      "id": "CVE-2026-127507",
-      "plain": "Oracle Database servers can be taken over by an outsider over the network without a password, so apply Oracle's December security update.",
-      "product": "Oracle Database Server",
+      "id": "CVE-2026-125615",
+      "plain": "Movable Type websites can be taken over by an outsider without a password and attackers are using it, so upgrade and remove the setup file.",
+      "product": "Movable Type / PowerCMS",
       "severity": "Critical",
-      "summary": "Improper access control in the XML Database component of Oracle Database Server lets an unauthenticated attacker with HTTPS network access take over XML Database. Apply Oracle's December 2026 Critical Security Patch Update.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127507",
-      "versions": "19.3-19.32 · 21.3-21.24 · 23.4.0-23.26.3"
+      "summary": "OS command injection in the mt-wizard.cgi installation wizard of Movable Type and PowerCMS lets a remote unauthenticated attacker execute arbitrary OS commands; CISA added it to its Known Exploited Vulnerabilities catalog on 23 December with a 26 December federal deadline. Upgrade Movable Type to 9.3.3, 9.0.13 or 8.8.9 and remove mt-wizard.cgi where setup is complete.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+      "versions": "9.3.1 and earlier · 9.0.11 and earlier · 8.8.7 and earlier"
     },
     {
       "cvss": 9.8,
-      "id": "CVE-2026-155756",
-      "plain": "R1Soft backup agents can be tricked into trusting an outsider who can then run commands on protected servers, so upgrade the backup software.",
-      "product": "R1Soft Server Backup Manager / Continuity Backup",
+      "id": "CVE-2026-155101",
+      "plain": "MongoDB Ops Manager consoles can let an outsider reset the top admin's password, so switch registration to invitation-only today.",
+      "product": "MongoDB Ops Manager",
       "severity": "Critical",
-      "summary": "Predictable pseudorandom values in the R1Soft Server Backup and Continuity Backup Manager agent authentication process may let an unauthenticated remote party authenticate as a trusted Backup Manager and run commands with the agent's privileges. Upgrade to 6.18.8.275 on Linux or 6.18.8.274 on Windows and restrict inbound TCP 1167.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155756",
-      "versions": "Before 6.18.8.275 (Linux) · before 6.18.8.274 (Windows)"
+      "summary": "A Unicode case-handling mismatch in the MongoDB Ops Manager password reset feature lets an unauthenticated attacker set another local user's password, including the Global Owner, where self-registration is enabled (the default); disclosed 22 December with no public fixed version named yet. Turn on invitation-only registration, restrict network access and confirm patch status with MongoDB.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155101",
+      "versions": "8.0.0-8.0.29 · 9.0.0-9.0.3"
     },
     {
-      "cvss": 9.6,
-      "id": "CVE-2026-127227",
-      "plain": "Keycloak sign-in can let someone log in as an administrator without that person's password, so upgrade Keycloak immediately.",
-      "product": "Keycloak / Red Hat build of Keycloak / Red Hat Single Sign-On",
+      "cvss": 9.1,
+      "id": "CVE-2026-156441",
+      "plain": "Quantum CatDV media servers can let an outsider create their own admin account and attackers are using it, so upgrade and audit accounts.",
+      "product": "Quantum CatDV Server",
       "severity": "Critical",
-      "summary": "Keycloak's identity brokering flow does not bind the completed broker login to the user who authenticated, so an attacker with a valid brokered account can log in as any local user, including realm administrators, without the victim's password or MFA. Public exploit code exists and suspected abuse is under investigation; upgrade to Keycloak 26.8.3 or the matching Red Hat errata.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127227",
-      "versions": "Before 26.8.3 · Red Hat build 26.4 / 26.6 · Red Hat SSO 7.6"
+      "summary": "Quantum CatDV Server before 10.8.1 does not properly restrict creation of user accounts, so a remote unauthenticated attacker can create an administrator account and log in; Quantum confirmed exploitation at a customer and CISA added it to KEV on 23 December with a 26 December deadline. Upgrade to CatDV Server 10.8.1 or later and audit admin accounts.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+      "versions": "Before 10.8.1"
     }
   ]
 }
