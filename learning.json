@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-23",
-  "count": 83,
+  "updated": "2026-12-24",
+  "count": 84,
   "items": [
+    {
+      "date": "2026-12-24",
+      "topic": "Web application security",
+      "title": "Server-side prototype pollution in Node.js",
+      "what": "merging attacker JSON into objects without blocking __proto__/constructor.prototype pollutes Object.prototype for the whole process, so every later object inherits attacker values - auth flags, config, template options - and chains to RCE via child_process/fork options, EJS/Pug compile settings, or polluted env/NODE_OPTIONS paths; client-side it is mostly XSS/DOM clobbering, server-side it is persistent process-wide state;",
+      "takeaway": "in Node assessments fuzz every JSON merge/config endpoint with __proto__ and constructor.prototype probes, check whether the polluted property survives into a fresh request/object, and recommend null-prototype objects, schema allow-lists, and freezing Object.prototype where feasible"
+    },
     {
       "date": "2026-12-23",
       "topic": "Cloud security",

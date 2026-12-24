@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-24",
+  "sections": [
+    {
+      "items": [
+        {
+          "action": "Upgrade Movable Type to 9.3.3, 9.0.13 or 8.8.9 and remove mt-wizard.cgi where setup is complete; upgrade CatDV Server to 10.8.1 or later, then audit admin accounts and hunt for compromise.",
+          "details": "The Movable Type flaws include unauthenticated OS command injection in mt-wizard.cgi (CVE-2026-125615, CVSS 9.8) and a Data API information disclosure. The CatDV flaws include missing authentication that can allow rogue administrator account creation, plus SQL injection; CatDV Server before 10.8.1 is affected.",
+          "image": "https://www.scice.co.jp/img/MovableType.png",
+          "severity": "Critical",
+          "summary": "On Dec 23, CISA added CVE-2026-125615 and CVE-2026-144980 in Six Apart Movable Type, plus CVE-2026-156441 and CVE-2026-156442 in Quantum CatDV Server, to its Known Exploited Vulnerabilities catalog, with a Dec 26 federal deadline.",
+          "title": "CISA adds four exploited Movable Type and Quantum CatDV flaws to KEV",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "action": "Verify every HX Primary and HX-DMZ appliance is on the fixed security content, disconnect HX-DMZ before patching if still exposed, and check Trellix indicators of compromise before trusting the console.",
+          "details": "CVE-2026-13403 is an SSRF flaw that can lead to unauthenticated command execution; the other two are authentication bypass flaws allowing arbitrary file upload or exposure of restricted information. Trellix shipped fixes in stages from Dec 7, with Security Content 999.108 or 999.208 on Dec 14 and an HX-DMZ hotfix on Dec 16.",
+          "image": "https://www.crayon.com/globalassets/germany/security/andere-hertseller/trellix.png",
+          "severity": "Critical",
+          "summary": "Trellix confirmed zero-day attacks on internet-facing HX appliances on Dec 5, and ENISA now lists three critical HX flaws as exploited: CVE-2026-13403, CVE-2026-107105 and CVE-2026-107101.",
+          "title": "Trellix HX zero-day attacks confirmed; three critical flaws listed as exploited",
+          "url": "https://securityaffairs.com/206270/security/attackers-exploit-critical-trellix-hx-vulnerabilities-before-patches.html"
+        },
+        {
+          "action": "Set mms.user.invitationOnly to true to disable self-registration, restrict network access to the Ops Manager console, and audit recent registrations and password-reset events.",
+          "details": "MongoDB disclosed the Unicode case-handling mismatch on Dec 22; affected ranges are Ops Manager 8.0.0 to 8.0.29 and 9.0.0 to 9.0.3, and no fixed version was named in reporting on Dec 23. CISA recorded no known exploitation at disclosure, but a public proof of concept was reported on Dec 23.",
+          "image": "https://buyp.in/wp-content/uploads/2022/02/mongo-db-768x512.png",
+          "severity": "Critical",
+          "summary": "A critical password-reset flaw in self-managed MongoDB Ops Manager (CVE-2026-155101, CVSS 9.8) lets an unauthenticated attacker set another local user's password, including the Global Owner, where self-registration is enabled.",
+          "title": "MongoDB Ops Manager flaw CVE-2026-155101 can hand over the Global Owner account",
+          "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+        }
+      ],
+      "title": "Act on Today"
+    },
+    {
+      "items": [
+        {
+          "action": "Treat DC Water-themed messages as untrusted until the utility confirms or denies the claim; utilities should review vendor and remote-access exposure.",
+          "details": "The group claims the data includes SCADA process data, a 129.8 GB GIS database, passwords and API keys. The claim is unverified, and it is separate from the CSG billing-vendor incident DC Water disclosed on Dec 18, where it said there was no indication its internal systems were compromised.",
+          "image": "https://tunnelingonline.com/wp-content/uploads/2017/07/dc-water-logo.png",
+          "severity": "High",
+          "summary": "Brain Cipher listed DC Water on its leak site on Dec 22-23, claiming 616 GB in more than 1,157,000 files, with a Jan 12, 2027 publication deadline.",
+          "title": "Brain Cipher claims 616 GB stolen from DC Water (unverified)",
+          "url": "https://reconx.io/research/dc-water-data-breach-claim-brain-cipher"
+        },
+        {
+          "action": "Check whether your organisation or its analytics and marketing vendors are named, and treat dataset provenance as the first question before assuming a core breach.",
+          "details": "Many listings point to vendor-held marketing, storefront search or third-party analytics datasets rather than direct core network intrusions; the Lyft listing, for example, is described as analytics-provider business records. The claims remain unverified by the named companies.",
+          "image": "https://spcdn.shortpixel.ai/spio/ret_img+q_cdnize+to_auto+s_webp:avif/b2b-cyber-security.de/wp-content/uploads/2025/07/Depositphotos_565405810_S350.jpg",
+          "severity": "High",
+          "summary": "Extortion group n0n added 22 organisations to the exposed section of its leak site on Dec 23 after payment deadlines expired, naming Alphabet, DoorDash, Lyft, McKesson and HUMAN Security among others.",
+          "title": "n0n lists 22 organisations including Alphabet, DoorDash, Lyft and McKesson (unverified)",
+          "url": "https://breachnews.com/breaches/n0n-alphabet-doordash-lyft-mckesson-leak-site-claims/"
+        },
+        {
+          "action": "Anyone who registered tools or raised support tickets should watch for warranty-themed phishing and change reused passwords.",
+          "details": "The entry lists names, phone numbers, physical addresses, support tickets and warranty claims, with a Dec 17 breach date. Reporting found no matching customer incident notice from the company as of Dec 23, so brand-level impact is still unclear.",
+          "image": "https://s3-symbol-logo.tradingview.com/stanley-black-and-decker--600.png",
+          "severity": "High",
+          "summary": "Have I Been Pwned added a Stanley Black & Decker breach entry on Dec 23 with 4,571,203 email addresses, after Redwire published data it claimed came from the company's Zendesk support platform.",
+          "title": "Stanley Black & Decker breach entry lists 4.6 million email addresses",
+          "url": "https://developerscodex.com/stanley-black-decker-data-breach/"
+        }
+      ],
+      "title": "Breaches & Ransomware"
+    },
+    {
+      "items": [
+        {
+          "action": "Banking clients should watch for follow-up disclosure on scope; defenders should treat the December run of bank incidents as a sector-wide campaign signal.",
+          "details": "In its exchange filing the bank said preliminary assessment had identified no financial loss to the bank or its customers and no material impact on operations was expected, with a detailed assessment under way. It did not say which systems were targeted.",
+          "image": "https://thenewsmanofindia.com/wp-content/uploads/2025/07/logo_24.01.2024.png",
+          "severity": "High",
+          "summary": "Punjab & Sind Bank disclosed on Dec 22 that it had detected an attempted cybersecurity incident, making it the fourth Indian bank to report a cyber incident in December 2026.",
+          "title": "Punjab & Sind Bank discloses attempted cyber incident, no loss identified",
+          "url": "https://www.moneycontrol.com/news/business/stocks/punjab-sind-bank-shares-fall-nearly-1-after-lender-detects-cybersecurity-incident-14109881.html"
+        },
+        {
+          "action": "Banks should confirm flagged IPs from agency advisories are actually blocked at payment portals, and test maker-checker and OTP controls against admin-level compromise.",
+          "details": "Hackers targeted MahaPay, the corporate payment portal, and Rs 92.52 crore was siphoned through 1,113 transactions across 57 banks, with MRRDA and BCCI accounts among those hit. RBI has since urged banks to plug software vulnerabilities, according to Dec 23 reporting.",
+          "image": "https://indianpsu.com/wp-content/uploads/2025/03/Bank-of-Maharashtra.jpg",
+          "severity": "Critical",
+          "summary": "Reporting on Dec 23 said some China and Hong Kong IP addresses used in the Bank of Maharashtra cyber heist had been shared with banks at a Nov 19 cybersecurity meeting, weeks before the Dec 14-17 attack.",
+          "title": "Bank of Maharashtra heist IPs were flagged a month before the Rs 92.52 crore fraud",
+          "url": "https://www.moneycontrol.com/news/india/bank-of-maharashtra-s-rs-92-52-crore-cyber-heist-traced-to-china-hong-kong-ip-addresses-flagged-weeks-before-attack-report-14109843.html"
+        },
+        {
+          "action": "CloudSEK customers and academy users should watch for targeted phishing and rotate any credentials shared with the firm until the claim is settled.",
+          "details": "The claim, reported Dec 23, alleges access to 143 internal services, cloud configurations, HubSpot and Salesforce records, and 4,860 training academy records including 1,797 email addresses. It has not been independently verified; CloudSEK's CEO alleged an AI-driven attack campaign to force deletion of the research.",
+          "image": "https://kbi.media/wp-content/uploads/2025/01/cloudsek_1616565006131.png",
+          "severity": "High",
+          "summary": "Ransomware group WhiteArmor claimed around 18 GB of internal data from cybersecurity firm CloudSEK, days after CloudSEK published an investigation into the group's operations on Dec 17.",
+          "title": "WhiteArmor claims 18 GB stolen from CloudSEK after its exposé (unverified)",
+          "url": "https://www.ndtv.com/business-news/cybersecurity-company-targeted-by-hackers-what-we-know-12505185"
+        }
+      ],
+      "title": "India"
+    }
+  ],
+  "subtitle": "Thursday, December 24 - Here's what's worth your attention today.",
+  "title": "Morning Cybersecurity Digest"
+}
