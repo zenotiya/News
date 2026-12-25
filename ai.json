@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "items": [
     {
-      "image": "https://raw.githubusercontent.com/zai-org/GLM-5/refs/heads/main/resources/model_54.png",
+      "name": "Tencent Hy4.1 flash",
+      "summary": "Tencent released Hy4.1 flash as open weights on 24 December 2026, a multimodal model for office work, front-end coding and computer use. It refreshes the faster, lower-cost Hy tier while keeping the previous API pricing.",
+      "plain": "A fast, low-cost AI model businesses can run themselves for everyday office work, documents and computer tasks.",
+      "url": "https://neuralbrew.ai/en/articles/2026/12/tencent-hy4-1-flash-open-weights-pricing-task-cost-maas-license/",
+      "image": "https://neuralbrew.ai/assets/covers/en/tencent-hy4-1-flash-open-weights-pricing-task-cost-maas-license.jpg"
+    },
+    {
       "name": "GLM-5.4 (open weights)",
-      "plain": "A top-tier AI model businesses can now run on their own servers instead of sending data to an outside provider, useful where data control matters.",
-      "summary": "Z.ai published the open weights of GLM-5.4 on Hugging Face on 23 December, a month after the hosted launch. It is the lab's first flagship on its Loop Transformer design, with local deployment via SGLang, vLLM and Transformers, under a custom licence that requires a Z.ai security review for very large model-as-a-service operators.",
-      "url": "https://huggingface.co/zai-org/GLM-5.4"
+      "summary": "Z.ai published the open weights of its GLM-5.4 flagship on 23 December 2026, weeks after the hosted launch. The multimodal Loop Transformer is aimed at long-horizon agents and general coding, under a custom licence with a security-review gate for large model-hosting businesses.",
+      "plain": "A flagship AI model companies can now host themselves for coding and long-running agent work, instead of only renting it.",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/zai-org/GLM-5.4.png"
     },
     {
-      "image": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/3ef3e780-1564-4652-bc42-698e775fc476.webp?x-tos-process=image%2Fresize%2Cm_fill%2Cw_1200%2Ch_630",
       "name": "Kimi K3.2 Flash",
-      "plain": "A faster, cheaper everyday AI assistant for routine coding, research and document work, useful where teams run high volumes of repetitive tasks.",
-      "summary": "Moonshot AI's first Flash model, released 22 December for fast, lower-cost everyday work with image and video input; it is rolling out in Kimi Work, Kimi Code, Kimi.com and the Kimi app, with API access and open weights planned in the coming weeks.",
-      "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+      "summary": "Moonshot AI launched Kimi K3.2 Flash on 22 December 2026, its first smaller Flash model built for speed and cost efficiency, with native image and video input. It is rolling out in Kimi apps first, with API access and open weights promised in the coming weeks.",
+      "plain": "A quicker, cheaper everyday AI assistant for routine chat, document and coding work, leaving the flagship for harder tasks.",
+      "url": "https://agentscamp.com/news/2026-12-23-moonshot-kimi-k3-2-flash",
+      "image": "https://agentscamp.com/news/2026-12-23-moonshot-kimi-k3-2-flash/opengraph-image?cbabdae1917da2c9"
     },
     {
-      "image": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg",
       "name": "Claude Opus 5.6",
-      "plain": "Anthropic's strongest model for hard coding, analysis and design work, aimed at teams that need the most capable assistant for complex projects.",
-      "summary": "Anthropic's flagship upgrade over Opus 5.5 for complex coding, analysis and design, available on paid plans and through AWS, Google Cloud and Microsoft Foundry at the same price as its predecessor, with stronger safeguards in high-risk areas.",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      "summary": "Anthropic released Claude Opus 5.6 on 21 December 2026 as a substantial improvement on Opus 5.5 for complex coding, analysis and design, at the same price. It ships with stronger safeguards in high-risk areas and is available on the Claude Platform and major clouds.",
+      "plain": "Anthropic's strongest model for complex coding and professional work, so teams can hand it harder jobs without paying more.",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "image": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg"
     },
     {
-      "image": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg",
       "name": "Claude Sonnet 5.6",
-      "plain": "A dependable everyday AI assistant for routine coding, reports and office work, now available to every Claude user including free accounts.",
-      "summary": "Anthropic's mid-tier upgrade over Sonnet 5.5 for everyday coding and high-volume professional work at the same price, now the default model on Claude's free plan.",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
-    },
-    {
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill",
-      "name": "GPT-6.2 Cyber",
-      "plain": "A specialist AI for approved security teams to find and fix serious software flaws before attackers can use them.",
-      "summary": "OpenAI's strongest cybersecurity model for finding exploits, patching the underlying bugs and red-teaming its own fixes, including on compiled binaries; access is limited to select vetted Daybreak Red customers, including through Amazon Bedrock.",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber/?ref=testingcatalog.com"
+      "summary": "Anthropic released Claude Sonnet 5.6 alongside Opus 5.6 on 21 December 2026, greatly improved over Sonnet 5.5 at the same per-token price. It becomes the default model on the free plan, bringing near-frontier intelligence to all Claude accounts.",
+      "plain": "A capable everyday AI model for reports, reviews and routine coding at scale, now free for every Claude user.",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "image": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg"
     }
   ]
 }

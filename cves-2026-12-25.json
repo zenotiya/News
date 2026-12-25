@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-25",
+  "items": [
+    {
+      "id": "CVE-2026-159443",
+      "summary": "facileManager before 6.0.11 has an unauthenticated SQL injection in admin-servers.php client registration; with the default account key an attacker can read password hashes and SSH private keys and activate unapproved servers. Published 24 December 2026; fixed in 6.0.11.",
+      "cvss": 10.0,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159443",
+      "plain": "facileManager lets an outsider steal passwords and server keys without logging in - upgrade to the fixed release now.",
+      "product": "facileManager",
+      "versions": "before 6.0.11"
+    },
+    {
+      "id": "CVE-2026-159562",
+      "summary": "Argo CD lets the repo-server follow committed symbolic links into a clone's .git directory, so someone who can push to a tracked repository can run commands on the server. CVE record published 24 December 2026; fixed in 3.4.19, 3.5.13 and 3.6.7.",
+      "cvss": 9.9,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159562",
+      "plain": "Argo CD lets someone with repository access run commands on the deployment server - upgrade to a fixed release.",
+      "product": "Argo CD",
+      "versions": "1.8.0 before 3.4.19 · 3.5.0 before 3.5.13 · 3.6.0 before 3.6.7"
+    },
+    {
+      "id": "CVE-2026-128955",
+      "summary": "Dell System Update versions prior to 2.3.0.2 contain a stack-based buffer overflow that an unauthenticated remote attacker could exploit to execute arbitrary code. CVE record published 24 December 2026; Dell advisory DSA-2026-553 lists 2.3.0.2 or later as remediated.",
+      "cvss": 9.8,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128955",
+      "plain": "Dell System Update lets an outsider take over a machine without logging in - update it on every managed system.",
+      "product": "Dell System Update",
+      "versions": "before 2.3.0.2"
+    },
+    {
+      "id": "CVE-2026-155101",
+      "summary": "MongoDB Ops Manager with self-registration enabled (the default) lets an unauthenticated party reset another local user's password, including the Global Owner, via a look-alike username. Published 22 December 2026; fixed in 8.0.29 and 9.0.3.",
+      "cvss": 9.8,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155101",
+      "plain": "MongoDB Ops Manager lets an outsider reset the top admin's password and take over - upgrade to the fixed release.",
+      "product": "MongoDB Ops Manager",
+      "versions": "8.0.0–8.0.28 · 9.0.0–9.0.2"
+    },
+    {
+      "id": "CVE-2026-139968",
+      "summary": "Movable Type's Listing Framework has a code injection flaw allowing a remote unauthenticated attacker to execute arbitrary Perl code; Six Apart confirmed attacks exploiting it on 24 December 2026. Fixed in 9.3.3, 9.0.13 and 8.8.9 (Premium 2.21).",
+      "cvss": 9.8,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+      "plain": "Movable Type websites are being attacked by outsiders who can take over the server - upgrade immediately and check logs.",
+      "product": "Movable Type / Movable Type Premium",
+      "versions": "9.3.2 and earlier · 9.0.12 and earlier · 8.8.8 and earlier · Premium 2.20 and earlier"
+    }
+  ]
+}

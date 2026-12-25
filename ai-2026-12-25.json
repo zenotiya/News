@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-25",
+  "items": [
+    {
+      "name": "Tencent Hy4.1 flash",
+      "summary": "Tencent released Hy4.1 flash as open weights on 24 December 2026, a multimodal model for office work, front-end coding and computer use. It refreshes the faster, lower-cost Hy tier while keeping the previous API pricing.",
+      "plain": "A fast, low-cost AI model businesses can run themselves for everyday office work, documents and computer tasks.",
+      "url": "https://neuralbrew.ai/en/articles/2026/12/tencent-hy4-1-flash-open-weights-pricing-task-cost-maas-license/",
+      "image": "https://neuralbrew.ai/assets/covers/en/tencent-hy4-1-flash-open-weights-pricing-task-cost-maas-license.jpg"
+    },
+    {
+      "name": "GLM-5.4 (open weights)",
+      "summary": "Z.ai published the open weights of its GLM-5.4 flagship on 23 December 2026, weeks after the hosted launch. The multimodal Loop Transformer is aimed at long-horizon agents and general coding, under a custom licence with a security-review gate for large model-hosting businesses.",
+      "plain": "A flagship AI model companies can now host themselves for coding and long-running agent work, instead of only renting it.",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/zai-org/GLM-5.4.png"
+    },
+    {
+      "name": "Kimi K3.2 Flash",
+      "summary": "Moonshot AI launched Kimi K3.2 Flash on 22 December 2026, its first smaller Flash model built for speed and cost efficiency, with native image and video input. It is rolling out in Kimi apps first, with API access and open weights promised in the coming weeks.",
+      "plain": "A quicker, cheaper everyday AI assistant for routine chat, document and coding work, leaving the flagship for harder tasks.",
+      "url": "https://agentscamp.com/news/2026-12-23-moonshot-kimi-k3-2-flash",
+      "image": "https://agentscamp.com/news/2026-12-23-moonshot-kimi-k3-2-flash/opengraph-image?cbabdae1917da2c9"
+    },
+    {
+      "name": "Claude Opus 5.6",
+      "summary": "Anthropic released Claude Opus 5.6 on 21 December 2026 as a substantial improvement on Opus 5.5 for complex coding, analysis and design, at the same price. It ships with stronger safeguards in high-risk areas and is available on the Claude Platform and major clouds.",
+      "plain": "Anthropic's strongest model for complex coding and professional work, so teams can hand it harder jobs without paying more.",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "image": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg"
+    },
+    {
+      "name": "Claude Sonnet 5.6",
+      "summary": "Anthropic released Claude Sonnet 5.6 alongside Opus 5.6 on 21 December 2026, greatly improved over Sonnet 5.5 at the same per-token price. It becomes the default model on the free plan, bringing near-frontier intelligence to all Claude accounts.",
+      "plain": "A capable everyday AI model for reports, reviews and routine coding at scale, now free for every Claude user.",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "image": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg"
+    }
+  ]
+}
