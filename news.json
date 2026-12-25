@@ -1,34 +1,34 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "sections": [
     {
       "items": [
         {
-          "action": "Upgrade Movable Type to 9.3.3, 9.0.13 or 8.8.9 and remove mt-wizard.cgi where setup is complete; upgrade CatDV Server to 10.8.1 or later, then audit admin accounts and hunt for compromise.",
-          "details": "The Movable Type flaws include unauthenticated OS command injection in mt-wizard.cgi (CVE-2026-125615, CVSS 9.8) and a Data API information disclosure. The CatDV flaws include missing authentication that can allow rogue administrator account creation, plus SQL injection; CatDV Server before 10.8.1 is affected.",
+          "action": "Block public internet access to NG/MF servers, including through reverse proxies, until the Dec 28 fixes are applied; check for rogue admin accounts and other signs of compromise.",
+          "details": "No CVE identifiers have been disclosed yet. Fixes are due in PaperCut NG/MF 26.0.8 and 25.0.15 on Dec 28, 2026 at 23:00 UTC; versions 26.0.7 and 25.0.14 are affected, and version 24 and earlier will not get a backport. PaperCut Hive, Pocket, Mobility Print and Print Deploy are not affected.",
+          "image": "https://images.g2crowd.com/uploads/vendor/image/54762/e0f773eeaf3ed3ef6d18046a3cf1cb86.png",
+          "severity": "Critical",
+          "summary": "PaperCut warned on Dec 24 that threat actors are actively exploiting multiple unpatched flaws in internet-facing NG/MF print servers through AI-generated, multi-step attacks.",
+          "title": "PaperCut NG/MF zero-days under AI-assisted attack; patch due Dec 28",
+          "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+        },
+        {
+          "action": "Upgrade to 17.0.5, or 15.0.15 on the LTS line (16.x gets no fix); until then disable Actions, then audit pull_request_target runs and rotate exposed secrets.",
+          "details": "A pull request could use an unintended Git reference instead of a real branch as its base. Affected: Forgejo before 15.0.15 and 16.0.0 through 17.0.4 with Actions enabled. Codeberg said the exploit was used against the Forgejo organisation on Dec 22 and switched Actions off site-wide.",
+          "image": "https://www.ssnowden.com/images/forgejo-logo.png",
+          "severity": "Critical",
+          "summary": "CVE-2026-159194 (CVSS 9.9) in Forgejo Actions lets a signed-in user run an attacker-supplied pull_request_target workflow with access to repository secrets; the CVE record says it was exploited in the wild in December 2026.",
+          "title": "Forgejo flaw CVE-2026-159194 exploited to steal repository secrets",
+          "url": "https://blog.ostorlab.co/forgejo-actions-flaw-secrets-cve-2026-159194.html"
+        },
+        {
+          "action": "Upgrade to 9.3.3, 9.0.13 or 8.8.9 now; if you cannot, restrict mt.cgi and mt-data-api.cgi to trusted IPs and review access logs for suspicious requests.",
+          "details": "The flaw affects Movable Type from 5.1 onward where the admin panel or Data API is internet-reachable. Fixes shipped Dec 22 in 9.3.3, 9.0.13 and 8.8.9. This is separate from the wizard command injection CVE-2026-125615 that CISA added to KEV on Dec 23.",
           "image": "https://www.scice.co.jp/img/MovableType.png",
           "severity": "Critical",
-          "summary": "On Dec 23, CISA added CVE-2026-125615 and CVE-2026-144980 in Six Apart Movable Type, plus CVE-2026-156441 and CVE-2026-156442 in Quantum CatDV Server, to its Known Exploited Vulnerabilities catalog, with a Dec 26 federal deadline.",
-          "title": "CISA adds four exploited Movable Type and Quantum CatDV flaws to KEV",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "action": "Verify every HX Primary and HX-DMZ appliance is on the fixed security content, disconnect HX-DMZ before patching if still exposed, and check Trellix indicators of compromise before trusting the console.",
-          "details": "CVE-2026-13403 is an SSRF flaw that can lead to unauthenticated command execution; the other two are authentication bypass flaws allowing arbitrary file upload or exposure of restricted information. Trellix shipped fixes in stages from Dec 7, with Security Content 999.108 or 999.208 on Dec 14 and an HX-DMZ hotfix on Dec 16.",
-          "image": "https://www.crayon.com/globalassets/germany/security/andere-hertseller/trellix.png",
-          "severity": "Critical",
-          "summary": "Trellix confirmed zero-day attacks on internet-facing HX appliances on Dec 5, and ENISA now lists three critical HX flaws as exploited: CVE-2026-13403, CVE-2026-107105 and CVE-2026-107101.",
-          "title": "Trellix HX zero-day attacks confirmed; three critical flaws listed as exploited",
-          "url": "https://securityaffairs.com/206270/security/attackers-exploit-critical-trellix-hx-vulnerabilities-before-patches.html"
-        },
-        {
-          "action": "Set mms.user.invitationOnly to true to disable self-registration, restrict network access to the Ops Manager console, and audit recent registrations and password-reset events.",
-          "details": "MongoDB disclosed the Unicode case-handling mismatch on Dec 22; affected ranges are Ops Manager 8.0.0 to 8.0.29 and 9.0.0 to 9.0.3, and no fixed version was named in reporting on Dec 23. CISA recorded no known exploitation at disclosure, but a public proof of concept was reported on Dec 23.",
-          "image": "https://buyp.in/wp-content/uploads/2022/02/mongo-db-768x512.png",
-          "severity": "Critical",
-          "summary": "A critical password-reset flaw in self-managed MongoDB Ops Manager (CVE-2026-155101, CVSS 9.8) lets an unauthenticated attacker set another local user's password, including the Global Owner, where self-registration is enabled.",
-          "title": "MongoDB Ops Manager flaw CVE-2026-155101 can hand over the Global Owner account",
-          "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+          "summary": "Six Apart said on Dec 24 that attackers are exploiting CVE-2026-139968, an unauthenticated Perl code injection flaw in Movable Type's Listing Framework, alongside the Data API information leak CVE-2026-144980.",
+          "title": "Third Movable Type flaw, CVE-2026-139968, now confirmed exploited",
+          "url": "https://securityreview.com/news/six-apart-warns-attackers-are-exploiting-a-movable-type-flaw-that-can-let-them"
         }
       ],
       "title": "Act on Today"
@@ -36,31 +36,31 @@
     {
       "items": [
         {
-          "action": "Treat DC Water-themed messages as untrusted until the utility confirms or denies the claim; utilities should review vendor and remote-access exposure.",
-          "details": "The group claims the data includes SCADA process data, a 129.8 GB GIS database, passwords and API keys. The claim is unverified, and it is separate from the CSG billing-vendor incident DC Water disclosed on Dec 18, where it said there was no indication its internal systems were compromised.",
-          "image": "https://tunnelingonline.com/wp-content/uploads/2017/07/dc-water-logo.png",
+          "action": "Research participants should watch for UH notification letters and treat related phishing as likely; healthcare defenders should note the research-server entry point.",
+          "details": "UH confirmed on Dec 21 that an unauthorised party took research study participant files during an intrusion on Oct 21-22, but has not named the attacker or said how many people are affected. Rhysida's role and figures are unconfirmed.",
+          "image": "https://horndeski.com/wp-content/uploads/2022/05/Untitled-design-6.png",
           "severity": "High",
-          "summary": "Brain Cipher listed DC Water on its leak site on Dec 22-23, claiming 616 GB in more than 1,157,000 files, with a Jan 12, 2027 publication deadline.",
-          "title": "Brain Cipher claims 616 GB stolen from DC Water (unverified)",
-          "url": "https://reconx.io/research/dc-water-data-breach-claim-brain-cipher"
+          "summary": "On Dec 24 the Rhysida ransomware group listed University Hospitals Health System in Cleveland, claiming 653,891 files and 362 GB of research data.",
+          "title": "Rhysida claims 362 GB stolen from University Hospitals (unverified)",
+          "url": "https://wasteland.me/intel/university-hospitals-cleveland-rhysida-ransomware"
         },
         {
-          "action": "Check whether your organisation or its analytics and marketing vendors are named, and treat dataset provenance as the first question before assuming a core breach.",
-          "details": "Many listings point to vendor-held marketing, storefront search or third-party analytics datasets rather than direct core network intrusions; the Lyft listing, for example, is described as analytics-provider business records. The claims remain unverified by the named companies.",
-          "image": "https://spcdn.shortpixel.ai/spio/ret_img+q_cdnize+to_auto+s_webp:avif/b2b-cyber-security.de/wp-content/uploads/2025/07/Depositphotos_565405810_S350.jpg",
+          "action": "Lenders and credit unions should watch for borrower-targeted fraud using loan details; borrowers should be wary of Navient-themed messages.",
+          "details": "The claim includes credit scores, incomes and debt-to-income ratios, plus a sample archive. Navient had not issued a public statement confirming an incident, so the scope and origin remain unverified.",
+          "image": "https://topclassactions.com/wp-content/uploads/2015/12/Navient-420x420.png",
           "severity": "High",
-          "summary": "Extortion group n0n added 22 organisations to the exposed section of its leak site on Dec 23 after payment deadlines expired, naming Alphabet, DoorDash, Lyft, McKesson and HUMAN Security among others.",
-          "title": "n0n lists 22 organisations including Alphabet, DoorDash, Lyft and McKesson (unverified)",
-          "url": "https://breachnews.com/breaches/n0n-alphabet-doordash-lyft-mckesson-leak-site-claims/"
+          "summary": "On Dec 24 the Redwire group listed US student loan servicer Navient, claiming about 1.1 million private education loan borrower records from 2014 to 2026, with a Dec 26 publication deadline.",
+          "title": "Redwire claims 1.1 million Navient borrower records (unverified)",
+          "url": "https://neononsecurity.com/article/redwire-ransomware-lists-navient-1-1m-borrower-loan-records"
         },
         {
-          "action": "Anyone who registered tools or raised support tickets should watch for warranty-themed phishing and change reused passwords.",
-          "details": "The entry lists names, phone numbers, physical addresses, support tickets and warranty claims, with a Dec 17 breach date. Reporting found no matching customer incident notice from the company as of Dec 23, so brand-level impact is still unclear.",
-          "image": "https://s3-symbol-logo.tradingview.com/stanley-black-and-decker--600.png",
+          "action": "Any organisation still unpatched for CVE-2026-142748 should treat it as urgent; residents should watch for official notices and related phishing.",
+          "details": "DOTComm, the shared IT agency, said attackers entered through NemesIIS, a critical Microsoft framework flaw tracked as CVE-2026-142748. The INC group claimed the attack with a Dec 29 deadline; officials have not confirmed its role or what data was taken.",
+          "image": "https://images.crunchbase.com/image/upload/t_cb-default-original/7219bfc6c18740eead7c3633f8a76f69",
           "severity": "High",
-          "summary": "Have I Been Pwned added a Stanley Black & Decker breach entry on Dec 23 with 4,571,203 email addresses, after Redwire published data it claimed came from the company's Zendesk support platform.",
-          "title": "Stanley Black & Decker breach entry lists 4.6 million email addresses",
-          "url": "https://developerscodex.com/stanley-black-decker-data-breach/"
+          "summary": "The City of Omaha and Douglas County confirmed their Dec 13 shared-network outage was a ransomware attack and that data was stolen, with forensic analysis under way with the FBI.",
+          "title": "Omaha and Douglas County confirm ransomware attack with data theft",
+          "url": "https://www.cyberbreaches.org/en/incidents/omaha-douglas-county-2026-12-15"
         }
       ],
       "title": "Breaches & Ransomware"
@@ -68,36 +68,36 @@
     {
       "items": [
         {
-          "action": "Banking clients should watch for follow-up disclosure on scope; defenders should treat the December run of bank incidents as a sector-wide campaign signal.",
-          "details": "In its exchange filing the bank said preliminary assessment had identified no financial loss to the bank or its customers and no material impact on operations was expected, with a detailed assessment under way. It did not say which systems were targeted.",
-          "image": "https://thenewsmanofindia.com/wp-content/uploads/2025/07/logo_24.01.2024.png",
-          "severity": "High",
-          "summary": "Punjab & Sind Bank disclosed on Dec 22 that it had detected an attempted cybersecurity incident, making it the fourth Indian bank to report a cyber incident in December 2026.",
-          "title": "Punjab & Sind Bank discloses attempted cyber incident, no loss identified",
-          "url": "https://www.moneycontrol.com/news/business/stocks/punjab-sind-bank-shares-fall-nearly-1-after-lender-detects-cybersecurity-incident-14109881.html"
+          "action": "CSB customers should check statements for unauthorised debits and report them to the bank at once; banking clients should treat the December run as a sector pattern.",
+          "details": "The Kerala-based lender temporarily suspended some digital banking services, since restored, and said there is no material impact on its financial position. It did not disclose how many customers were affected or how much money was involved. It is the fifth Indian bank to disclose a cyber incident in December.",
+          "image": "https://cdn.prod.website-files.com/5ff41ef56b696d4e73d822ec/683d69534afaa5675c73f391_CSB%20Bank_Logo_Color.png",
+          "severity": "Critical",
+          "summary": "CSB Bank told the stock exchanges on Dec 24 that it detected unauthorised transactions in certain customer accounts, suspected to have resulted from a cyber incident.",
+          "title": "CSB Bank detects unauthorised transactions, suspects cyber incident",
+          "url": "https://www.business-standard.com/industry/banking/csb-bank-detects-unauthorised-transactions-in-suspected-cyber-incident-126122401112_1.html"
+        },
+        {
+          "action": "Bank of India customers should change passwords once services return and watch for credential phishing; defenders should review transaction-flow credential controls.",
+          "details": "Fund transfers and beneficiary additions were suspended across retail internet banking, mobile banking and corporate internet banking; QR payments were also paused and the Omni Neo app left view-only. The bank said there is no material impact on domestic operations so far and gave no restoration timeline.",
+          "image": "https://prisminnovations.in/assets/img/clients/client-9.png",
+          "severity": "Critical",
+          "summary": "Bank of India said on Dec 24 it detected an attempted cyber incident in its Universal Application transaction flow, with a few customers' credentials suspected compromised.",
+          "title": "Bank of India suspends online fund transfers after cyber incident",
+          "url": "https://www.cnbctv18.com/technology/bank-of-india-suspends-fund-transfers-beneficiary-additions-after-cyber-security-incident-20060548.htm"
         },
         {
           "action": "Banks should confirm flagged IPs from agency advisories are actually blocked at payment portals, and test maker-checker and OTP controls against admin-level compromise.",
-          "details": "Hackers targeted MahaPay, the corporate payment portal, and Rs 92.52 crore was siphoned through 1,113 transactions across 57 banks, with MRRDA and BCCI accounts among those hit. RBI has since urged banks to plug software vulnerabilities, according to Dec 23 reporting.",
-          "image": "https://indianpsu.com/wp-content/uploads/2025/03/Bank-of-Maharashtra.jpg",
+          "details": "The breach allegedly compromised maker-checker authorisation and OTP verification, enabling 1,113 unauthorised transactions of about Rs 92.5 crore across 57 banks between Dec 14 and 17. Around Rs 17.5 crore has been frozen or recovered, and six people whose accounts received over Rs 10 crore were detained.",
+          "image": "https://vectorseek.com/wp-content/uploads/2023/09/Bank-of-Maharashtra-Logo-Vector.svg-.png",
           "severity": "Critical",
-          "summary": "Reporting on Dec 23 said some China and Hong Kong IP addresses used in the Bank of Maharashtra cyber heist had been shared with banks at a Nov 19 cybersecurity meeting, weeks before the Dec 14-17 attack.",
-          "title": "Bank of Maharashtra heist IPs were flagged a month before the Rs 92.52 crore fraud",
-          "url": "https://www.moneycontrol.com/news/india/bank-of-maharashtra-s-rs-92-52-crore-cyber-heist-traced-to-china-hong-kong-ip-addresses-flagged-weeks-before-attack-report-14109843.html"
-        },
-        {
-          "action": "CloudSEK customers and academy users should watch for targeted phishing and rotate any credentials shared with the firm until the claim is settled.",
-          "details": "The claim, reported Dec 23, alleges access to 143 internal services, cloud configurations, HubSpot and Salesforce records, and 4,860 training academy records including 1,797 email addresses. It has not been independently verified; CloudSEK's CEO alleged an AI-driven attack campaign to force deletion of the research.",
-          "image": "https://kbi.media/wp-content/uploads/2025/01/cloudsek_1616565006131.png",
-          "severity": "High",
-          "summary": "Ransomware group WhiteArmor claimed around 18 GB of internal data from cybersecurity firm CloudSEK, days after CloudSEK published an investigation into the group's operations on Dec 17.",
-          "title": "WhiteArmor claims 18 GB stolen from CloudSEK after its exposé (unverified)",
-          "url": "https://www.ndtv.com/business-news/cybersecurity-company-targeted-by-hackers-what-we-know-12505185"
+          "summary": "Reporting on Dec 24 said some China and Hong Kong IP addresses used in the Bank of Maharashtra breach had been flagged by central agencies and shared with financial institutions at a Nov 19 meeting.",
+          "title": "Bank of Maharashtra heist IPs were flagged to banks a month earlier",
+          "url": "https://inc42.com/buzz/bank-of-maharashtra-cyber-breach-china-hong-kong-ips-flagged-a-month-earlier/"
         }
       ],
       "title": "India"
     }
   ],
-  "subtitle": "Thursday, December 24 - Here's what's worth your attention today.",
+  "subtitle": "Friday, December 25 - Here's what's worth your attention today.",
   "title": "Morning Cybersecurity Digest"
 }

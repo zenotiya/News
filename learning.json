@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-24",
-  "count": 84,
+  "updated": "2026-12-25",
+  "count": 85,
   "items": [
+    {
+      "date": "2026-12-25",
+      "topic": "Active Directory & identity",
+      "title": "AD Certificate Services (AD CS) ESC1-ESC16 template abuse",
+      "what": "an enrollee-supplies-subject template with client-auth EKU and low-privilege enrolment lets any domain user mint a cert as a Domain Admin and PKINIT for their NT hash - no password needed; audit with Certipy find, fix by removing enrollee-supplied SAN, manager approval, and enrolment-agent restrictions"
+    },
     {
       "date": "2026-12-24",
       "topic": "Web application security",
