@@ -5,37 +5,37 @@
   "worst_cvss": 10.0,
   "priorities": [
     {
-      "id": "CVE-2026-159443",
+      "id": "CVE-2026-158921",
       "cvss": 10.0,
-      "summary": "facileManager before 6.0.11 has an unauthenticated SQL injection in admin-servers.php client registration; with the default account key an attacker can read password hashes and SSH private keys and activate unapproved servers. Published 24 December 2026; fixed in 6.0.11.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159443",
-      "plain": "facileManager lets an outsider steal passwords and server keys without logging in - upgrade to the fixed release now.",
-      "product": "facileManager",
-      "versions": "before 6.0.11"
+      "summary": "A command injection flaw in the Feedback Module of Mitel MiCollab Client Service and MiVoice Business Solution Virtual Instance lets an unauthenticated attacker run arbitrary commands. CVE record published 23 December 2026; fixed in MiCollab 9.8 SP3 FP2 and 10.2 SP1 FP2, and MiVB SVI 2.1.0.9-4.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158921",
+      "plain": "Mitel MiCollab lets an outsider run commands on the phone system without logging in - upgrade to the fixed release.",
+      "product": "Mitel MiCollab / MiVoice Business Solution Virtual Instance (MiVB SVI)",
+      "versions": "before 9.8 SP3 FP2 · 10 to before 10.2 SP1 FP2 · MiVB SVI before 2.1.0.9-4"
     },
     {
-      "id": "CVE-2026-159562",
-      "cvss": 9.9,
-      "summary": "Argo CD lets the repo-server follow committed symbolic links into a clone's .git directory, so someone who can push to a tracked repository can run commands on the server. CVE record published 24 December 2026; fixed in 3.4.19, 3.5.13 and 3.6.7.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159562",
-      "plain": "Argo CD lets someone with repository access run commands on the deployment server - upgrade to a fixed release.",
-      "product": "Argo CD",
-      "versions": "1.8.0 before 3.4.19 · 3.5.0 before 3.5.13 · 3.6.0 before 3.6.7"
-    },
-    {
-      "id": "CVE-2026-128955",
+      "id": "CVE-2026-103052",
       "cvss": 9.8,
-      "summary": "Dell System Update versions prior to 2.3.0.2 contain a stack-based buffer overflow that an unauthenticated remote attacker could exploit to execute arbitrary code. CVE record published 24 December 2026; Dell advisory DSA-2026-553 lists 2.3.0.2 or later as remediated.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128955",
-      "plain": "Dell System Update lets an outsider take over a machine without logging in - update it on every managed system.",
-      "product": "Dell System Update",
-      "versions": "before 2.3.0.2"
+      "summary": "RSA Authentication Manager has an unauthenticated remote code execution chain in its CT-KIP web service, which provisions SecurID token material and faces untrusted networks. CVE record published 25-26 December 2026; fixed in 8.9 P4, 8.8 P5 and 8.7 SP2 P8.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103052",
+      "plain": "RSA Authentication Manager lets an outsider take over the login server without credentials - patch every appliance and Web Tier.",
+      "product": "RSA Authentication Manager",
+      "versions": "8.9 to 8.9 P3 · 8.8 to 8.8 P4 · 8.7 to 8.7 SP2 P7 and earlier"
+    },
+    {
+      "id": "CVE-2026-150062",
+      "cvss": 9.8,
+      "summary": "Aviwest (Haivision) Streamhub before 4.0.0 allows authentication bypass: a hardcoded value can forge a token granting administrative access to WebSocket resources. Published 25-26 December 2026; fixed in 4.0.0 and later.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150062",
+      "plain": "Haivision Streamhub lets an outsider gain admin access without logging in - upgrade to the fixed release.",
+      "product": "Haivision Streamhub",
+      "versions": "before 4.0.0"
     }
   ],
   "model": {
-    "name": "Tencent Hy4.1 flash",
-    "summary": "Tencent released Hy4.1 flash as open weights on 24 December 2026, a multimodal model for office work, front-end coding and computer use. It refreshes the faster, lower-cost Hy tier while keeping the previous API pricing.",
-    "url": "https://neuralbrew.ai/en/articles/2026/12/tencent-hy4-1-flash-open-weights-pricing-task-cost-maas-license/",
-    "plain": "A fast, low-cost AI model businesses can run themselves for everyday office work, documents and computer tasks."
+    "name": "Ling-3.3-flash",
+    "summary": "Ant Group's inclusionAI published Ling-3.3-flash open weights on 24-25 December 2026, a native multimodal model accepting text, image and video input under an MIT licence. It is a large self-host option for teams that want a capable model on their own infrastructure.",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "plain": "A large AI model companies can download and run themselves for document, image and video work, keeping data in-house."
   }
 }

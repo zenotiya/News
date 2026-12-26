@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-26",
+  "items": [
+    {
+      "name": "Ling-3.3-flash",
+      "summary": "Ant Group's inclusionAI published Ling-3.3-flash open weights on 24-25 December 2026, a native multimodal model accepting text, image and video input under an MIT licence. It is a large self-host option for teams that want a capable model on their own infrastructure.",
+      "plain": "A large AI model companies can download and run themselves for document, image and video work, keeping data in-house.",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/inclusionAI/Ling-3.3-flash.png"
+    },
+    {
+      "name": "llm-jp-4.2-8b-thinking",
+      "summary": "Japan's National Institute of Informatics released llm-jp-4.2-8b-thinking on 25 December 2026, an open-weight Japanese and English reasoning model under Apache 2.0. It is aimed at research and local deployment, with larger versions in the series still to come.",
+      "plain": "A small open AI model for Japanese and English work that teams can run locally for research and internal tools.",
+      "url": "https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/llm-jp/llm-jp-4.2-8b-thinking.png"
+    },
+    {
+      "name": "Tencent Hy4.1 flash",
+      "summary": "Tencent released Hy4.1 flash as open weights on 24 December 2026, a multimodal model for office work, front-end coding and computer use. It refreshes the faster, lower-cost Hy tier while keeping the previous API pricing.",
+      "plain": "A fast, low-cost AI model businesses can run themselves for everyday office work, documents and computer tasks.",
+      "url": "https://neuralbrew.ai/en/articles/2026/12/tencent-hy4-1-flash-open-weights-pricing-task-cost-maas-license/",
+      "image": "https://neuralbrew.ai/assets/covers/en/tencent-hy4-1-flash-open-weights-pricing-task-cost-maas-license.jpg"
+    },
+    {
+      "name": "Gemini Helium for cyber",
+      "summary": "Google made Gemini Helium for cyber available on 23 December 2026 to approved Fairwind Program accounts, configured for authorised defensive work. It targets high-volume security tasks such as vulnerability patch drafting and web security testing with parallel subagents.",
+      "plain": "A security-focused AI model vetted defence teams can use at scale to find flaws and draft fixes faster.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png"
+    },
+    {
+      "name": "Pangram 4.2",
+      "summary": "Pangram Labs released Pangram 4.2 on 23 December 2026, a retrained AI-writing detector aimed at text from the newest frontier models. The company reports far fewer misses on recent model output and fewer false reports on human writing.",
+      "plain": "An updated checker that helps schools and businesses tell whether a document was written by a person or by AI.",
+      "url": "https://siliconangle.com/2026/12/24/ai-generated-text-detector-pangram-releases-improved-system-to-catch-newest-frontier-models/",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/robot-examining-essay-cropped.png"
+    }
+  ]
+}

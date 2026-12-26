@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-26",
+  "items": [
+    {
+      "id": "CVE-2026-158921",
+      "summary": "A command injection flaw in the Feedback Module of Mitel MiCollab Client Service and MiVoice Business Solution Virtual Instance lets an unauthenticated attacker run arbitrary commands. CVE record published 23 December 2026; fixed in MiCollab 9.8 SP3 FP2 and 10.2 SP1 FP2, and MiVB SVI 2.1.0.9-4.",
+      "cvss": 10.0,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158921",
+      "plain": "Mitel MiCollab lets an outsider run commands on the phone system without logging in - upgrade to the fixed release.",
+      "product": "Mitel MiCollab / MiVoice Business Solution Virtual Instance (MiVB SVI)",
+      "versions": "before 9.8 SP3 FP2 · 10 to before 10.2 SP1 FP2 · MiVB SVI before 2.1.0.9-4"
+    },
+    {
+      "id": "CVE-2026-103052",
+      "summary": "RSA Authentication Manager has an unauthenticated remote code execution chain in its CT-KIP web service, which provisions SecurID token material and faces untrusted networks. CVE record published 25-26 December 2026; fixed in 8.9 P4, 8.8 P5 and 8.7 SP2 P8.",
+      "cvss": 9.8,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103052",
+      "plain": "RSA Authentication Manager lets an outsider take over the login server without credentials - patch every appliance and Web Tier.",
+      "product": "RSA Authentication Manager",
+      "versions": "8.9 to 8.9 P3 · 8.8 to 8.8 P4 · 8.7 to 8.7 SP2 P7 and earlier"
+    },
+    {
+      "id": "CVE-2026-150062",
+      "summary": "Aviwest (Haivision) Streamhub before 4.0.0 allows authentication bypass: a hardcoded value can forge a token granting administrative access to WebSocket resources. Published 25-26 December 2026; fixed in 4.0.0 and later.",
+      "cvss": 9.8,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150062",
+      "plain": "Haivision Streamhub lets an outsider gain admin access without logging in - upgrade to the fixed release.",
+      "product": "Haivision Streamhub",
+      "versions": "before 4.0.0"
+    },
+    {
+      "id": "CVE-2026-150061",
+      "summary": "Haivision (Aviwest) Streamhub before 4.4.9 allows an authenticated high-privilege user to execute arbitrary Linux commands with administrator privileges when updating the Samba/FTP password. Published 25-26 December 2026; fixed in 4.4.9.",
+      "cvss": 9.1,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150061",
+      "plain": "Haivision Streamhub lets a privileged user run any command on the device - upgrade to the fixed release.",
+      "product": "Haivision Streamhub",
+      "versions": "before 4.4.9"
+    },
+    {
+      "id": "CVE-2026-160082",
+      "summary": "jackc pgx 5.0.0 before 5.14.0 does not check the database server hostname when sslmode=verify-ca is used without a root certificate, so a network attacker with any publicly trusted certificate can impersonate the PostgreSQL server. Published 26 December 2026; fixed in 5.14.0.",
+      "cvss": 9.1,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160082",
+      "plain": "The pgx database driver can be tricked into trusting a fake database server - update applications to the fixed version.",
+      "product": "jackc pgx",
+      "versions": "5.0.0 before 5.14.0"
+    }
+  ]
+}

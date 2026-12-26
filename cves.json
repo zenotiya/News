@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "items": [
     {
-      "id": "CVE-2026-159443",
-      "summary": "facileManager before 6.0.11 has an unauthenticated SQL injection in admin-servers.php client registration; with the default account key an attacker can read password hashes and SSH private keys and activate unapproved servers. Published 24 December 2026; fixed in 6.0.11.",
+      "id": "CVE-2026-158921",
+      "summary": "A command injection flaw in the Feedback Module of Mitel MiCollab Client Service and MiVoice Business Solution Virtual Instance lets an unauthenticated attacker run arbitrary commands. CVE record published 23 December 2026; fixed in MiCollab 9.8 SP3 FP2 and 10.2 SP1 FP2, and MiVB SVI 2.1.0.9-4.",
       "cvss": 10.0,
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159443",
-      "plain": "facileManager lets an outsider steal passwords and server keys without logging in - upgrade to the fixed release now.",
-      "product": "facileManager",
-      "versions": "before 6.0.11"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158921",
+      "plain": "Mitel MiCollab lets an outsider run commands on the phone system without logging in - upgrade to the fixed release.",
+      "product": "Mitel MiCollab / MiVoice Business Solution Virtual Instance (MiVB SVI)",
+      "versions": "before 9.8 SP3 FP2 · 10 to before 10.2 SP1 FP2 · MiVB SVI before 2.1.0.9-4"
     },
     {
-      "id": "CVE-2026-159562",
-      "summary": "Argo CD lets the repo-server follow committed symbolic links into a clone's .git directory, so someone who can push to a tracked repository can run commands on the server. CVE record published 24 December 2026; fixed in 3.4.19, 3.5.13 and 3.6.7.",
-      "cvss": 9.9,
-      "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159562",
-      "plain": "Argo CD lets someone with repository access run commands on the deployment server - upgrade to a fixed release.",
-      "product": "Argo CD",
-      "versions": "1.8.0 before 3.4.19 · 3.5.0 before 3.5.13 · 3.6.0 before 3.6.7"
-    },
-    {
-      "id": "CVE-2026-128955",
-      "summary": "Dell System Update versions prior to 2.3.0.2 contain a stack-based buffer overflow that an unauthenticated remote attacker could exploit to execute arbitrary code. CVE record published 24 December 2026; Dell advisory DSA-2026-553 lists 2.3.0.2 or later as remediated.",
+      "id": "CVE-2026-103052",
+      "summary": "RSA Authentication Manager has an unauthenticated remote code execution chain in its CT-KIP web service, which provisions SecurID token material and faces untrusted networks. CVE record published 25-26 December 2026; fixed in 8.9 P4, 8.8 P5 and 8.7 SP2 P8.",
       "cvss": 9.8,
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128955",
-      "plain": "Dell System Update lets an outsider take over a machine without logging in - update it on every managed system.",
-      "product": "Dell System Update",
-      "versions": "before 2.3.0.2"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103052",
+      "plain": "RSA Authentication Manager lets an outsider take over the login server without credentials - patch every appliance and Web Tier.",
+      "product": "RSA Authentication Manager",
+      "versions": "8.9 to 8.9 P3 · 8.8 to 8.8 P4 · 8.7 to 8.7 SP2 P7 and earlier"
     },
     {
-      "id": "CVE-2026-155101",
-      "summary": "MongoDB Ops Manager with self-registration enabled (the default) lets an unauthenticated party reset another local user's password, including the Global Owner, via a look-alike username. Published 22 December 2026; fixed in 8.0.29 and 9.0.3.",
+      "id": "CVE-2026-150062",
+      "summary": "Aviwest (Haivision) Streamhub before 4.0.0 allows authentication bypass: a hardcoded value can forge a token granting administrative access to WebSocket resources. Published 25-26 December 2026; fixed in 4.0.0 and later.",
       "cvss": 9.8,
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155101",
-      "plain": "MongoDB Ops Manager lets an outsider reset the top admin's password and take over - upgrade to the fixed release.",
-      "product": "MongoDB Ops Manager",
-      "versions": "8.0.0–8.0.28 · 9.0.0–9.0.2"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150062",
+      "plain": "Haivision Streamhub lets an outsider gain admin access without logging in - upgrade to the fixed release.",
+      "product": "Haivision Streamhub",
+      "versions": "before 4.0.0"
     },
     {
-      "id": "CVE-2026-139968",
-      "summary": "Movable Type's Listing Framework has a code injection flaw allowing a remote unauthenticated attacker to execute arbitrary Perl code; Six Apart confirmed attacks exploiting it on 24 December 2026. Fixed in 9.3.3, 9.0.13 and 8.8.9 (Premium 2.21).",
-      "cvss": 9.8,
+      "id": "CVE-2026-150061",
+      "summary": "Haivision (Aviwest) Streamhub before 4.4.9 allows an authenticated high-privilege user to execute arbitrary Linux commands with administrator privileges when updating the Samba/FTP password. Published 25-26 December 2026; fixed in 4.4.9.",
+      "cvss": 9.1,
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
-      "plain": "Movable Type websites are being attacked by outsiders who can take over the server - upgrade immediately and check logs.",
-      "product": "Movable Type / Movable Type Premium",
-      "versions": "9.3.2 and earlier · 9.0.12 and earlier · 8.8.8 and earlier · Premium 2.20 and earlier"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150061",
+      "plain": "Haivision Streamhub lets a privileged user run any command on the device - upgrade to the fixed release.",
+      "product": "Haivision Streamhub",
+      "versions": "before 4.4.9"
+    },
+    {
+      "id": "CVE-2026-160082",
+      "summary": "jackc pgx 5.0.0 before 5.14.0 does not check the database server hostname when sslmode=verify-ca is used without a root certificate, so a network attacker with any publicly trusted certificate can impersonate the PostgreSQL server. Published 26 December 2026; fixed in 5.14.0.",
+      "cvss": 9.1,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160082",
+      "plain": "The pgx database driver can be tricked into trusting a fake database server - update applications to the fixed version.",
+      "product": "jackc pgx",
+      "versions": "5.0.0 before 5.14.0"
     }
   ]
 }
