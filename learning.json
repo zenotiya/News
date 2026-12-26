@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-25",
-  "count": 85,
+  "updated": "2026-12-26",
+  "count": 86,
   "items": [
+    {
+      "date": "2026-12-26",
+      "topic": "Blue team & detection engineering",
+      "title": "Sigma correlation rules",
+      "what": "single-event Sigma rules fire on one log line, correlation rules (temporal, temporal_ordered, event_count, value_count) join multiple base rules over a timespan grouped by a field such as host/user/IP - e.g. password-spray = many failed logons (event_count) then one success (temporal_ordered), or discovery burst = whoami + net group + nltest within 10 minutes on one host; the win is catching multi-step behaviour where each step alone is benign/noisy, the cost is stateful backend support and tuning group-by/timespan so NAT/shared accounts do not merge strangers;",
+      "takeaway": "convert one noisy single-event rule into a correlation, test it with Atomic Red Team / replayed logs, and check the SIEM actually supports the correlation type before promising it"
+    },
     {
       "date": "2026-12-25",
       "topic": "Active Directory & identity",

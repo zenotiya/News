@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-26",
+  "title": "Morning Cybersecurity Digest",
+  "subtitle": "Saturday, December 26 — Here's what's worth your attention today.",
+  "sections": [
+    {
+      "title": "Act on Today",
+      "items": [
+        {
+          "title": "Mitel MiCollab gets new CVSS 10.0 command-injection IDs",
+          "severity": "Critical",
+          "summary": "Newly published records CVE-2026-158921 and CVE-2026-158912 describe unauthenticated command injection in Mitel MiCollab components, both scored CVSS 10.0.",
+          "details": "CVE-2026-158921 is in the Feedback Module of MiCollab Client Service (also MiVoice Business Solution Virtual Instance); CVE-2026-158912 is in NuPoint Unified Messaging. A related MiCollab Client Service flaw, CVE-2026-158923, is also CVSS 10.0. No exploitation confirmation was found for these new IDs.",
+          "action": "Apply Mitel advisory MISA-2026-0005 updates for MiCollab/MiVB SVI and keep management interfaces off the internet until patched.",
+          "url": "https://krp.hk/news/2026/12/26/today-s-vulnerabilities-26-december-2026/",
+          "image": "https://telecomdepotdirect.com/cdn/shop/t/8/assets/brand-logo-mitel.png?v=9131702444093015281783662953"
+        },
+        {
+          "title": "Argo CD two CVSS 9.9 repo-server RCEs; CVE records published Dec 24",
+          "severity": "Critical",
+          "summary": "CVE-2026-159564 and CVE-2026-159562 let low-privilege users run commands on the Argo CD repo-server and expose repository contents and credentials.",
+          "details": "CVE-2026-159564 is Kustomize Helm releaseName argument injection (needs --enable-helm with Helm 3 and applications,get); CVE-2026-159562 follows symlinks into the clone's .git directory. Fixes are in 3.4.19, 3.5.13 and 3.6.7. No in-the-wild exploitation was reported.",
+          "action": "Upgrade Argo CD to 3.4.19, 3.5.13 or 3.6.7; preserve repo-server artifacts before pods are replaced.",
+          "url": "https://forethreat.com/news/argo-cd-repo-server-rce-cve-2026-159564-cve-2026-159562/",
+          "image": "https://findy-tools.io/public_images/tool_vendor/argocd/argocd_wide_logo.png"
+        },
+        {
+          "title": "MongoDB Ops Manager CVE-2026-155101: public PoC for Global Owner takeover",
+          "severity": "Critical",
+          "summary": "A public proof of concept for CVE-2026-155101 (CVSS 9.8) shows an unauthenticated attacker resetting another user's password, including the Global Owner, via a Unicode look-alike username.",
+          "details": "Affected Ops Manager 8.0.0-8.0.28 and 9.0.0-9.0.2 where self-registration is enabled (the default). Fixed in 8.0.29 and 9.0.3; MongoDB corrected the CVE record on Dec 24 after early coverage wrongly implied no patch. No confirmed in-the-wild exploitation was reported.",
+          "action": "Upgrade to Ops Manager 8.0.29 or 9.0.3, or set mms.user.invitationOnly=true and restrict console access; review password-reset audit events.",
+          "url": "https://www.upwind.io/blog/mdr/one-letter-takeover-inside-the-critical-mongodb-ops-manager-password-reset-flaw-cve-2026-155101",
+          "image": "https://understandingdata.eu/uploads/mongodb_15979bcfc3.svg"
+        }
+      ]
+    },
+    {
+      "title": "Breaches & Ransomware",
+      "items": [
+        {
+          "title": "Everest claims Hamilton Insurance Group (unverified)",
+          "severity": "High",
+          "summary": "On Dec 26 the Everest ransomware group listed Hamilton Insurance Group on its leak site, detected at 01:34 UTC; the claim is unverified and the company has not confirmed it.",
+          "details": "Hamilton is a Bermuda-based insurance and reinsurance company operating globally, including in the US. No data type or impact has been confirmed.",
+          "action": "Treat messages using Hamilton's name, invoices or staff details with care until the company confirms what happened.",
+          "url": "https://www.ransomware.live/id/SGFtaWx0b24gSW5zdXJhbmNlIEdyb3VwQGV2ZXJlc3Q",
+          "image": "https://coverager.com/wp-content/uploads/2017/09/ham.jpg"
+        },
+        {
+          "title": "Redwire Christmas leak wave; four more names due Dec 26",
+          "severity": "High",
+          "summary": "Redwire marked nine victims as leaking on Dec 25 and named Navient, Intermountain Health, Regence and Premier with a Dec 26 release deadline; all figures are attacker claims, not confirmed breaches.",
+          "details": "Claims include about 1.1 million Navient borrower records (Navient says its review found public data and no personal information), about 7 million Regence provider records, 345,000 Premier profiles and 77,000 Intermountain patients, per tracker summaries.",
+          "action": "Do not click links claiming to check whether your data leaked; wait for victim confirmation before treating claimed counts as fact.",
+          "url": "https://que.com/christmas-day-leak-wave-redwire-says-nine-victims-data-is-out-with-four-more-names-due-december-26/",
+          "image": "https://www.bleepstatic.com/images/news/u/1220909/2023/Ransomware/lockbit(2).jpg"
+        },
+        {
+          "title": "ScyllaDB Cloud breach: 11 customers notified, timeline updated Dec 24",
+          "severity": "High",
+          "summary": "ScyllaDB updated its Scylla Cloud incident timeline on Dec 24: an attacker used a zero-day SSRF in an internal build monitor to steal Jenkins credentials and read data on some customer clusters between Dec 16 and 19.",
+          "details": "ScyllaDB said it notified all 11 affected customers. Exposed material included private source code, cluster database passwords and platform secrets. Only Scylla Cloud was affected; no flaw in the ScyllaDB database software was involved.",
+          "action": "Scylla Cloud customers should rotate database passwords they own and check allowed IP lists, database users and cloud logs.",
+          "url": "https://www.scylladb.com/2026/12/19/scylla-cloud-security-incident/",
+          "image": "https://cdn.techjockey.com/web/assets/images/techjockey/products/24954_24954_ScyllaDBlogo.jpg"
+        }
+      ]
+    },
+    {
+      "title": "India",
+      "items": [
+        {
+          "title": "Bank of Baroda says no fresh incident after 5TB leak claim",
+          "severity": "High",
+          "summary": "Bank of Baroda said on Dec 25 there was no evidence of a fresh incident after a hacker claimed about 5TB of customer records had been stolen and released; the bank says reports relate to its July 2026 incident.",
+          "details": "The unverified claim, attributed to Mr_Racoon on BreachForums and flagged by DailyDarkWeb, alleged 1-3 lakh account-opening forms and identity photos plus retail, corporate, NRI, net-banking and loan records. Authenticity has not been independently established.",
+          "action": "Watch for phishing using Bank of Baroda KYC or loan details; rely on the bank's official channels, not leak-site samples.",
+          "url": "https://english.mathrubhumi.com/technology/bank-of-baroda-data-breach-hacker-claims-5tb-of-customer-records-leaked-online-eiwfyy1v",
+          "image": "https://media.9curry.com/uploads/organization/image/88/bob-logo.png"
+        },
+        {
+          "title": "Rajasthan govt says ransomware attempt blocked, no data stolen",
+          "severity": "Medium",
+          "summary": "Rajasthan minister Jogaram Patel confirmed on Dec 25 an unsuccessful attack on state cyber infrastructure and government websites, saying alert agencies prevented any data theft.",
+          "details": "Several official Rajasthan government websites were inaccessible on Thursday after a suspected ransomware attack was detected and blocked early, according to state IT officials cited by PTI. Motive remains under investigation.",
+          "action": "State departments should keep Microsoft-based public platforms patched and monitored during the holiday period.",
+          "url": "https://www.moneycontrol.com/news/india/no-data-stolen-rajasthan-minister-confirms-unsuccessful-ransomware-attack-on-govt-data-14111328.html",
+          "image": "https://fmar.in/wp-content/uploads/2026/07/Government-of-rajasthan.png"
+        },
+        {
+          "title": "Bank of Maharashtra case: Rs 15 crore frozen, 1,100 accounts traced",
+          "severity": "High",
+          "summary": "Pune police said on Dec 25 they detained six people for questioning and froze around Rs 15 crore in the Bank of Maharashtra cyberattack case, with over 1,100 accounts across 57 banks in the first transaction layer.",
+          "details": "The earlier attack allegedly siphoned over Rs 90 crore from three institutional accounts, including BCCI and a Maharashtra rural road scheme, between Dec 14 and 17 via the MahaPay corporate platform. BCCI said its funds remain secure.",
+          "action": "Banks should review mule-account monitoring and corporate payment-platform controls for layered transfers.",
+          "url": "https://newsable.asianetnews.com/india/rajasthan-minister-confirms-failed-cyberattack-on-state-government-sites-articleshow-f2mau31",
+          "image": "https://vectorseek.com/wp-content/uploads/2023/09/Bank-of-Maharashtra-Logo-Vector.svg-.png"
+        }
+      ]
+    }
+  ]
+}

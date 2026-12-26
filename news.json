@@ -1,103 +1,103 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
+  "title": "Morning Cybersecurity Digest",
+  "subtitle": "Saturday, December 26 — Here's what's worth your attention today.",
   "sections": [
     {
+      "title": "Act on Today",
       "items": [
         {
-          "action": "Block public internet access to NG/MF servers, including through reverse proxies, until the Dec 28 fixes are applied; check for rogue admin accounts and other signs of compromise.",
-          "details": "No CVE identifiers have been disclosed yet. Fixes are due in PaperCut NG/MF 26.0.8 and 25.0.15 on Dec 28, 2026 at 23:00 UTC; versions 26.0.7 and 25.0.14 are affected, and version 24 and earlier will not get a backport. PaperCut Hive, Pocket, Mobility Print and Print Deploy are not affected.",
-          "image": "https://images.g2crowd.com/uploads/vendor/image/54762/e0f773eeaf3ed3ef6d18046a3cf1cb86.png",
+          "title": "Mitel MiCollab gets new CVSS 10.0 command-injection IDs",
           "severity": "Critical",
-          "summary": "PaperCut warned on Dec 24 that threat actors are actively exploiting multiple unpatched flaws in internet-facing NG/MF print servers through AI-generated, multi-step attacks.",
-          "title": "PaperCut NG/MF zero-days under AI-assisted attack; patch due Dec 28",
-          "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+          "summary": "Newly published records CVE-2026-158921 and CVE-2026-158912 describe unauthenticated command injection in Mitel MiCollab components, both scored CVSS 10.0.",
+          "details": "CVE-2026-158921 is in the Feedback Module of MiCollab Client Service (also MiVoice Business Solution Virtual Instance); CVE-2026-158912 is in NuPoint Unified Messaging. A related MiCollab Client Service flaw, CVE-2026-158923, is also CVSS 10.0. No exploitation confirmation was found for these new IDs.",
+          "action": "Apply Mitel advisory MISA-2026-0005 updates for MiCollab/MiVB SVI and keep management interfaces off the internet until patched.",
+          "url": "https://krp.hk/news/2026/12/26/today-s-vulnerabilities-26-december-2026/",
+          "image": "https://telecomdepotdirect.com/cdn/shop/t/8/assets/brand-logo-mitel.png?v=9131702444093015281783662953"
         },
         {
-          "action": "Upgrade to 17.0.5, or 15.0.15 on the LTS line (16.x gets no fix); until then disable Actions, then audit pull_request_target runs and rotate exposed secrets.",
-          "details": "A pull request could use an unintended Git reference instead of a real branch as its base. Affected: Forgejo before 15.0.15 and 16.0.0 through 17.0.4 with Actions enabled. Codeberg said the exploit was used against the Forgejo organisation on Dec 22 and switched Actions off site-wide.",
-          "image": "https://www.ssnowden.com/images/forgejo-logo.png",
+          "title": "Argo CD two CVSS 9.9 repo-server RCEs; CVE records published Dec 24",
           "severity": "Critical",
-          "summary": "CVE-2026-159194 (CVSS 9.9) in Forgejo Actions lets a signed-in user run an attacker-supplied pull_request_target workflow with access to repository secrets; the CVE record says it was exploited in the wild in December 2026.",
-          "title": "Forgejo flaw CVE-2026-159194 exploited to steal repository secrets",
-          "url": "https://blog.ostorlab.co/forgejo-actions-flaw-secrets-cve-2026-159194.html"
+          "summary": "CVE-2026-159564 and CVE-2026-159562 let low-privilege users run commands on the Argo CD repo-server and expose repository contents and credentials.",
+          "details": "CVE-2026-159564 is Kustomize Helm releaseName argument injection (needs --enable-helm with Helm 3 and applications,get); CVE-2026-159562 follows symlinks into the clone's .git directory. Fixes are in 3.4.19, 3.5.13 and 3.6.7. No in-the-wild exploitation was reported.",
+          "action": "Upgrade Argo CD to 3.4.19, 3.5.13 or 3.6.7; preserve repo-server artifacts before pods are replaced.",
+          "url": "https://forethreat.com/news/argo-cd-repo-server-rce-cve-2026-159564-cve-2026-159562/",
+          "image": "https://findy-tools.io/public_images/tool_vendor/argocd/argocd_wide_logo.png"
         },
         {
-          "action": "Upgrade to 9.3.3, 9.0.13 or 8.8.9 now; if you cannot, restrict mt.cgi and mt-data-api.cgi to trusted IPs and review access logs for suspicious requests.",
-          "details": "The flaw affects Movable Type from 5.1 onward where the admin panel or Data API is internet-reachable. Fixes shipped Dec 22 in 9.3.3, 9.0.13 and 8.8.9. This is separate from the wizard command injection CVE-2026-125615 that CISA added to KEV on Dec 23.",
-          "image": "https://www.scice.co.jp/img/MovableType.png",
+          "title": "MongoDB Ops Manager CVE-2026-155101: public PoC for Global Owner takeover",
           "severity": "Critical",
-          "summary": "Six Apart said on Dec 24 that attackers are exploiting CVE-2026-139968, an unauthenticated Perl code injection flaw in Movable Type's Listing Framework, alongside the Data API information leak CVE-2026-144980.",
-          "title": "Third Movable Type flaw, CVE-2026-139968, now confirmed exploited",
-          "url": "https://securityreview.com/news/six-apart-warns-attackers-are-exploiting-a-movable-type-flaw-that-can-let-them"
+          "summary": "A public proof of concept for CVE-2026-155101 (CVSS 9.8) shows an unauthenticated attacker resetting another user's password, including the Global Owner, via a Unicode look-alike username.",
+          "details": "Affected Ops Manager 8.0.0-8.0.28 and 9.0.0-9.0.2 where self-registration is enabled (the default). Fixed in 8.0.29 and 9.0.3; MongoDB corrected the CVE record on Dec 24 after early coverage wrongly implied no patch. No confirmed in-the-wild exploitation was reported.",
+          "action": "Upgrade to Ops Manager 8.0.29 or 9.0.3, or set mms.user.invitationOnly=true and restrict console access; review password-reset audit events.",
+          "url": "https://www.upwind.io/blog/mdr/one-letter-takeover-inside-the-critical-mongodb-ops-manager-password-reset-flaw-cve-2026-155101",
+          "image": "https://understandingdata.eu/uploads/mongodb_15979bcfc3.svg"
         }
-      ],
-      "title": "Act on Today"
+      ]
     },
     {
+      "title": "Breaches & Ransomware",
       "items": [
         {
-          "action": "Research participants should watch for UH notification letters and treat related phishing as likely; healthcare defenders should note the research-server entry point.",
-          "details": "UH confirmed on Dec 21 that an unauthorised party took research study participant files during an intrusion on Oct 21-22, but has not named the attacker or said how many people are affected. Rhysida's role and figures are unconfirmed.",
-          "image": "https://horndeski.com/wp-content/uploads/2022/05/Untitled-design-6.png",
+          "title": "Everest claims Hamilton Insurance Group (unverified)",
           "severity": "High",
-          "summary": "On Dec 24 the Rhysida ransomware group listed University Hospitals Health System in Cleveland, claiming 653,891 files and 362 GB of research data.",
-          "title": "Rhysida claims 362 GB stolen from University Hospitals (unverified)",
-          "url": "https://wasteland.me/intel/university-hospitals-cleveland-rhysida-ransomware"
+          "summary": "On Dec 26 the Everest ransomware group listed Hamilton Insurance Group on its leak site, detected at 01:34 UTC; the claim is unverified and the company has not confirmed it.",
+          "details": "Hamilton is a Bermuda-based insurance and reinsurance company operating globally, including in the US. No data type or impact has been confirmed.",
+          "action": "Treat messages using Hamilton's name, invoices or staff details with care until the company confirms what happened.",
+          "url": "https://www.ransomware.live/id/SGFtaWx0b24gSW5zdXJhbmNlIEdyb3VwQGV2ZXJlc3Q",
+          "image": "https://coverager.com/wp-content/uploads/2017/09/ham.jpg"
         },
         {
-          "action": "Lenders and credit unions should watch for borrower-targeted fraud using loan details; borrowers should be wary of Navient-themed messages.",
-          "details": "The claim includes credit scores, incomes and debt-to-income ratios, plus a sample archive. Navient had not issued a public statement confirming an incident, so the scope and origin remain unverified.",
-          "image": "https://topclassactions.com/wp-content/uploads/2015/12/Navient-420x420.png",
+          "title": "Redwire Christmas leak wave; four more names due Dec 26",
           "severity": "High",
-          "summary": "On Dec 24 the Redwire group listed US student loan servicer Navient, claiming about 1.1 million private education loan borrower records from 2014 to 2026, with a Dec 26 publication deadline.",
-          "title": "Redwire claims 1.1 million Navient borrower records (unverified)",
-          "url": "https://neononsecurity.com/article/redwire-ransomware-lists-navient-1-1m-borrower-loan-records"
+          "summary": "Redwire marked nine victims as leaking on Dec 25 and named Navient, Intermountain Health, Regence and Premier with a Dec 26 release deadline; all figures are attacker claims, not confirmed breaches.",
+          "details": "Claims include about 1.1 million Navient borrower records (Navient says its review found public data and no personal information), about 7 million Regence provider records, 345,000 Premier profiles and 77,000 Intermountain patients, per tracker summaries.",
+          "action": "Do not click links claiming to check whether your data leaked; wait for victim confirmation before treating claimed counts as fact.",
+          "url": "https://que.com/christmas-day-leak-wave-redwire-says-nine-victims-data-is-out-with-four-more-names-due-december-26/",
+          "image": "https://www.bleepstatic.com/images/news/u/1220909/2023/Ransomware/lockbit(2).jpg"
         },
         {
-          "action": "Any organisation still unpatched for CVE-2026-142748 should treat it as urgent; residents should watch for official notices and related phishing.",
-          "details": "DOTComm, the shared IT agency, said attackers entered through NemesIIS, a critical Microsoft framework flaw tracked as CVE-2026-142748. The INC group claimed the attack with a Dec 29 deadline; officials have not confirmed its role or what data was taken.",
-          "image": "https://images.crunchbase.com/image/upload/t_cb-default-original/7219bfc6c18740eead7c3633f8a76f69",
+          "title": "ScyllaDB Cloud breach: 11 customers notified, timeline updated Dec 24",
           "severity": "High",
-          "summary": "The City of Omaha and Douglas County confirmed their Dec 13 shared-network outage was a ransomware attack and that data was stolen, with forensic analysis under way with the FBI.",
-          "title": "Omaha and Douglas County confirm ransomware attack with data theft",
-          "url": "https://www.cyberbreaches.org/en/incidents/omaha-douglas-county-2026-12-15"
+          "summary": "ScyllaDB updated its Scylla Cloud incident timeline on Dec 24: an attacker used a zero-day SSRF in an internal build monitor to steal Jenkins credentials and read data on some customer clusters between Dec 16 and 19.",
+          "details": "ScyllaDB said it notified all 11 affected customers. Exposed material included private source code, cluster database passwords and platform secrets. Only Scylla Cloud was affected; no flaw in the ScyllaDB database software was involved.",
+          "action": "Scylla Cloud customers should rotate database passwords they own and check allowed IP lists, database users and cloud logs.",
+          "url": "https://www.scylladb.com/2026/12/19/scylla-cloud-security-incident/",
+          "image": "https://cdn.techjockey.com/web/assets/images/techjockey/products/24954_24954_ScyllaDBlogo.jpg"
         }
-      ],
-      "title": "Breaches & Ransomware"
+      ]
     },
     {
+      "title": "India",
       "items": [
         {
-          "action": "CSB customers should check statements for unauthorised debits and report them to the bank at once; banking clients should treat the December run as a sector pattern.",
-          "details": "The Kerala-based lender temporarily suspended some digital banking services, since restored, and said there is no material impact on its financial position. It did not disclose how many customers were affected or how much money was involved. It is the fifth Indian bank to disclose a cyber incident in December.",
-          "image": "https://cdn.prod.website-files.com/5ff41ef56b696d4e73d822ec/683d69534afaa5675c73f391_CSB%20Bank_Logo_Color.png",
-          "severity": "Critical",
-          "summary": "CSB Bank told the stock exchanges on Dec 24 that it detected unauthorised transactions in certain customer accounts, suspected to have resulted from a cyber incident.",
-          "title": "CSB Bank detects unauthorised transactions, suspects cyber incident",
-          "url": "https://www.business-standard.com/industry/banking/csb-bank-detects-unauthorised-transactions-in-suspected-cyber-incident-126122401112_1.html"
+          "title": "Bank of Baroda says no fresh incident after 5TB leak claim",
+          "severity": "High",
+          "summary": "Bank of Baroda said on Dec 25 there was no evidence of a fresh incident after a hacker claimed about 5TB of customer records had been stolen and released; the bank says reports relate to its July 2026 incident.",
+          "details": "The unverified claim, attributed to Mr_Racoon on BreachForums and flagged by DailyDarkWeb, alleged 1-3 lakh account-opening forms and identity photos plus retail, corporate, NRI, net-banking and loan records. Authenticity has not been independently established.",
+          "action": "Watch for phishing using Bank of Baroda KYC or loan details; rely on the bank's official channels, not leak-site samples.",
+          "url": "https://english.mathrubhumi.com/technology/bank-of-baroda-data-breach-hacker-claims-5tb-of-customer-records-leaked-online-eiwfyy1v",
+          "image": "https://media.9curry.com/uploads/organization/image/88/bob-logo.png"
         },
         {
-          "action": "Bank of India customers should change passwords once services return and watch for credential phishing; defenders should review transaction-flow credential controls.",
-          "details": "Fund transfers and beneficiary additions were suspended across retail internet banking, mobile banking and corporate internet banking; QR payments were also paused and the Omni Neo app left view-only. The bank said there is no material impact on domestic operations so far and gave no restoration timeline.",
-          "image": "https://prisminnovations.in/assets/img/clients/client-9.png",
-          "severity": "Critical",
-          "summary": "Bank of India said on Dec 24 it detected an attempted cyber incident in its Universal Application transaction flow, with a few customers' credentials suspected compromised.",
-          "title": "Bank of India suspends online fund transfers after cyber incident",
-          "url": "https://www.cnbctv18.com/technology/bank-of-india-suspends-fund-transfers-beneficiary-additions-after-cyber-security-incident-20060548.htm"
+          "title": "Rajasthan govt says ransomware attempt blocked, no data stolen",
+          "severity": "Medium",
+          "summary": "Rajasthan minister Jogaram Patel confirmed on Dec 25 an unsuccessful attack on state cyber infrastructure and government websites, saying alert agencies prevented any data theft.",
+          "details": "Several official Rajasthan government websites were inaccessible on Thursday after a suspected ransomware attack was detected and blocked early, according to state IT officials cited by PTI. Motive remains under investigation.",
+          "action": "State departments should keep Microsoft-based public platforms patched and monitored during the holiday period.",
+          "url": "https://www.moneycontrol.com/news/india/no-data-stolen-rajasthan-minister-confirms-unsuccessful-ransomware-attack-on-govt-data-14111328.html",
+          "image": "https://fmar.in/wp-content/uploads/2026/07/Government-of-rajasthan.png"
         },
         {
-          "action": "Banks should confirm flagged IPs from agency advisories are actually blocked at payment portals, and test maker-checker and OTP controls against admin-level compromise.",
-          "details": "The breach allegedly compromised maker-checker authorisation and OTP verification, enabling 1,113 unauthorised transactions of about Rs 92.5 crore across 57 banks between Dec 14 and 17. Around Rs 17.5 crore has been frozen or recovered, and six people whose accounts received over Rs 10 crore were detained.",
-          "image": "https://vectorseek.com/wp-content/uploads/2023/09/Bank-of-Maharashtra-Logo-Vector.svg-.png",
-          "severity": "Critical",
-          "summary": "Reporting on Dec 24 said some China and Hong Kong IP addresses used in the Bank of Maharashtra breach had been flagged by central agencies and shared with financial institutions at a Nov 19 meeting.",
-          "title": "Bank of Maharashtra heist IPs were flagged to banks a month earlier",
-          "url": "https://inc42.com/buzz/bank-of-maharashtra-cyber-breach-china-hong-kong-ips-flagged-a-month-earlier/"
+          "title": "Bank of Maharashtra case: Rs 15 crore frozen, 1,100 accounts traced",
+          "severity": "High",
+          "summary": "Pune police said on Dec 25 they detained six people for questioning and froze around Rs 15 crore in the Bank of Maharashtra cyberattack case, with over 1,100 accounts across 57 banks in the first transaction layer.",
+          "details": "The earlier attack allegedly siphoned over Rs 90 crore from three institutional accounts, including BCCI and a Maharashtra rural road scheme, between Dec 14 and 17 via the MahaPay corporate platform. BCCI said its funds remain secure.",
+          "action": "Banks should review mule-account monitoring and corporate payment-platform controls for layered transfers.",
+          "url": "https://newsable.asianetnews.com/india/rajasthan-minister-confirms-failed-cyberattack-on-state-government-sites-articleshow-f2mau31",
+          "image": "https://vectorseek.com/wp-content/uploads/2023/09/Bank-of-Maharashtra-Logo-Vector.svg-.png"
         }
-      ],
-      "title": "India"
+      ]
     }
-  ],
-  "subtitle": "Friday, December 25 - Here's what's worth your attention today.",
-  "title": "Morning Cybersecurity Digest"
+  ]
 }
