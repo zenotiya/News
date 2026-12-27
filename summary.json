@@ -2,39 +2,39 @@
   "date": "2026-12-27",
   "news_count": 9,
   "cve_count": 5,
-  "worst_cvss": 10.0,
+  "worst_cvss": 9.9,
   "priorities": [
     {
-      "id": "CVE-2026-158921",
-      "cvss": 10.0,
-      "summary": "A command injection flaw in the Feedback Module of Mitel MiCollab Client Service and MiVoice Business Solution Virtual Instance lets an unauthenticated attacker run arbitrary commands. CVE record published 23 December 2026; fixed in MiCollab 9.8 SP3 FP2 and 10.2 SP1 FP2, and MiVB SVI 2.1.0.9-4.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158921",
-      "plain": "Mitel MiCollab lets an outsider run commands on the phone system without logging in - upgrade to the fixed release.",
-      "product": "Mitel MiCollab / MiVoice Business Solution Virtual Instance (MiVB SVI)",
-      "versions": "before 9.8 SP3 FP2 · 10 to before 10.2 SP1 FP2 · MiVB SVI before 2.1.0.9-4"
+      "id": "CVE-2026-146900",
+      "cvss": 9.9,
+      "summary": "An integer overflow in Solace Event Broker web transport message reassembly lets a remote unauthenticated attacker restart the broker, with other impact possible. CVE record published 26 December 2026; fixed in 10.8.1.638, 10.25.0.435, 10.26.0.9280 and 10.26.11.15216 by release stream.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146900",
+      "plain": "Solace Event Broker lets an outsider crash the messaging broker without logging in - upgrade every node to the fixed build.",
+      "product": "Solace Event Broker",
+      "versions": "before 10.8.1.638 · 10.25.0.435 · 10.26.0.9280 · 10.26.11.15216"
     },
     {
-      "id": "CVE-2026-103052",
+      "id": "CVE-2026-160415",
       "cvss": 9.8,
-      "summary": "RSA Authentication Manager has an unauthenticated remote code execution chain in its CT-KIP web service, which provisions SecurID token material and faces untrusted networks. CVE record published 25-26 December 2026; fixed in 8.9 P4, 8.8 P5 and 8.7 SP2 P8.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103052",
-      "plain": "RSA Authentication Manager lets an outsider take over the login server without credentials - patch every appliance and Web Tier.",
-      "product": "RSA Authentication Manager",
-      "versions": "8.9 to 8.9 P3 · 8.8 to 8.8 P4 · 8.7 to 8.7 SP2 P7 and earlier"
+      "summary": "Volumio before 4.264 allows unauthenticated OS command injection through the Socket.IO callMethod handler, letting an attacker reaching port 3000 run shell commands as the volumio user or root. Published 26 December 2026; upgrade to 4.264 or later.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160415",
+      "plain": "Volumio lets an outsider run commands on the music player without logging in - upgrade to the fixed release.",
+      "product": "Volumio",
+      "versions": "before 4.264"
     },
     {
-      "id": "CVE-2026-150062",
+      "id": "CVE-2026-160191",
       "cvss": 9.8,
-      "summary": "Aviwest (Haivision) Streamhub before 4.0.0 allows authentication bypass: a hardcoded value can forge a token granting administrative access to WebSocket resources. Published 25-26 December 2026; fixed in 4.0.0 and later.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150062",
-      "plain": "Haivision Streamhub lets an outsider gain admin access without logging in - upgrade to the fixed release.",
-      "product": "Haivision Streamhub",
-      "versions": "before 4.0.0"
+      "summary": "PruvaSoft Apinizer API GW before 2027.01.02 uses a hard-coded cryptographic key, allowing authentication bypass. Published 26 December 2026; upgrade to 2027.01.02 or later.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160191",
+      "plain": "PruvaSoft Apinizer API GW lets an outsider bypass login checks on the API gateway - upgrade to the fixed release.",
+      "product": "PruvaSoft Apinizer API GW",
+      "versions": "before 2027.01.02"
     }
   ],
   "model": {
     "name": "Ling-3.3-flash",
-    "summary": "Ant Group's inclusionAI published Ling-3.3-flash open weights on 24-25 December 2026, a native multimodal model accepting text, image and video input under an MIT licence. It is a large self-host option for teams that want a capable model on their own infrastructure.",
+    "summary": "Ant Group announced on 26 December 2026 that its inclusionAI team has released Ling-3.3-flash as open weights under the MIT licence, a native multimodal model for text, image and video input. It is a large self-host option for teams that want a capable model on their own infrastructure.",
     "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
     "plain": "A large AI model companies can download and run themselves for document, image and video work, keeping data in-house."
   }

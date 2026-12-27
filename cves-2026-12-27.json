@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-27",
+  "items": [
+    {
+      "cvss": 9.9,
+      "id": "CVE-2026-146900",
+      "plain": "Solace Event Broker lets an outsider crash the messaging broker without logging in - upgrade every node to the fixed build.",
+      "product": "Solace Event Broker",
+      "severity": "Critical",
+      "summary": "An integer overflow in Solace Event Broker web transport message reassembly lets a remote unauthenticated attacker restart the broker, with other impact possible. CVE record published 26 December 2026; fixed in 10.8.1.638, 10.25.0.435, 10.26.0.9280 and 10.26.11.15216 by release stream.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146900",
+      "versions": "before 10.8.1.638 · 10.25.0.435 · 10.26.0.9280 · 10.26.11.15216"
+    },
+    {
+      "cvss": 9.8,
+      "id": "CVE-2026-160415",
+      "plain": "Volumio lets an outsider run commands on the music player without logging in - upgrade to the fixed release.",
+      "product": "Volumio",
+      "severity": "Critical",
+      "summary": "Volumio before 4.264 allows unauthenticated OS command injection through the Socket.IO callMethod handler, letting an attacker reaching port 3000 run shell commands as the volumio user or root. Published 26 December 2026; upgrade to 4.264 or later.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160415",
+      "versions": "before 4.264"
+    },
+    {
+      "cvss": 9.8,
+      "id": "CVE-2026-160191",
+      "plain": "PruvaSoft Apinizer API GW lets an outsider bypass login checks on the API gateway - upgrade to the fixed release.",
+      "product": "PruvaSoft Apinizer API GW",
+      "severity": "Critical",
+      "summary": "PruvaSoft Apinizer API GW before 2027.01.02 uses a hard-coded cryptographic key, allowing authentication bypass. Published 26 December 2026; upgrade to 2027.01.02 or later.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160191",
+      "versions": "before 2027.01.02"
+    },
+    {
+      "cvss": 9.4,
+      "id": "CVE-2026-160087",
+      "plain": "authentik lets an attacker sign in as another user on the login system - upgrade to the fixed release.",
+      "product": "authentik",
+      "severity": "Critical",
+      "summary": "authentik before 2026.5.9, and 2026.8.0 before 2026.8.7, matches federated JWT users only by username, so an attacker who gets an OIDC source to issue a JWT with a chosen username can obtain tokens as that user. Published 26 December 2026; upgrade to 2026.5.9 or 2026.8.7.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160087",
+      "versions": "before 2026.5.9 · 2026.8.0 to before 2026.8.7"
+    },
+    {
+      "cvss": 9.3,
+      "id": "CVE-2026-160414",
+      "plain": "OpenSign lets anyone sign in as a document signer using only their email - restrict access until a fix ships.",
+      "product": "OpenSign",
+      "severity": "Critical",
+      "summary": "OpenSign through 3.3.3 lets unauthenticated attackers log in as contacts using the contact's email address as both username and password, then read, download and modify signer documents. Published 26 December 2026; no fixed release was listed in the record.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160414",
+      "versions": "through 3.3.3"
+    }
+  ]
+}

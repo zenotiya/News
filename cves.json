@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "items": [
     {
-      "id": "CVE-2026-158921",
-      "summary": "A command injection flaw in the Feedback Module of Mitel MiCollab Client Service and MiVoice Business Solution Virtual Instance lets an unauthenticated attacker run arbitrary commands. CVE record published 23 December 2026; fixed in MiCollab 9.8 SP3 FP2 and 10.2 SP1 FP2, and MiVB SVI 2.1.0.9-4.",
-      "cvss": 10.0,
+      "cvss": 9.9,
+      "id": "CVE-2026-146900",
+      "plain": "Solace Event Broker lets an outsider crash the messaging broker without logging in - upgrade every node to the fixed build.",
+      "product": "Solace Event Broker",
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158921",
-      "plain": "Mitel MiCollab lets an outsider run commands on the phone system without logging in - upgrade to the fixed release.",
-      "product": "Mitel MiCollab / MiVoice Business Solution Virtual Instance (MiVB SVI)",
-      "versions": "before 9.8 SP3 FP2 · 10 to before 10.2 SP1 FP2 · MiVB SVI before 2.1.0.9-4"
+      "summary": "An integer overflow in Solace Event Broker web transport message reassembly lets a remote unauthenticated attacker restart the broker, with other impact possible. CVE record published 26 December 2026; fixed in 10.8.1.638, 10.25.0.435, 10.26.0.9280 and 10.26.11.15216 by release stream.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146900",
+      "versions": "before 10.8.1.638 · 10.25.0.435 · 10.26.0.9280 · 10.26.11.15216"
     },
     {
-      "id": "CVE-2026-103052",
-      "summary": "RSA Authentication Manager has an unauthenticated remote code execution chain in its CT-KIP web service, which provisions SecurID token material and faces untrusted networks. CVE record published 25-26 December 2026; fixed in 8.9 P4, 8.8 P5 and 8.7 SP2 P8.",
       "cvss": 9.8,
+      "id": "CVE-2026-160415",
+      "plain": "Volumio lets an outsider run commands on the music player without logging in - upgrade to the fixed release.",
+      "product": "Volumio",
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103052",
-      "plain": "RSA Authentication Manager lets an outsider take over the login server without credentials - patch every appliance and Web Tier.",
-      "product": "RSA Authentication Manager",
-      "versions": "8.9 to 8.9 P3 · 8.8 to 8.8 P4 · 8.7 to 8.7 SP2 P7 and earlier"
+      "summary": "Volumio before 4.264 allows unauthenticated OS command injection through the Socket.IO callMethod handler, letting an attacker reaching port 3000 run shell commands as the volumio user or root. Published 26 December 2026; upgrade to 4.264 or later.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160415",
+      "versions": "before 4.264"
     },
     {
-      "id": "CVE-2026-150062",
-      "summary": "Aviwest (Haivision) Streamhub before 4.0.0 allows authentication bypass: a hardcoded value can forge a token granting administrative access to WebSocket resources. Published 25-26 December 2026; fixed in 4.0.0 and later.",
       "cvss": 9.8,
+      "id": "CVE-2026-160191",
+      "plain": "PruvaSoft Apinizer API GW lets an outsider bypass login checks on the API gateway - upgrade to the fixed release.",
+      "product": "PruvaSoft Apinizer API GW",
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150062",
-      "plain": "Haivision Streamhub lets an outsider gain admin access without logging in - upgrade to the fixed release.",
-      "product": "Haivision Streamhub",
-      "versions": "before 4.0.0"
+      "summary": "PruvaSoft Apinizer API GW before 2027.01.02 uses a hard-coded cryptographic key, allowing authentication bypass. Published 26 December 2026; upgrade to 2027.01.02 or later.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160191",
+      "versions": "before 2027.01.02"
     },
     {
-      "id": "CVE-2026-150061",
-      "summary": "Haivision (Aviwest) Streamhub before 4.4.9 allows an authenticated high-privilege user to execute arbitrary Linux commands with administrator privileges when updating the Samba/FTP password. Published 25-26 December 2026; fixed in 4.4.9.",
-      "cvss": 9.1,
+      "cvss": 9.4,
+      "id": "CVE-2026-160087",
+      "plain": "authentik lets an attacker sign in as another user on the login system - upgrade to the fixed release.",
+      "product": "authentik",
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150061",
-      "plain": "Haivision Streamhub lets a privileged user run any command on the device - upgrade to the fixed release.",
-      "product": "Haivision Streamhub",
-      "versions": "before 4.4.9"
+      "summary": "authentik before 2026.5.9, and 2026.8.0 before 2026.8.7, matches federated JWT users only by username, so an attacker who gets an OIDC source to issue a JWT with a chosen username can obtain tokens as that user. Published 26 December 2026; upgrade to 2026.5.9 or 2026.8.7.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160087",
+      "versions": "before 2026.5.9 · 2026.8.0 to before 2026.8.7"
     },
     {
-      "id": "CVE-2026-160082",
-      "summary": "jackc pgx 5.0.0 before 5.14.0 does not check the database server hostname when sslmode=verify-ca is used without a root certificate, so a network attacker with any publicly trusted certificate can impersonate the PostgreSQL server. Published 26 December 2026; fixed in 5.14.0.",
-      "cvss": 9.1,
+      "cvss": 9.3,
+      "id": "CVE-2026-160414",
+      "plain": "OpenSign lets anyone sign in as a document signer using only their email - restrict access until a fix ships.",
+      "product": "OpenSign",
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160082",
-      "plain": "The pgx database driver can be tricked into trusting a fake database server - update applications to the fixed version.",
-      "product": "jackc pgx",
-      "versions": "5.0.0 before 5.14.0"
+      "summary": "OpenSign through 3.3.3 lets unauthenticated attackers log in as contacts using the contact's email address as both username and password, then read, download and modify signer documents. Published 26 December 2026; no fixed release was listed in the record.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160414",
+      "versions": "through 3.3.3"
     }
   ]
 }

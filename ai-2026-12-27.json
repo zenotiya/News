@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-27",
+  "items": [
+    {
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/inclusionAI/Ling-3.3-flash.png",
+      "name": "Ling-3.3-flash",
+      "plain": "A large AI model companies can download and run themselves for document, image and video work, keeping data in-house.",
+      "summary": "Ant Group announced on 26 December 2026 that its inclusionAI team has released Ling-3.3-flash as open weights under the MIT licence, a native multimodal model for text, image and video input. It is a large self-host option for teams that want a capable model on their own infrastructure.",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+    },
+    {
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/OpenMOSS-Team/ETA-RL-27B.png",
+      "name": "ETA-RL-27B",
+      "plain": "An open AI model for teaching robots to handle new tasks, useful for teams building warehouse and factory automation.",
+      "summary": "OpenMOSS published ETA-RL-27B on 26 December 2026, an open-weight multimodal robot agent trained by reinforcement learning alone, with no human demonstrations, under Apache 2.0. Its reported results are from simulation, so real-robot performance still needs independent testing.",
+      "url": "https://huggingface.co/OpenMOSS-Team/ETA-RL-27B"
+    },
+    {
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/tencent/Hy4.1-flash.png",
+      "name": "Tencent Hy4.1 flash",
+      "plain": "A fast, low-cost AI model businesses can run themselves for everyday office work, documents and computer tasks.",
+      "summary": "Tencent released Hy4.1 flash as open weights on 24 December 2026, a multimodal model for office work, front-end coding and computer use. It refreshes the faster, lower-cost Hy tier while keeping the previous API pricing.",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash"
+    },
+    {
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/zai-org/GLM-5.4.png",
+      "name": "GLM-5.4 (open weights)",
+      "plain": "A flagship AI model for coding and office work that companies can now download and run on their own servers.",
+      "summary": "Z.ai published the open weights of its flagship GLM-5.4 on 23 December 2026, a month after the model launched in its own products and API. The coding-focused multimodal model is now downloadable under Z.ai's own licence, which adds a security-review condition for the largest hosted resellers.",
+      "url": "https://huggingface.co/zai-org/GLM-5.4"
+    },
+    {
+      "image": "https://mintsource.dev/static/img/blog/kimi-k3-2-flash-277k-tokens-cost-per-task.jpg",
+      "name": "Kimi K3.2 Flash",
+      "plain": "A faster, cheaper AI assistant for everyday document, coding and office tasks in Moonshot's apps.",
+      "summary": "Moonshot AI launched Kimi K3.2 Flash on 22 December 2026, its first smaller Flash model tuned for speed and cost in everyday work, with image and video input. It is live in the Kimi apps, with API access and open weights promised in the coming weeks.",
+      "url": "https://mintsource.dev/blog/kimi-k3-2-flash-277k-tokens-cost-per-task"
+    }
+  ]
+}
