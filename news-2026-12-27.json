@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-27",
+  "sections": [
+    {
+      "items": [
+        {
+          "action": "Upgrade primary, replicas and every Web Tier to 8.9 P4, 8.8 P5 or 8.7 SP2 P8; until then disable CT-KIP Dynamic Seed Provisioning or filter it at a WAF/reverse proxy.",
+          "details": "CT-KIP provisions SecurID token material and is designed to face untrusted networks with no authentication. RSA advisory RSA-2026-21 traces the exposure to the bundled Apache Axis 1.x library. The CVE is not in CISA KEV and no exploitation was reported.",
+          "image": "https://lh3.googleusercontent.com/BGr0Ek-HaF-hZwQSQJEnzh4g_HIuBEd46DyggnaR0gWfOA00cLkewXzbyuOAYNktKg",
+          "severity": "Critical",
+          "summary": "CVE-2026-103052 (CVSS 9.8), published Dec 25, is an unauthenticated remote code execution chain in the CT-KIP web service of RSA Authentication Manager before 8.9 P4.",
+          "title": "RSA Authentication Manager CVE-2026-103052: unauthenticated RCE via CT-KIP",
+          "url": "https://forethreat.com/news/rsa-authentication-manager-ct-kip-rce-cve-2026-103052/"
+        },
+        {
+          "action": "Upgrade every broker node to the fixed build for its release stream, or disable the web transport service on all nodes until you can.",
+          "details": "The CVE record was published Dec 26; Solace shipped fixes on Nov 24 in 10.8.1.638, 10.25.0.435, 10.26.0.9280 and 10.26.11.15216. It affects software brokers, appliances and Solace Cloud, and is not in CISA KEV.",
+          "image": "https://pflb.us/wp-content/uploads/2025/08/solace-pubsub-logo.png",
+          "severity": "Critical",
+          "summary": "CVE-2026-146900 (CVSS 4.0 score 9.9) is a heap buffer overflow in Solace Event Broker web transport parsing that lets an unauthenticated attacker restart the broker, with other impact possible.",
+          "title": "Solace Event Broker CVE-2026-146900: CVSS 9.9 heap overflow, record published Dec 26",
+          "url": "https://www.valitron.se/lang/en/news/2026-12-26-solace-event-broker-cve-2026-146900/"
+        },
+        {
+          "action": "Restrict access to self-hosted OpenSign, force contacts onto their own passwords via password reset, and watch for a fixed release before re-exposing it.",
+          "details": "Attackers can read, download and modify signer documents and change the password to take over the account. Latest release 3.3.3 is still affected and no patched release was available; no exploitation was confirmed.",
+          "image": "https://prtimes.jp/img/173381/3/resize/d173381-3-1b994186c3488af197b8-0.png",
+          "severity": "Critical",
+          "summary": "CVE-2026-160414 (CVSS 4.0 score 9.3), published Dec 26, lets anyone log in to OpenSign through 3.3.3 as a contact using the contact's email address as both username and password.",
+          "title": "OpenSign CVE-2026-160414: contact password is their email, no fix yet",
+          "url": "https://kyberkit.com/en/articles/opensign-cve-2026-160414-contact-password-is-email"
+        }
+      ],
+      "title": "Act on Today"
+    },
+    {
+      "items": [
+        {
+          "action": "Treat messages using the insurer's name, member details or invoices with care until the company confirms what happened.",
+          "details": "The claim lists 500k+ contact records, 1.7M+ contract and member records and 490k+ account records, with 1k+ contacts carrying Social Security or tax-ID numbers. The company has not confirmed the claim.",
+          "image": "https://ndagbiz.org/sponsors/BCBS.jpg",
+          "severity": "High",
+          "summary": "On Dec 26 the Redwire group claimed a breach of Blue Cross Blue Shield of North Dakota, alleging over 3 million records and setting a publication deadline of Dec 28, 20:03 UTC.",
+          "title": "Redwire claims Blue Cross Blue Shield of North Dakota (unverified)",
+          "url": "https://malware.news/t/redwire-targets-blue-cross-blue-shield-of-north-dakota/128717"
+        },
+        {
+          "action": "Watch for phishing using Blue KC member or claims details; do not treat the figures as confirmed.",
+          "details": "The claim alleges 710k+ member records, 680k+ of them with Social Security numbers, plus 169k+ medical and pharmacy claims. Blue KC has not publicly confirmed the breach.",
+          "image": "https://www.bluekc.com/resources/sites/default/files/bkc-logo-horizontal-rgb.jpg",
+          "severity": "High",
+          "summary": "Redwire listed Blue Cross and Blue Shield of Kansas City (Blue KC) on Dec 26, alleging over 880,000 records, with a publication deadline of Dec 28, 20:03 UTC.",
+          "title": "Redwire claims Blue KC, 880k+ records alleged (unverified)",
+          "url": "https://qpulse.quasarcybertech.com/news/11848/redwire-ransomware-group-claims-breach-of-blue-cross-and-blue-shield-of-kansas-city"
+        },
+        {
+          "action": "Treat any contact referencing treatment or payment details with suspicion until the centre confirms the claim.",
+          "details": "The claim alleges member plan records naming over 93,000 patients, coverage benefit records, form answers with treatment details and payment method records. The organisation has not confirmed it.",
+          "image": "https://coloradobiz.com/files/2024/03/TransparentLogoERC1jpg-9e5e6dc5.jpeg",
+          "severity": "High",
+          "summary": "On Dec 26 Redwire claimed a breach of the Eating Recovery Center in the US, alleging over 3.8 million records, with a publication deadline of Dec 28, 20:03 UTC.",
+          "title": "Redwire claims Eating Recovery Center, 3.8M+ records alleged (unverified)",
+          "url": "https://qpulse.quasarcybertech.com/te/news/11849/ransomware-group-redwire-claims-breach-of-eating-recovery-center"
+        }
+      ],
+      "title": "Breaches & Ransomware"
+    },
+    {
+      "items": [
+        {
+          "action": "Utilities and vendors running public portals should check backup isolation and watch for BESCOM-branded phishing while services are down.",
+          "details": "Bengaluru Central CEN Crime police registered an FIR under Sections 66 and 66(C) of the IT Act; CERT-In was informed. Whether data was stolen before encryption is not confirmed, and no restoration timeline was published.",
+          "image": "https://kgnelectricals.org/images/clients/bescom.webp",
+          "severity": "High",
+          "summary": "BESCOM reported a LockBit 3.0 ransomware attack on Dec 24 on its Distributed Solar Photovoltaic application server, encrypting files including its MySQL 8.0 database and taking the web application and website offline.",
+          "title": "BESCOM solar rooftop server hit by LockBit 3.0 ransomware",
+          "url": "https://www.thehindu.com/news/cities/bangalore/lockbit-30-ransomware-attack-cripples-bescoms-solar-rooftop-application-and-website/article71858826.ece"
+        },
+        {
+          "action": "Banks should re-check vendor access to payment systems and monitor virtual-account IMPS patterns for mule-account diversion.",
+          "details": "Attackers allegedly made 110 unauthorised IMPS transfers on Dec 19 from the bank's virtual accounts to multiple beneficiary accounts, including suspected mule accounts. A complaint was filed Dec 24 and around Rs 68 lakh has reportedly been frozen.",
+          "image": "https://jointpay.in/web/img/home/jiopayment_bank.png",
+          "severity": "High",
+          "summary": "Jio Payments Bank reportedly lost Rs 3.6 crore after hackers compromised a third-party software provider handling transactions for its business correspondent agents.",
+          "title": "Jio Payments Bank hit by alleged Rs 3.6 crore cyber fraud via vendor",
+          "url": "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report/?itm_source=recommendation&itm_medium=article-sidebar&itm_campaign=trending"
+        },
+        {
+          "action": "Expect phased restoration and possible phishing using Rajasthan government service names while portals come back.",
+          "details": "Officials said over 300 services had been restored across roughly 700 government websites and applications, and a minister said no government data was stolen. Restoration is continuing in phases.",
+          "image": "https://cdn1.zeenews.india.com/prod/zee-rajasthan/images/2026/20260429/image-1777447899125.png?imwidth=1200&imheight=900",
+          "severity": "High",
+          "summary": "The suspected ransomware incident at Rajasthan's Bhamashah State Data Centre kept over 100 government websites offline for a third day on Dec 26, disrupting cooperative banking for nearly 30 lakh farmers.",
+          "title": "Rajasthan govt outage enters day three; cooperative banking disrupted",
+          "url": "https://marketbrief.co.in/rajasthan-cyberattack-day-three-30-lakh-farmers/"
+        }
+      ],
+      "title": "India"
+    }
+  ],
+  "subtitle": "Sunday, December 27 - Here's what's worth your attention today.",
+  "title": "Morning Cybersecurity Digest"
+}
