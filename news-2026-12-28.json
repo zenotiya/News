@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-28",
+  "sections": [
+    {
+      "items": [
+        {
+          "action": "Block all inbound internet access to PaperCut NG/MF application servers now, including through reverse proxies, check for unknown admin accounts, and patch the same night the fix lands.",
+          "details": "The 24 December advance notice says targeted exploitation of internet-reachable servers is already happening, including servers on 26.0.7 and 25.0.14. Version 24 and earlier will not get a backport. No CVE IDs have been published yet.",
+          "image": "https://apoform.com/images/vendors/papercut-com-f7b31db15cdf.webp",
+          "severity": "Critical",
+          "summary": "PaperCut says AI-generated multi-step attack chains are being used against internet-facing NG/MF print servers, with no fix released yet. Fixed versions 26.0.8 and 25.0.15 ship at 23:00 UTC today, 28 December (04:30 IST on 29 December).",
+          "title": "PaperCut NG/MF under targeted attack; patch lands tonight, keep exposed servers offline",
+          "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-papercut-second-ai-exploit-wave-20261226-c/"
+        },
+        {
+          "action": "Upgrade sshpiper to 1.6.4 or later and add authentication to every kubernetes/yaml route; audit upstream hosts and pods for unexpected logins.",
+          "details": "The CVE record was published 28 December with CVSS 10.0. Attackers can reach upstream hosts or Kubernetes pods using the proxy's stored keys, secrets or pods/exec access. The fix shipped in 1.6.4, though its release notes did not flag the security fix.",
+          "image": "https://www.netbits.id/media/uploads/2026/01/Cara-Menonaktifkan-Root-Login-SSH.png",
+          "severity": "Critical",
+          "summary": "sshpiper before 1.6.4 has an authentication bypass in its kubernetes and yaml plugins: when htpasswd or authorized_keys is not configured, the password check returns true, so an unauthenticated attacker who knows a matching username can log in with any password.",
+          "title": "sshpiper CVE-2026-160651 (CVSS 10.0): any password accepted in some configs",
+          "url": "https://kyberkit.com/en/articles/sshpiper-cve-2026-160651-any-password-accepted"
+        },
+        {
+          "action": "Upgrade to 5.19.13 or 6.4.1; until then confirm no WebSocket connector is reachable from untrusted networks.",
+          "details": "Affected: 5.14.0 before 5.19.13 and 6.0.0 before 6.4.1, only where a WS/WSS connector is enabled and reachable. Apache announced the flaw on 26 December and the CVE record was published 27 December; no exploitation had been reported as of 27 December.",
+          "image": "https://techvccloud.mediacdn.vn/zoom/600_315/280518386289090560/2024/9/17/activemq-1726558521503697732020-0-30-315-591-crop-17265585272271792844956.png",
+          "severity": "Critical",
+          "summary": "Apache ActiveMQ Classic does not sufficiently restrict transport-factory selection during WebSocket subprotocol negotiation, letting a remote unauthenticated attacker load attacker-controlled broker configuration and run code before broker authentication.",
+          "title": "Apache ActiveMQ CVE-2026-149118: pre-auth RCE via WebSocket connector",
+          "url": "https://forethreat.com/news/apache-activemq-cve-2026-149118-websocket-unauthenticated-rce/"
+        }
+      ],
+      "title": "Act on Today"
+    },
+    {
+      "items": [
+        {
+          "action": "Treat calls or messages quoting partial card or account details as untrusted; affected customers should watch bank statements and direct debits from 22 December.",
+          "details": "Vodafone found the unauthorised access on 22 December and took affected systems offline. Affected customers were emailed on 27 December; PINs, online banking logins and passwords were not exposed, and communication services were not affected.",
+          "image": "https://piunikaweb.com/wp-content/uploads/2024/02/Vodafone-AUS-1024x538.png",
+          "severity": "High",
+          "summary": "Vodafone confirmed on 27 December that an intruder accessed limited customer information, including bank account numbers, sort codes and partial payment card details for some of fewer than 25,000 UK customers.",
+          "title": "Vodafone UK breach exposes bank details of fewer than 25,000 customers",
+          "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+        },
+        {
+          "action": "Institutions on Blackboard should apply the vendor's SSO configuration changes before restoration and review tenant access logs once service returns.",
+          "details": "The platform was offline for about 35 hours before restoration started, with services expected back over 24 to 36 hours for most customers. Blackboard has not said what data, if any, was accessed, and some customers must make configuration changes before their environments return.",
+          "image": "https://www.altamira.ai/wp-content/uploads/2024/09/Blackboard-EdTech-HQ.275f99f42303f4b8b5a46fe6a7bd27dc868d8f33-768x574.png",
+          "severity": "High",
+          "summary": "Blackboard took its learning platform offline on 26 December and on 27 December confirmed unauthorized access to a limited number of customer LMS environments through a single sign-on configuration issue. Restoration began on the evening of 27 December US time.",
+          "title": "Blackboard LMS taken offline worldwide after SSO unauthorized access",
+          "url": "https://forethreat.com/news/blackboard-lms-security-incident-offline-dec-2026/"
+        },
+        {
+          "action": "Healthcare defenders should treat AI-agent attack frameworks as a live intrusion route: tighten exposed services, credential hygiene and downtime procedures.",
+          "details": "Select IT systems were taken offline on the evening of 20 December. Emergency rooms remain open, but core clinical systems including Epic records were still offline pending an external clean-bill-of-health attestation; whether patient data was taken has not been confirmed.",
+          "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,f_jpg,h_640,q_65,w_640/v1/clients/orlandofl/temp_ee50aa17-6235-4537-9ee2-b7edf080a0f1.jpg",
+          "severity": "High",
+          "summary": "Orlando Health confirmed the outage that forced its hospitals onto paper records was caused by ARTEX, an AI-enabled hacking tool, and said on 26 December it believes the incident is contained.",
+          "title": "Orlando Health says ARTEX AI attack is contained; hospitals still on paper",
+          "url": "https://securityaffairs.com/206556/ai/orlando-health-confirms-artex-ai-cyberattack-behind-hospital-it-outage.html"
+        }
+      ],
+      "title": "Breaches & Ransomware"
+    },
+    {
+      "items": [
+        {
+          "action": "Axis customers should stay alert for phishing that references the incident and verify any bank communication through official channels only.",
+          "details": "The bank said all banking services, including digital banking and payments, continue uninterrupted while a detailed assessment is under way. It has not said what kind of incident occurred, which systems were involved, or whether customer data was accessed. It is the latest in a run of December disclosures by Indian lenders.",
+          "image": "https://www.razpl.in/wp-content/uploads/2025/07/33.jpg",
+          "severity": "High",
+          "summary": "Axis Bank told the stock exchanges on Sunday, 27 December that it had detected a cybersecurity incident and started precautionary and remedial measures, with a preliminary assessment showing no impact on operations or business continuity.",
+          "title": "Axis Bank detects cybersecurity incident; says operations unaffected",
+          "url": "https://www.channelnewsasia.com/business/axis-bank-says-it-detected-cybersecurity-incident-no-impact-operations-6738541"
+        },
+        {
+          "action": "Saraswat customers should use only official helplines while digital channels are down and report any unauthorised transaction to the 1930 cybercrime helpline.",
+          "details": "The Mumbai-headquartered bank said services will be restored shortly after the necessary steps to safeguard all channels. It has not disclosed the nature of the incident or a restoration timeline.",
+          "image": "https://www.nicmar.ac.in/uploads/Saraswat-Bank.png",
+          "severity": "High",
+          "summary": "Saraswat Co-operative Bank temporarily suspended retail and corporate mobile banking, internet banking and its website on 27 December as a precaution after a cyber incident, saying no customer account was impacted.",
+          "title": "Saraswat Bank suspends mobile and internet banking after cyber incident",
+          "url": "https://www.cnbctv18.com/business/saraswat-bank-suspends-mobile-and-internet-banking-after-cyber-incident-20061136.htm"
+        },
+        {
+          "action": "Treat the claim as unverified, but Ventura clients should watch for targeted phishing using KYC or trading details and enable strong authentication on trading accounts.",
+          "details": "The claim, first seen on the group's leak site on 27 December, has not been independently verified and the organisation has not confirmed it. The group alleges the stolen data includes KYC documents, signed contract notes, PAN cards, Aadhaar IDs and trading history.",
+          "image": "https://public-docs.fyers.in/Blog/is-india-a-good-investment-destination-for-nris.jpg",
+          "severity": "High",
+          "summary": "On 27 December the ransomware group Ammit claimed to have compromised Ventura Securities Limited, alleging it exfiltrated 19.5 GB of data and wiped all backups, with a publication deadline of 2 January 2027.",
+          "title": "Ammit ransomware group claims breach of Ventura Securities (unverified)",
+          "url": "https://qpulse.quasarcybertech.com/news/11899/ammit-ransomware-group-claims-breach-of-ventura-securities-limited"
+        }
+      ],
+      "title": "India"
+    }
+  ],
+  "subtitle": "Monday, December 28 - Here's what's worth your attention today.",
+  "title": "Morning Cybersecurity Digest"
+}

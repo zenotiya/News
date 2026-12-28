@@ -1,34 +1,34 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "sections": [
     {
       "items": [
         {
-          "action": "Upgrade primary, replicas and every Web Tier to 8.9 P4, 8.8 P5 or 8.7 SP2 P8; until then disable CT-KIP Dynamic Seed Provisioning or filter it at a WAF/reverse proxy.",
-          "details": "CT-KIP provisions SecurID token material and is designed to face untrusted networks with no authentication. RSA advisory RSA-2026-21 traces the exposure to the bundled Apache Axis 1.x library. The CVE is not in CISA KEV and no exploitation was reported.",
-          "image": "https://lh3.googleusercontent.com/BGr0Ek-HaF-hZwQSQJEnzh4g_HIuBEd46DyggnaR0gWfOA00cLkewXzbyuOAYNktKg",
+          "action": "Block all inbound internet access to PaperCut NG/MF application servers now, including through reverse proxies, check for unknown admin accounts, and patch the same night the fix lands.",
+          "details": "The 24 December advance notice says targeted exploitation of internet-reachable servers is already happening, including servers on 26.0.7 and 25.0.14. Version 24 and earlier will not get a backport. No CVE IDs have been published yet.",
+          "image": "https://apoform.com/images/vendors/papercut-com-f7b31db15cdf.webp",
           "severity": "Critical",
-          "summary": "CVE-2026-103052 (CVSS 9.8), published Dec 25, is an unauthenticated remote code execution chain in the CT-KIP web service of RSA Authentication Manager before 8.9 P4.",
-          "title": "RSA Authentication Manager CVE-2026-103052: unauthenticated RCE via CT-KIP",
-          "url": "https://forethreat.com/news/rsa-authentication-manager-ct-kip-rce-cve-2026-103052/"
+          "summary": "PaperCut says AI-generated multi-step attack chains are being used against internet-facing NG/MF print servers, with no fix released yet. Fixed versions 26.0.8 and 25.0.15 ship at 23:00 UTC today, 28 December (04:30 IST on 29 December).",
+          "title": "PaperCut NG/MF under targeted attack; patch lands tonight, keep exposed servers offline",
+          "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-papercut-second-ai-exploit-wave-20261226-c/"
         },
         {
-          "action": "Upgrade every broker node to the fixed build for its release stream, or disable the web transport service on all nodes until you can.",
-          "details": "The CVE record was published Dec 26; Solace shipped fixes on Nov 24 in 10.8.1.638, 10.25.0.435, 10.26.0.9280 and 10.26.11.15216. It affects software brokers, appliances and Solace Cloud, and is not in CISA KEV.",
-          "image": "https://pflb.us/wp-content/uploads/2025/08/solace-pubsub-logo.png",
+          "action": "Upgrade sshpiper to 1.6.4 or later and add authentication to every kubernetes/yaml route; audit upstream hosts and pods for unexpected logins.",
+          "details": "The CVE record was published 28 December with CVSS 10.0. Attackers can reach upstream hosts or Kubernetes pods using the proxy's stored keys, secrets or pods/exec access. The fix shipped in 1.6.4, though its release notes did not flag the security fix.",
+          "image": "https://www.netbits.id/media/uploads/2026/01/Cara-Menonaktifkan-Root-Login-SSH.png",
           "severity": "Critical",
-          "summary": "CVE-2026-146900 (CVSS 4.0 score 9.9) is a heap buffer overflow in Solace Event Broker web transport parsing that lets an unauthenticated attacker restart the broker, with other impact possible.",
-          "title": "Solace Event Broker CVE-2026-146900: CVSS 9.9 heap overflow, record published Dec 26",
-          "url": "https://www.valitron.se/lang/en/news/2026-12-26-solace-event-broker-cve-2026-146900/"
+          "summary": "sshpiper before 1.6.4 has an authentication bypass in its kubernetes and yaml plugins: when htpasswd or authorized_keys is not configured, the password check returns true, so an unauthenticated attacker who knows a matching username can log in with any password.",
+          "title": "sshpiper CVE-2026-160651 (CVSS 10.0): any password accepted in some configs",
+          "url": "https://kyberkit.com/en/articles/sshpiper-cve-2026-160651-any-password-accepted"
         },
         {
-          "action": "Restrict access to self-hosted OpenSign, force contacts onto their own passwords via password reset, and watch for a fixed release before re-exposing it.",
-          "details": "Attackers can read, download and modify signer documents and change the password to take over the account. Latest release 3.3.3 is still affected and no patched release was available; no exploitation was confirmed.",
-          "image": "https://prtimes.jp/img/173381/3/resize/d173381-3-1b994186c3488af197b8-0.png",
+          "action": "Upgrade to 5.19.13 or 6.4.1; until then confirm no WebSocket connector is reachable from untrusted networks.",
+          "details": "Affected: 5.14.0 before 5.19.13 and 6.0.0 before 6.4.1, only where a WS/WSS connector is enabled and reachable. Apache announced the flaw on 26 December and the CVE record was published 27 December; no exploitation had been reported as of 27 December.",
+          "image": "https://techvccloud.mediacdn.vn/zoom/600_315/280518386289090560/2024/9/17/activemq-1726558521503697732020-0-30-315-591-crop-17265585272271792844956.png",
           "severity": "Critical",
-          "summary": "CVE-2026-160414 (CVSS 4.0 score 9.3), published Dec 26, lets anyone log in to OpenSign through 3.3.3 as a contact using the contact's email address as both username and password.",
-          "title": "OpenSign CVE-2026-160414: contact password is their email, no fix yet",
-          "url": "https://kyberkit.com/en/articles/opensign-cve-2026-160414-contact-password-is-email"
+          "summary": "Apache ActiveMQ Classic does not sufficiently restrict transport-factory selection during WebSocket subprotocol negotiation, letting a remote unauthenticated attacker load attacker-controlled broker configuration and run code before broker authentication.",
+          "title": "Apache ActiveMQ CVE-2026-149118: pre-auth RCE via WebSocket connector",
+          "url": "https://forethreat.com/news/apache-activemq-cve-2026-149118-websocket-unauthenticated-rce/"
         }
       ],
       "title": "Act on Today"
@@ -36,31 +36,31 @@
     {
       "items": [
         {
-          "action": "Treat messages using the insurer's name, member details or invoices with care until the company confirms what happened.",
-          "details": "The claim lists 500k+ contact records, 1.7M+ contract and member records and 490k+ account records, with 1k+ contacts carrying Social Security or tax-ID numbers. The company has not confirmed the claim.",
-          "image": "https://ndagbiz.org/sponsors/BCBS.jpg",
+          "action": "Treat calls or messages quoting partial card or account details as untrusted; affected customers should watch bank statements and direct debits from 22 December.",
+          "details": "Vodafone found the unauthorised access on 22 December and took affected systems offline. Affected customers were emailed on 27 December; PINs, online banking logins and passwords were not exposed, and communication services were not affected.",
+          "image": "https://piunikaweb.com/wp-content/uploads/2024/02/Vodafone-AUS-1024x538.png",
           "severity": "High",
-          "summary": "On Dec 26 the Redwire group claimed a breach of Blue Cross Blue Shield of North Dakota, alleging over 3 million records and setting a publication deadline of Dec 28, 20:03 UTC.",
-          "title": "Redwire claims Blue Cross Blue Shield of North Dakota (unverified)",
-          "url": "https://malware.news/t/redwire-targets-blue-cross-blue-shield-of-north-dakota/128717"
+          "summary": "Vodafone confirmed on 27 December that an intruder accessed limited customer information, including bank account numbers, sort codes and partial payment card details for some of fewer than 25,000 UK customers.",
+          "title": "Vodafone UK breach exposes bank details of fewer than 25,000 customers",
+          "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
         },
         {
-          "action": "Watch for phishing using Blue KC member or claims details; do not treat the figures as confirmed.",
-          "details": "The claim alleges 710k+ member records, 680k+ of them with Social Security numbers, plus 169k+ medical and pharmacy claims. Blue KC has not publicly confirmed the breach.",
-          "image": "https://www.bluekc.com/resources/sites/default/files/bkc-logo-horizontal-rgb.jpg",
+          "action": "Institutions on Blackboard should apply the vendor's SSO configuration changes before restoration and review tenant access logs once service returns.",
+          "details": "The platform was offline for about 35 hours before restoration started, with services expected back over 24 to 36 hours for most customers. Blackboard has not said what data, if any, was accessed, and some customers must make configuration changes before their environments return.",
+          "image": "https://www.altamira.ai/wp-content/uploads/2024/09/Blackboard-EdTech-HQ.275f99f42303f4b8b5a46fe6a7bd27dc868d8f33-768x574.png",
           "severity": "High",
-          "summary": "Redwire listed Blue Cross and Blue Shield of Kansas City (Blue KC) on Dec 26, alleging over 880,000 records, with a publication deadline of Dec 28, 20:03 UTC.",
-          "title": "Redwire claims Blue KC, 880k+ records alleged (unverified)",
-          "url": "https://qpulse.quasarcybertech.com/news/11848/redwire-ransomware-group-claims-breach-of-blue-cross-and-blue-shield-of-kansas-city"
+          "summary": "Blackboard took its learning platform offline on 26 December and on 27 December confirmed unauthorized access to a limited number of customer LMS environments through a single sign-on configuration issue. Restoration began on the evening of 27 December US time.",
+          "title": "Blackboard LMS taken offline worldwide after SSO unauthorized access",
+          "url": "https://forethreat.com/news/blackboard-lms-security-incident-offline-dec-2026/"
         },
         {
-          "action": "Treat any contact referencing treatment or payment details with suspicion until the centre confirms the claim.",
-          "details": "The claim alleges member plan records naming over 93,000 patients, coverage benefit records, form answers with treatment details and payment method records. The organisation has not confirmed it.",
-          "image": "https://coloradobiz.com/files/2024/03/TransparentLogoERC1jpg-9e5e6dc5.jpeg",
+          "action": "Healthcare defenders should treat AI-agent attack frameworks as a live intrusion route: tighten exposed services, credential hygiene and downtime procedures.",
+          "details": "Select IT systems were taken offline on the evening of 20 December. Emergency rooms remain open, but core clinical systems including Epic records were still offline pending an external clean-bill-of-health attestation; whether patient data was taken has not been confirmed.",
+          "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,f_jpg,h_640,q_65,w_640/v1/clients/orlandofl/temp_ee50aa17-6235-4537-9ee2-b7edf080a0f1.jpg",
           "severity": "High",
-          "summary": "On Dec 26 Redwire claimed a breach of the Eating Recovery Center in the US, alleging over 3.8 million records, with a publication deadline of Dec 28, 20:03 UTC.",
-          "title": "Redwire claims Eating Recovery Center, 3.8M+ records alleged (unverified)",
-          "url": "https://qpulse.quasarcybertech.com/te/news/11849/ransomware-group-redwire-claims-breach-of-eating-recovery-center"
+          "summary": "Orlando Health confirmed the outage that forced its hospitals onto paper records was caused by ARTEX, an AI-enabled hacking tool, and said on 26 December it believes the incident is contained.",
+          "title": "Orlando Health says ARTEX AI attack is contained; hospitals still on paper",
+          "url": "https://securityaffairs.com/206556/ai/orlando-health-confirms-artex-ai-cyberattack-behind-hospital-it-outage.html"
         }
       ],
       "title": "Breaches & Ransomware"
@@ -68,36 +68,36 @@
     {
       "items": [
         {
-          "action": "Utilities and vendors running public portals should check backup isolation and watch for BESCOM-branded phishing while services are down.",
-          "details": "Bengaluru Central CEN Crime police registered an FIR under Sections 66 and 66(C) of the IT Act; CERT-In was informed. Whether data was stolen before encryption is not confirmed, and no restoration timeline was published.",
-          "image": "https://kgnelectricals.org/images/clients/bescom.webp",
+          "action": "Axis customers should stay alert for phishing that references the incident and verify any bank communication through official channels only.",
+          "details": "The bank said all banking services, including digital banking and payments, continue uninterrupted while a detailed assessment is under way. It has not said what kind of incident occurred, which systems were involved, or whether customer data was accessed. It is the latest in a run of December disclosures by Indian lenders.",
+          "image": "https://www.razpl.in/wp-content/uploads/2025/07/33.jpg",
           "severity": "High",
-          "summary": "BESCOM reported a LockBit 3.0 ransomware attack on Dec 24 on its Distributed Solar Photovoltaic application server, encrypting files including its MySQL 8.0 database and taking the web application and website offline.",
-          "title": "BESCOM solar rooftop server hit by LockBit 3.0 ransomware",
-          "url": "https://www.thehindu.com/news/cities/bangalore/lockbit-30-ransomware-attack-cripples-bescoms-solar-rooftop-application-and-website/article71858826.ece"
+          "summary": "Axis Bank told the stock exchanges on Sunday, 27 December that it had detected a cybersecurity incident and started precautionary and remedial measures, with a preliminary assessment showing no impact on operations or business continuity.",
+          "title": "Axis Bank detects cybersecurity incident; says operations unaffected",
+          "url": "https://www.channelnewsasia.com/business/axis-bank-says-it-detected-cybersecurity-incident-no-impact-operations-6738541"
         },
         {
-          "action": "Banks should re-check vendor access to payment systems and monitor virtual-account IMPS patterns for mule-account diversion.",
-          "details": "Attackers allegedly made 110 unauthorised IMPS transfers on Dec 19 from the bank's virtual accounts to multiple beneficiary accounts, including suspected mule accounts. A complaint was filed Dec 24 and around Rs 68 lakh has reportedly been frozen.",
-          "image": "https://jointpay.in/web/img/home/jiopayment_bank.png",
+          "action": "Saraswat customers should use only official helplines while digital channels are down and report any unauthorised transaction to the 1930 cybercrime helpline.",
+          "details": "The Mumbai-headquartered bank said services will be restored shortly after the necessary steps to safeguard all channels. It has not disclosed the nature of the incident or a restoration timeline.",
+          "image": "https://www.nicmar.ac.in/uploads/Saraswat-Bank.png",
           "severity": "High",
-          "summary": "Jio Payments Bank reportedly lost Rs 3.6 crore after hackers compromised a third-party software provider handling transactions for its business correspondent agents.",
-          "title": "Jio Payments Bank hit by alleged Rs 3.6 crore cyber fraud via vendor",
-          "url": "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report/?itm_source=recommendation&itm_medium=article-sidebar&itm_campaign=trending"
+          "summary": "Saraswat Co-operative Bank temporarily suspended retail and corporate mobile banking, internet banking and its website on 27 December as a precaution after a cyber incident, saying no customer account was impacted.",
+          "title": "Saraswat Bank suspends mobile and internet banking after cyber incident",
+          "url": "https://www.cnbctv18.com/business/saraswat-bank-suspends-mobile-and-internet-banking-after-cyber-incident-20061136.htm"
         },
         {
-          "action": "Expect phased restoration and possible phishing using Rajasthan government service names while portals come back.",
-          "details": "Officials said over 300 services had been restored across roughly 700 government websites and applications, and a minister said no government data was stolen. Restoration is continuing in phases.",
-          "image": "https://cdn1.zeenews.india.com/prod/zee-rajasthan/images/2026/20260429/image-1777447899125.png?imwidth=1200&imheight=900",
+          "action": "Treat the claim as unverified, but Ventura clients should watch for targeted phishing using KYC or trading details and enable strong authentication on trading accounts.",
+          "details": "The claim, first seen on the group's leak site on 27 December, has not been independently verified and the organisation has not confirmed it. The group alleges the stolen data includes KYC documents, signed contract notes, PAN cards, Aadhaar IDs and trading history.",
+          "image": "https://public-docs.fyers.in/Blog/is-india-a-good-investment-destination-for-nris.jpg",
           "severity": "High",
-          "summary": "The suspected ransomware incident at Rajasthan's Bhamashah State Data Centre kept over 100 government websites offline for a third day on Dec 26, disrupting cooperative banking for nearly 30 lakh farmers.",
-          "title": "Rajasthan govt outage enters day three; cooperative banking disrupted",
-          "url": "https://marketbrief.co.in/rajasthan-cyberattack-day-three-30-lakh-farmers/"
+          "summary": "On 27 December the ransomware group Ammit claimed to have compromised Ventura Securities Limited, alleging it exfiltrated 19.5 GB of data and wiped all backups, with a publication deadline of 2 January 2027.",
+          "title": "Ammit ransomware group claims breach of Ventura Securities (unverified)",
+          "url": "https://qpulse.quasarcybertech.com/news/11899/ammit-ransomware-group-claims-breach-of-ventura-securities-limited"
         }
       ],
       "title": "India"
     }
   ],
-  "subtitle": "Sunday, December 27 - Here's what's worth your attention today.",
+  "subtitle": "Monday, December 28 - Here's what's worth your attention today.",
   "title": "Morning Cybersecurity Digest"
 }

@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-27",
-  "count": 87,
+  "updated": "2026-12-28",
+  "count": 88,
   "items": [
+    {
+      "date": "2026-12-28",
+      "topic": "AI/ML security",
+      "title": "Browser-agent session inheritance (confused deputy in agentic browsing)",
+      "what": "an AI browsing agent that runs in the user's logged-in browser/profile inherits cookies, SSO sessions and saved credentials, so indirect prompt injection on any page it reads can turn into authenticated actions (send mail, change settings, approve prompts) with the user's authority - the injection is text, the impact is a real session; defences are separate low-privilege profiles per task, per-action approval for state-changing steps, domain allow-lists, and treating page content as data never instructions;",
+      "takeaway": "in AI-feature assessments test the agent against a page you control containing instructions to perform an authenticated action, and check whether it asks before acting - if it acts silently, report session inheritance as the finding, not just prompt injection"
+    },
     {
       "date": "2026-12-27",
       "topic": "Red team operations & C2",
