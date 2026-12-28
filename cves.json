@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "items": [
     {
-      "cvss": 9.9,
-      "id": "CVE-2026-146900",
-      "plain": "Solace Event Broker lets an outsider crash the messaging broker without logging in - upgrade every node to the fixed build.",
-      "product": "Solace Event Broker",
+      "id": "CVE-2026-160651",
+      "summary": "sshpiper before 1.6.4 has an authentication bypass in its kubernetes and yaml plugins: when htpasswd or authorized_keys is not configured, any password is accepted, letting an unauthenticated attacker reach upstream hosts or pods with stored keys or exec access. Published 28 December 2026; upgrade to 1.6.4.",
+      "cvss": 10.0,
       "severity": "Critical",
-      "summary": "An integer overflow in Solace Event Broker web transport message reassembly lets a remote unauthenticated attacker restart the broker, with other impact possible. CVE record published 26 December 2026; fixed in 10.8.1.638, 10.25.0.435, 10.26.0.9280 and 10.26.11.15216 by release stream.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146900",
-      "versions": "before 10.8.1.638 · 10.25.0.435 · 10.26.0.9280 · 10.26.11.15216"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160651",
+      "plain": "sshpiper lets an outsider reach servers and pods with any password - upgrade to the fixed release now.",
+      "product": "sshpiper",
+      "versions": "before 1.6.4"
     },
     {
+      "id": "CVE-2026-160317",
+      "summary": "Tektronix Series DPO firmware up to 2.24.4, 2.26.13 and 2.28.19 has a remotely exploitable OS command injection flaw in the SetSFPAdapterInfo daemon. Published 27 December 2026; upgrading to 2.30.14 addresses it.",
+      "cvss": 10.0,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160317",
+      "plain": "Tektronix Series DPO lets an outsider run commands on the instrument over the network - upgrade the firmware.",
+      "product": "Tektronix Series DPO",
+      "versions": "up to 2.24.4 · 2.26.13 · 2.28.19"
+    },
+    {
+      "id": "CVE-2026-160657",
+      "summary": "Papercut SMTP 8.0.0 before 8.1.1, a developer test mail server, has a missing-authentication flaw in its rules API that lets an unauthenticated attacker store an Invoke Process rule and run an arbitrary program as the service user. Published 28 December 2026; upgrade to 8.1.1 or later and keep the interface local. Not PaperCut NG/MF print software.",
       "cvss": 9.8,
-      "id": "CVE-2026-160415",
-      "plain": "Volumio lets an outsider run commands on the music player without logging in - upgrade to the fixed release.",
-      "product": "Volumio",
       "severity": "Critical",
-      "summary": "Volumio before 4.264 allows unauthenticated OS command injection through the Socket.IO callMethod handler, letting an attacker reaching port 3000 run shell commands as the volumio user or root. Published 26 December 2026; upgrade to 4.264 or later.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160415",
-      "versions": "before 4.264"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160657",
+      "plain": "Papercut SMTP lets an outsider run programs on the test mail server without logging in - upgrade it.",
+      "product": "Papercut SMTP",
+      "versions": "8.0.0 to before 8.1.1"
     },
     {
+      "id": "CVE-2026-138599",
+      "summary": "Pexip Infinity before 41.2, plus 42.0, has an improper input validation flaw that lets a remote attacker execute code as an unprivileged user on a Conferencing Node. Published 28 December 2026; Pexip's bulletin says upgrade to 42.1 or 41.2.",
       "cvss": 9.8,
-      "id": "CVE-2026-160191",
-      "plain": "PruvaSoft Apinizer API GW lets an outsider bypass login checks on the API gateway - upgrade to the fixed release.",
-      "product": "PruvaSoft Apinizer API GW",
       "severity": "Critical",
-      "summary": "PruvaSoft Apinizer API GW before 2027.01.02 uses a hard-coded cryptographic key, allowing authentication bypass. Published 26 December 2026; upgrade to 2027.01.02 or later.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160191",
-      "versions": "before 2027.01.02"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138599",
+      "plain": "Pexip Infinity lets an outsider run code on the conferencing server without logging in - upgrade it.",
+      "product": "Pexip Infinity",
+      "versions": "before 41.2 · 42.0"
     },
     {
-      "cvss": 9.4,
-      "id": "CVE-2026-160087",
-      "plain": "authentik lets an attacker sign in as another user on the login system - upgrade to the fixed release.",
-      "product": "authentik",
+      "id": "CVE-2026-160675",
+      "summary": "Magic before 24.5.19 has an unverified password-change flaw that lets attackers reset passwords without the old password or role checks, including taking over the root account through self-registration. Published 28 December 2026; upgrade to 24.5.19.",
+      "cvss": 9.8,
       "severity": "Critical",
-      "summary": "authentik before 2026.5.9, and 2026.8.0 before 2026.8.7, matches federated JWT users only by username, so an attacker who gets an OIDC source to issue a JWT with a chosen username can obtain tokens as that user. Published 26 December 2026; upgrade to 2026.5.9 or 2026.8.7.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160087",
-      "versions": "before 2026.5.9 · 2026.8.0 to before 2026.8.7"
-    },
-    {
-      "cvss": 9.3,
-      "id": "CVE-2026-160414",
-      "plain": "OpenSign lets anyone sign in as a document signer using only their email - restrict access until a fix ships.",
-      "product": "OpenSign",
-      "severity": "Critical",
-      "summary": "OpenSign through 3.3.3 lets unauthenticated attackers log in as contacts using the contact's email address as both username and password, then read, download and modify signer documents. Published 26 December 2026; no fixed release was listed in the record.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160414",
-      "versions": "through 3.3.3"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160675",
+      "plain": "Magic lets an outsider reset passwords and take over the top account - upgrade to the fixed release.",
+      "product": "magic",
+      "versions": "before 24.5.19"
     }
   ]
 }

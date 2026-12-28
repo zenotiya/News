@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-28",
+  "items": [
+    {
+      "name": "Duo v1.2",
+      "summary": "Ant Group's inclusionAI scheduled the Duo v1.2 weights for release on 28 December 2026, updating its reciprocal world model for full-duplex interaction with steadier video over time, more natural turn-taking and answers about what it sees. Base, distilled and quantized builds are listed on Hugging Face.",
+      "plain": "A video AI that can watch, talk and react in real time, useful for interactive assistants and training simulations.",
+      "url": "https://github.com/inclusionAI/Duo",
+      "image": "https://opengraph.githubassets.com/4ef18de469f8b2c0c1df6528e5699324bce63ac601f06f334830c4fc4e02cc74/inclusionAI/Duo"
+    },
+    {
+      "name": "Microsoft MoGe-4D",
+      "summary": "Microsoft posted MoGe-4D weights on Hugging Face on 27 December 2026, a research model that reconstructs moving 3D scenes from ordinary video or photo sets and tracks points through time. The licence bars commercial use and the code is still listed as coming soon, so it is an evaluation release for now.",
+      "plain": "An AI that turns ordinary video into a moving 3D scene, useful for robotics, inspection and digital-twin work once commercial terms allow.",
+      "url": "https://huggingface.co/microsoft/MoGe-4D",
+      "image": "https://supercrzy.com/uploads/1798392280414-692326387.webp"
+    },
+    {
+      "name": "Uni-Merge-Qwen4-35B-A3B-General-10in1",
+      "summary": "Ant Group's inclusionAI published this open-weight model on 27 December 2026, fusing ten specialist models built on Qwen4-35B-A3B into one checkpoint with no retraining. It is Apache 2.0, with official compressed builds for local running; reported gains are the publisher's own.",
+      "plain": "One downloadable AI that combines ten specialist assistants, so a company can run a broad office and coding helper on its own servers.",
+      "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1.png"
+    },
+    {
+      "name": "Claude Opus 5.6",
+      "summary": "Anthropic launched Claude Opus 5.6 alongside Sonnet 5.6 on 21 December 2026, its flagship for coding, analysis and design, with stronger visual and spatial understanding and new 3D Builds. It is available across Claude plans, the API and major clouds at unchanged prices.",
+      "plain": "Anthropic's top AI assistant for complex coding, analysis and design work that a business can put on hard knowledge tasks.",
+      "url": "https://www.macrumors.com/2026/12/21/anthropic-claude-opus-5-6/",
+      "image": "https://images.macrumors.com/t/6DC22ecb_w5JzKN0gWgXXHZuCe0=/2000x/article-new/2026/12/claude-opus-5-6-model.jpg"
+    },
+    {
+      "name": "GPT-6.2 Cyber",
+      "summary": "OpenAI introduced GPT-6.2 Cyber on 21 December 2026, calling it its strongest model for finding exploits, patching the bugs and red-teaming its own patches, including in compiled software and firmware. Access is limited to select vetted Daybreak Red customers, including through Amazon Bedrock.",
+      "plain": "A restricted AI for vetted security teams to find and fix serious software flaws before attackers use them.",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill"
+    }
+  ]
+}

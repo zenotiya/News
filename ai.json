@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "items": [
     {
-      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/inclusionAI/Ling-3.3-flash.png",
-      "name": "Ling-3.3-flash",
-      "plain": "A large AI model companies can download and run themselves for document, image and video work, keeping data in-house.",
-      "summary": "Ant Group announced on 26 December 2026 that its inclusionAI team has released Ling-3.3-flash as open weights under the MIT licence, a native multimodal model for text, image and video input. It is a large self-host option for teams that want a capable model on their own infrastructure.",
-      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+      "name": "Duo v1.2",
+      "summary": "Ant Group's inclusionAI scheduled the Duo v1.2 weights for release on 28 December 2026, updating its reciprocal world model for full-duplex interaction with steadier video over time, more natural turn-taking and answers about what it sees. Base, distilled and quantized builds are listed on Hugging Face.",
+      "plain": "A video AI that can watch, talk and react in real time, useful for interactive assistants and training simulations.",
+      "url": "https://github.com/inclusionAI/Duo",
+      "image": "https://opengraph.githubassets.com/4ef18de469f8b2c0c1df6528e5699324bce63ac601f06f334830c4fc4e02cc74/inclusionAI/Duo"
     },
     {
-      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/OpenMOSS-Team/ETA-RL-27B.png",
-      "name": "ETA-RL-27B",
-      "plain": "An open AI model for teaching robots to handle new tasks, useful for teams building warehouse and factory automation.",
-      "summary": "OpenMOSS published ETA-RL-27B on 26 December 2026, an open-weight multimodal robot agent trained by reinforcement learning alone, with no human demonstrations, under Apache 2.0. Its reported results are from simulation, so real-robot performance still needs independent testing.",
-      "url": "https://huggingface.co/OpenMOSS-Team/ETA-RL-27B"
+      "name": "Microsoft MoGe-4D",
+      "summary": "Microsoft posted MoGe-4D weights on Hugging Face on 27 December 2026, a research model that reconstructs moving 3D scenes from ordinary video or photo sets and tracks points through time. The licence bars commercial use and the code is still listed as coming soon, so it is an evaluation release for now.",
+      "plain": "An AI that turns ordinary video into a moving 3D scene, useful for robotics, inspection and digital-twin work once commercial terms allow.",
+      "url": "https://huggingface.co/microsoft/MoGe-4D",
+      "image": "https://supercrzy.com/uploads/1798392280414-692326387.webp"
     },
     {
-      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/tencent/Hy4.1-flash.png",
-      "name": "Tencent Hy4.1 flash",
-      "plain": "A fast, low-cost AI model businesses can run themselves for everyday office work, documents and computer tasks.",
-      "summary": "Tencent released Hy4.1 flash as open weights on 24 December 2026, a multimodal model for office work, front-end coding and computer use. It refreshes the faster, lower-cost Hy tier while keeping the previous API pricing.",
-      "url": "https://huggingface.co/tencent/Hy4.1-flash"
+      "name": "Uni-Merge-Qwen4-35B-A3B-General-10in1",
+      "summary": "Ant Group's inclusionAI published this open-weight model on 27 December 2026, fusing ten specialist models built on Qwen4-35B-A3B into one checkpoint with no retraining. It is Apache 2.0, with official compressed builds for local running; reported gains are the publisher's own.",
+      "plain": "One downloadable AI that combines ten specialist assistants, so a company can run a broad office and coding helper on its own servers.",
+      "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1.png"
     },
     {
-      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/zai-org/GLM-5.4.png",
-      "name": "GLM-5.4 (open weights)",
-      "plain": "A flagship AI model for coding and office work that companies can now download and run on their own servers.",
-      "summary": "Z.ai published the open weights of its flagship GLM-5.4 on 23 December 2026, a month after the model launched in its own products and API. The coding-focused multimodal model is now downloadable under Z.ai's own licence, which adds a security-review condition for the largest hosted resellers.",
-      "url": "https://huggingface.co/zai-org/GLM-5.4"
+      "name": "Claude Opus 5.6",
+      "summary": "Anthropic launched Claude Opus 5.6 alongside Sonnet 5.6 on 21 December 2026, its flagship for coding, analysis and design, with stronger visual and spatial understanding and new 3D Builds. It is available across Claude plans, the API and major clouds at unchanged prices.",
+      "plain": "Anthropic's top AI assistant for complex coding, analysis and design work that a business can put on hard knowledge tasks.",
+      "url": "https://www.macrumors.com/2026/12/21/anthropic-claude-opus-5-6/",
+      "image": "https://images.macrumors.com/t/6DC22ecb_w5JzKN0gWgXXHZuCe0=/2000x/article-new/2026/12/claude-opus-5-6-model.jpg"
     },
     {
-      "image": "https://mintsource.dev/static/img/blog/kimi-k3-2-flash-277k-tokens-cost-per-task.jpg",
-      "name": "Kimi K3.2 Flash",
-      "plain": "A faster, cheaper AI assistant for everyday document, coding and office tasks in Moonshot's apps.",
-      "summary": "Moonshot AI launched Kimi K3.2 Flash on 22 December 2026, its first smaller Flash model tuned for speed and cost in everyday work, with image and video input. It is live in the Kimi apps, with API access and open weights promised in the coming weeks.",
-      "url": "https://mintsource.dev/blog/kimi-k3-2-flash-277k-tokens-cost-per-task"
+      "name": "GPT-6.2 Cyber",
+      "summary": "OpenAI introduced GPT-6.2 Cyber on 21 December 2026, calling it its strongest model for finding exploits, patching the bugs and red-teaming its own patches, including in compiled software and firmware. Access is limited to select vetted Daybreak Red customers, including through Amazon Bedrock.",
+      "plain": "A restricted AI for vetted security teams to find and fix serious software flaws before attackers use them.",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill"
     }
   ]
 }

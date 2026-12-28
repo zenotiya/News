@@ -2,40 +2,40 @@
   "date": "2026-12-28",
   "news_count": 9,
   "cve_count": 5,
-  "worst_cvss": 9.9,
+  "worst_cvss": 10.0,
   "priorities": [
     {
-      "id": "CVE-2026-146900",
-      "cvss": 9.9,
-      "summary": "An integer overflow in Solace Event Broker web transport message reassembly lets a remote unauthenticated attacker restart the broker, with other impact possible. CVE record published 26 December 2026; fixed in 10.8.1.638, 10.25.0.435, 10.26.0.9280 and 10.26.11.15216 by release stream.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146900",
-      "plain": "Solace Event Broker lets an outsider crash the messaging broker without logging in - upgrade every node to the fixed build.",
-      "product": "Solace Event Broker",
-      "versions": "before 10.8.1.638 · 10.25.0.435 · 10.26.0.9280 · 10.26.11.15216"
+      "id": "CVE-2026-160651",
+      "cvss": 10.0,
+      "summary": "sshpiper before 1.6.4 has an authentication bypass in its kubernetes and yaml plugins: when htpasswd or authorized_keys is not configured, any password is accepted, letting an unauthenticated attacker reach upstream hosts or pods with stored keys or exec access. Published 28 December 2026; upgrade to 1.6.4.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160651",
+      "plain": "sshpiper lets an outsider reach servers and pods with any password - upgrade to the fixed release now.",
+      "product": "sshpiper",
+      "versions": "before 1.6.4"
     },
     {
-      "id": "CVE-2026-160415",
-      "cvss": 9.8,
-      "summary": "Volumio before 4.264 allows unauthenticated OS command injection through the Socket.IO callMethod handler, letting an attacker reaching port 3000 run shell commands as the volumio user or root. Published 26 December 2026; upgrade to 4.264 or later.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160415",
-      "plain": "Volumio lets an outsider run commands on the music player without logging in - upgrade to the fixed release.",
-      "product": "Volumio",
-      "versions": "before 4.264"
+      "id": "CVE-2026-160317",
+      "cvss": 10.0,
+      "summary": "Tektronix Series DPO firmware up to 2.24.4, 2.26.13 and 2.28.19 has a remotely exploitable OS command injection flaw in the SetSFPAdapterInfo daemon. Published 27 December 2026; upgrading to 2.30.14 addresses it.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160317",
+      "plain": "Tektronix Series DPO lets an outsider run commands on the instrument over the network - upgrade the firmware.",
+      "product": "Tektronix Series DPO",
+      "versions": "up to 2.24.4 · 2.26.13 · 2.28.19"
     },
     {
-      "id": "CVE-2026-160191",
+      "id": "CVE-2026-160657",
       "cvss": 9.8,
-      "summary": "PruvaSoft Apinizer API GW before 2027.01.02 uses a hard-coded cryptographic key, allowing authentication bypass. Published 26 December 2026; upgrade to 2027.01.02 or later.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160191",
-      "plain": "PruvaSoft Apinizer API GW lets an outsider bypass login checks on the API gateway - upgrade to the fixed release.",
-      "product": "PruvaSoft Apinizer API GW",
-      "versions": "before 2027.01.02"
+      "summary": "Papercut SMTP 8.0.0 before 8.1.1, a developer test mail server, has a missing-authentication flaw in its rules API that lets an unauthenticated attacker store an Invoke Process rule and run an arbitrary program as the service user. Published 28 December 2026; upgrade to 8.1.1 or later and keep the interface local. Not PaperCut NG/MF print software.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160657",
+      "plain": "Papercut SMTP lets an outsider run programs on the test mail server without logging in - upgrade it.",
+      "product": "Papercut SMTP",
+      "versions": "8.0.0 to before 8.1.1"
     }
   ],
   "model": {
-    "name": "Ling-3.3-flash",
-    "summary": "Ant Group announced on 26 December 2026 that its inclusionAI team has released Ling-3.3-flash as open weights under the MIT licence, a native multimodal model for text, image and video input. It is a large self-host option for teams that want a capable model on their own infrastructure.",
-    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
-    "plain": "A large AI model companies can download and run themselves for document, image and video work, keeping data in-house."
+    "name": "Duo v1.2",
+    "summary": "Ant Group's inclusionAI scheduled the Duo v1.2 weights for release on 28 December 2026, updating its reciprocal world model for full-duplex interaction with steadier video over time, more natural turn-taking and answers about what it sees. Base, distilled and quantized builds are listed on Hugging Face.",
+    "url": "https://github.com/inclusionAI/Duo",
+    "plain": "A video AI that can watch, talk and react in real time, useful for interactive assistants and training simulations."
   }
 }
