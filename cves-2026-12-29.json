@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-29",
+  "items": [
+    {
+      "id": "CVE-2026-145722",
+      "summary": "Systancia CyberElements Gate through 8.9.1 and CyberElements Cleanroom through 4.6.1 have a local file inclusion flaw that lets a remote attacker execute arbitrary commands, and as root when chained with CVE-2026-145723. Published 28 December 2026 and exploited in the wild; apply the vendor patch from the customer portal.",
+      "cvss": 10.0,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145722",
+      "plain": "Systancia CyberElements lets an outsider take over the remote-access server, and attacks are already happening - patch it now.",
+      "product": "Systancia CyberElements Gate / CyberElements Cleanroom",
+      "versions": "Gate through 8.9.1 · Cleanroom through 4.6.1"
+    },
+    {
+      "id": "CVE-2026-152654",
+      "summary": "SonicWall SMA 1000 Series appliances on firmware 12.4.x have a management console REST API authentication bypass that lets a remote unauthenticated attacker read and change appliance configuration, and take over the operating system where SSH is reachable. CISA added it to KEV on 28 December 2026 with a 31 December deadline; upgrade to firmware 12.4.3-04052 or later.",
+      "cvss": 9.8,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+      "plain": "SonicWall SMA 1000 lets an outsider change its security settings without logging in, and it is being attacked - upgrade the firmware.",
+      "product": "SonicWall SMA 1000 Series",
+      "versions": "firmware 12.4.x"
+    },
+    {
+      "id": "CVE-2026-161211",
+      "summary": "Nu Html Checker web-service deployments before 26.12.22 accepted untrusted schema locations through request parameters and compiled them, letting an unauthenticated remote attacker execute commands as the checker service account or disclose local files. Published 28 December 2026; upgrade to 26.12.22.",
+      "cvss": 9.8,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+      "plain": "Nu Html Checker lets an outsider run commands on the checking server without logging in - upgrade it now.",
+      "product": "Nu Html Checker",
+      "versions": "before 26.12.22"
+    },
+    {
+      "id": "CVE-2026-161269",
+      "summary": "ArangoDB from 3.12.8 until 3.12.11 trusts a token's algorithm header in ES256 JWT folder mode, so a remote unauthenticated attacker who knows the public key can forge a token accepted as a superuser or existing user. Published 28 December 2026; fixed in 3.12.11.",
+      "cvss": 9.8,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161269",
+      "plain": "ArangoDB lets an outsider pretend to be an administrator and reach the whole database - upgrade it now.",
+      "product": "ArangoDB",
+      "versions": "3.12.8 to before 3.12.11"
+    },
+    {
+      "id": "CVE-2026-160777",
+      "summary": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, has an authentication bypass in its tickets endpoint that treats anonymous requests as trusted imports, letting attackers run arbitrary SQL as the database login, create an administrator API application and reset administrator passwords. Published 28 December 2026; upgrade to 2.250.115 or beta 2.264.9.",
+      "cvss": 9.8,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+      "plain": "HaloPSA lets an outsider become an administrator of the helpdesk system without logging in - upgrade it now.",
+      "product": "HaloPSA",
+      "versions": "before 2.250.115 · beta before 2.264.9"
+    }
+  ]
+}

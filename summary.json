@@ -5,37 +5,37 @@
   "worst_cvss": 10.0,
   "priorities": [
     {
-      "id": "CVE-2026-160651",
+      "id": "CVE-2026-145722",
       "cvss": 10.0,
-      "summary": "sshpiper before 1.6.4 has an authentication bypass in its kubernetes and yaml plugins: when htpasswd or authorized_keys is not configured, any password is accepted, letting an unauthenticated attacker reach upstream hosts or pods with stored keys or exec access. Published 28 December 2026; upgrade to 1.6.4.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160651",
-      "plain": "sshpiper lets an outsider reach servers and pods with any password - upgrade to the fixed release now.",
-      "product": "sshpiper",
-      "versions": "before 1.6.4"
+      "summary": "Systancia CyberElements Gate through 8.9.1 and CyberElements Cleanroom through 4.6.1 have a local file inclusion flaw that lets a remote attacker execute arbitrary commands, and as root when chained with CVE-2026-145723. Published 28 December 2026 and exploited in the wild; apply the vendor patch from the customer portal.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145722",
+      "plain": "Systancia CyberElements lets an outsider take over the remote-access server, and attacks are already happening - patch it now.",
+      "product": "Systancia CyberElements Gate / CyberElements Cleanroom",
+      "versions": "Gate through 8.9.1 · Cleanroom through 4.6.1"
     },
     {
-      "id": "CVE-2026-160317",
-      "cvss": 10.0,
-      "summary": "Tektronix Series DPO firmware up to 2.24.4, 2.26.13 and 2.28.19 has a remotely exploitable OS command injection flaw in the SetSFPAdapterInfo daemon. Published 27 December 2026; upgrading to 2.30.14 addresses it.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160317",
-      "plain": "Tektronix Series DPO lets an outsider run commands on the instrument over the network - upgrade the firmware.",
-      "product": "Tektronix Series DPO",
-      "versions": "up to 2.24.4 · 2.26.13 · 2.28.19"
-    },
-    {
-      "id": "CVE-2026-160657",
+      "id": "CVE-2026-152654",
       "cvss": 9.8,
-      "summary": "Papercut SMTP 8.0.0 before 8.1.1, a developer test mail server, has a missing-authentication flaw in its rules API that lets an unauthenticated attacker store an Invoke Process rule and run an arbitrary program as the service user. Published 28 December 2026; upgrade to 8.1.1 or later and keep the interface local. Not PaperCut NG/MF print software.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160657",
-      "plain": "Papercut SMTP lets an outsider run programs on the test mail server without logging in - upgrade it.",
-      "product": "Papercut SMTP",
-      "versions": "8.0.0 to before 8.1.1"
+      "summary": "SonicWall SMA 1000 Series appliances on firmware 12.4.x have a management console REST API authentication bypass that lets a remote unauthenticated attacker read and change appliance configuration, and take over the operating system where SSH is reachable. CISA added it to KEV on 28 December 2026 with a 31 December deadline; upgrade to firmware 12.4.3-04052 or later.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+      "plain": "SonicWall SMA 1000 lets an outsider change its security settings without logging in, and it is being attacked - upgrade the firmware.",
+      "product": "SonicWall SMA 1000 Series",
+      "versions": "firmware 12.4.x"
+    },
+    {
+      "id": "CVE-2026-161211",
+      "cvss": 9.8,
+      "summary": "Nu Html Checker web-service deployments before 26.12.22 accepted untrusted schema locations through request parameters and compiled them, letting an unauthenticated remote attacker execute commands as the checker service account or disclose local files. Published 28 December 2026; upgrade to 26.12.22.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+      "plain": "Nu Html Checker lets an outsider run commands on the checking server without logging in - upgrade it now.",
+      "product": "Nu Html Checker",
+      "versions": "before 26.12.22"
     }
   ],
   "model": {
-    "name": "Duo v1.2",
-    "summary": "Ant Group's inclusionAI scheduled the Duo v1.2 weights for release on 28 December 2026, updating its reciprocal world model for full-duplex interaction with steadier video over time, more natural turn-taking and answers about what it sees. Base, distilled and quantized builds are listed on Hugging Face.",
-    "url": "https://github.com/inclusionAI/Duo",
-    "plain": "A video AI that can watch, talk and react in real time, useful for interactive assistants and training simulations."
+    "name": "Kimi K3.2 Flash",
+    "summary": "Moonshot AI opened Kimi K3.2 Flash to developers through its own API on 28 December 2026, its first Flash model, built for fast, high-volume coding, reasoning and agent work with native image and video input. Thinking mode is always on, with five reasoning-effort levels, and open weights have not been announced.",
+    "url": "https://timesof.ai/2026/12/moonshot-launches-kimi-k3-2-flash",
+    "plain": "A fast, cheaper AI assistant for everyday coding and document work that businesses can now plug into their own software."
   }
 }

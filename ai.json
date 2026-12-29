@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "items": [
     {
-      "name": "Duo v1.2",
-      "summary": "Ant Group's inclusionAI scheduled the Duo v1.2 weights for release on 28 December 2026, updating its reciprocal world model for full-duplex interaction with steadier video over time, more natural turn-taking and answers about what it sees. Base, distilled and quantized builds are listed on Hugging Face.",
-      "plain": "A video AI that can watch, talk and react in real time, useful for interactive assistants and training simulations.",
-      "url": "https://github.com/inclusionAI/Duo",
-      "image": "https://opengraph.githubassets.com/4ef18de469f8b2c0c1df6528e5699324bce63ac601f06f334830c4fc4e02cc74/inclusionAI/Duo"
+      "name": "Kimi K3.2 Flash",
+      "summary": "Moonshot AI opened Kimi K3.2 Flash to developers through its own API on 28 December 2026, its first Flash model, built for fast, high-volume coding, reasoning and agent work with native image and video input. Thinking mode is always on, with five reasoning-effort levels, and open weights have not been announced.",
+      "plain": "A fast, cheaper AI assistant for everyday coding and document work that businesses can now plug into their own software.",
+      "url": "https://timesof.ai/2026/12/moonshot-launches-kimi-k3-2-flash",
+      "image": "https://cdn.timesof.ai/covers/2026/12/moonshot-launches-kimi-k3-2-flash.jpg?w=1200&q=80"
     },
     {
-      "name": "Microsoft MoGe-4D",
-      "summary": "Microsoft posted MoGe-4D weights on Hugging Face on 27 December 2026, a research model that reconstructs moving 3D scenes from ordinary video or photo sets and tracks points through time. The licence bars commercial use and the code is still listed as coming soon, so it is an evaluation release for now.",
-      "plain": "An AI that turns ordinary video into a moving 3D scene, useful for robotics, inspection and digital-twin work once commercial terms allow.",
-      "url": "https://huggingface.co/microsoft/MoGe-4D",
-      "image": "https://supercrzy.com/uploads/1798392280414-692326387.webp"
+      "name": "DM1-Flash",
+      "summary": "Dexmal released DM1-Flash on 28 December 2026, a 5B open-weight robot foundation model under Apache 2.0 that unifies reasoning and dexterous manipulation in one policy, with Thinking and Non-Thinking modes. Weights and inference code are on GitHub and Hugging Face; reported success rates are Dexmal's own.",
+      "plain": "A downloadable AI brain for robot arms that plans each move before acting, useful for labs testing warehouse and factory automation.",
+      "url": "https://therobotdaily.com/dexmal-dm1-flash-5b-open-robot-model-apache",
+      "image": "https://therobotdaily.com/og-dexmal-dm1-flash-5b-open-robot-model-apache.jpg"
     },
     {
-      "name": "Uni-Merge-Qwen4-35B-A3B-General-10in1",
-      "summary": "Ant Group's inclusionAI published this open-weight model on 27 December 2026, fusing ten specialist models built on Qwen4-35B-A3B into one checkpoint with no retraining. It is Apache 2.0, with official compressed builds for local running; reported gains are the publisher's own.",
-      "plain": "One downloadable AI that combines ten specialist assistants, so a company can run a broad office and coding helper on its own servers.",
-      "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
-      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1.png"
+      "name": "DT-OCR-1.0",
+      "summary": "Ant Digital Technologies released DT-OCR-1.0 weights and code on 28 December 2026 under Apache 2.0, a lightweight 0.8B document model fine-tuned from Qwen3.5 to read printed text, transcribe formulas and reconstruct complex tables. Ant reports a leading OmniDocBench score, with the technical report still to come.",
+      "plain": "A small AI that turns scanned documents, tables and formulas into usable digital text, handy for back-office and records work.",
+      "url": "https://github.com/ant-research/DT-OCR",
+      "image": "https://opengraph.githubassets.com/a434e21d17f1cc5d04e5d420a7e4e635e7337f464e023225baf7b0a58e1a43ed/ant-research/DT-OCR"
     },
     {
-      "name": "Claude Opus 5.6",
-      "summary": "Anthropic launched Claude Opus 5.6 alongside Sonnet 5.6 on 21 December 2026, its flagship for coding, analysis and design, with stronger visual and spatial understanding and new 3D Builds. It is available across Claude plans, the API and major clouds at unchanged prices.",
-      "plain": "Anthropic's top AI assistant for complex coding, analysis and design work that a business can put on hard knowledge tasks.",
-      "url": "https://www.macrumors.com/2026/12/21/anthropic-claude-opus-5-6/",
-      "image": "https://images.macrumors.com/t/6DC22ecb_w5JzKN0gWgXXHZuCe0=/2000x/article-new/2026/12/claude-opus-5-6-model.jpg"
+      "name": "MOBIUS-1 Flash",
+      "summary": "The vLLM Semantic Router team released MOBIUS-1 Flash on 28 December 2026, a 9B open-weight decision model under Apache 2.0 that generates no text and instead returns structured answers with a confidence probability for text, image, video or PDF inputs. Speed and accuracy figures are maker-reported, and native serving support is still to come.",
+      "plain": "An AI that quickly answers yes-or-no and routing questions about documents and requests, so bigger assistants only handle the hard cases.",
+      "url": "https://supercrzy.com/news/mobius-1-flash-decides-in-70ms-on-a-server-gpu",
+      "image": "https://supercrzy.com/uploads/1798499579913-146035928.webp"
     },
     {
-      "name": "GPT-6.2 Cyber",
-      "summary": "OpenAI introduced GPT-6.2 Cyber on 21 December 2026, calling it its strongest model for finding exploits, patching the bugs and red-teaming its own patches, including in compiled software and firmware. Access is limited to select vetted Daybreak Red customers, including through Amazon Bedrock.",
-      "plain": "A restricted AI for vetted security teams to find and fix serious software flaws before attackers use them.",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill"
+      "name": "sci-llm-jp-4-8b-thinking",
+      "summary": "Japan's National Institute of Informatics released sci-llm-jp-4-8b-thinking on 28 December 2026, LLM-jp's first public model built for academic research, an 8B Japanese-English reasoning model with Apache 2.0 weights. The team labels it a research release and warns outputs, especially citations, need independent verification.",
+      "plain": "A free AI assistant for science and research questions in Japanese and English that universities can run and study themselves.",
+      "url": "https://llmc.nii.ac.jp/en/llm-jp/blog/sci-llm-jp-4-8b-thinking/",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/llm-jp/sci-llm-jp-4-8b-thinking.png"
     }
   ]
 }

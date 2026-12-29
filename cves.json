@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "items": [
     {
-      "id": "CVE-2026-160651",
-      "summary": "sshpiper before 1.6.4 has an authentication bypass in its kubernetes and yaml plugins: when htpasswd or authorized_keys is not configured, any password is accepted, letting an unauthenticated attacker reach upstream hosts or pods with stored keys or exec access. Published 28 December 2026; upgrade to 1.6.4.",
+      "id": "CVE-2026-145722",
+      "summary": "Systancia CyberElements Gate through 8.9.1 and CyberElements Cleanroom through 4.6.1 have a local file inclusion flaw that lets a remote attacker execute arbitrary commands, and as root when chained with CVE-2026-145723. Published 28 December 2026 and exploited in the wild; apply the vendor patch from the customer portal.",
       "cvss": 10.0,
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160651",
-      "plain": "sshpiper lets an outsider reach servers and pods with any password - upgrade to the fixed release now.",
-      "product": "sshpiper",
-      "versions": "before 1.6.4"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145722",
+      "plain": "Systancia CyberElements lets an outsider take over the remote-access server, and attacks are already happening - patch it now.",
+      "product": "Systancia CyberElements Gate / CyberElements Cleanroom",
+      "versions": "Gate through 8.9.1 · Cleanroom through 4.6.1"
     },
     {
-      "id": "CVE-2026-160317",
-      "summary": "Tektronix Series DPO firmware up to 2.24.4, 2.26.13 and 2.28.19 has a remotely exploitable OS command injection flaw in the SetSFPAdapterInfo daemon. Published 27 December 2026; upgrading to 2.30.14 addresses it.",
-      "cvss": 10.0,
-      "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160317",
-      "plain": "Tektronix Series DPO lets an outsider run commands on the instrument over the network - upgrade the firmware.",
-      "product": "Tektronix Series DPO",
-      "versions": "up to 2.24.4 · 2.26.13 · 2.28.19"
-    },
-    {
-      "id": "CVE-2026-160657",
-      "summary": "Papercut SMTP 8.0.0 before 8.1.1, a developer test mail server, has a missing-authentication flaw in its rules API that lets an unauthenticated attacker store an Invoke Process rule and run an arbitrary program as the service user. Published 28 December 2026; upgrade to 8.1.1 or later and keep the interface local. Not PaperCut NG/MF print software.",
+      "id": "CVE-2026-152654",
+      "summary": "SonicWall SMA 1000 Series appliances on firmware 12.4.x have a management console REST API authentication bypass that lets a remote unauthenticated attacker read and change appliance configuration, and take over the operating system where SSH is reachable. CISA added it to KEV on 28 December 2026 with a 31 December deadline; upgrade to firmware 12.4.3-04052 or later.",
       "cvss": 9.8,
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160657",
-      "plain": "Papercut SMTP lets an outsider run programs on the test mail server without logging in - upgrade it.",
-      "product": "Papercut SMTP",
-      "versions": "8.0.0 to before 8.1.1"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+      "plain": "SonicWall SMA 1000 lets an outsider change its security settings without logging in, and it is being attacked - upgrade the firmware.",
+      "product": "SonicWall SMA 1000 Series",
+      "versions": "firmware 12.4.x"
     },
     {
-      "id": "CVE-2026-138599",
-      "summary": "Pexip Infinity before 41.2, plus 42.0, has an improper input validation flaw that lets a remote attacker execute code as an unprivileged user on a Conferencing Node. Published 28 December 2026; Pexip's bulletin says upgrade to 42.1 or 41.2.",
+      "id": "CVE-2026-161211",
+      "summary": "Nu Html Checker web-service deployments before 26.12.22 accepted untrusted schema locations through request parameters and compiled them, letting an unauthenticated remote attacker execute commands as the checker service account or disclose local files. Published 28 December 2026; upgrade to 26.12.22.",
       "cvss": 9.8,
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138599",
-      "plain": "Pexip Infinity lets an outsider run code on the conferencing server without logging in - upgrade it.",
-      "product": "Pexip Infinity",
-      "versions": "before 41.2 · 42.0"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+      "plain": "Nu Html Checker lets an outsider run commands on the checking server without logging in - upgrade it now.",
+      "product": "Nu Html Checker",
+      "versions": "before 26.12.22"
     },
     {
-      "id": "CVE-2026-160675",
-      "summary": "Magic before 24.5.19 has an unverified password-change flaw that lets attackers reset passwords without the old password or role checks, including taking over the root account through self-registration. Published 28 December 2026; upgrade to 24.5.19.",
+      "id": "CVE-2026-161269",
+      "summary": "ArangoDB from 3.12.8 until 3.12.11 trusts a token's algorithm header in ES256 JWT folder mode, so a remote unauthenticated attacker who knows the public key can forge a token accepted as a superuser or existing user. Published 28 December 2026; fixed in 3.12.11.",
       "cvss": 9.8,
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160675",
-      "plain": "Magic lets an outsider reset passwords and take over the top account - upgrade to the fixed release.",
-      "product": "magic",
-      "versions": "before 24.5.19"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161269",
+      "plain": "ArangoDB lets an outsider pretend to be an administrator and reach the whole database - upgrade it now.",
+      "product": "ArangoDB",
+      "versions": "3.12.8 to before 3.12.11"
+    },
+    {
+      "id": "CVE-2026-160777",
+      "summary": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, has an authentication bypass in its tickets endpoint that treats anonymous requests as trusted imports, letting attackers run arbitrary SQL as the database login, create an administrator API application and reset administrator passwords. Published 28 December 2026; upgrade to 2.250.115 or beta 2.264.9.",
+      "cvss": 9.8,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+      "plain": "HaloPSA lets an outsider become an administrator of the helpdesk system without logging in - upgrade it now.",
+      "product": "HaloPSA",
+      "versions": "before 2.250.115 · beta before 2.264.9"
     }
   ]
 }
