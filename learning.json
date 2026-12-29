@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-28",
-  "count": 88,
+  "updated": "2026-12-29",
+  "count": 89,
   "items": [
+    {
+      "date": "2026-12-29",
+      "topic": "Bug bounty techniques",
+      "title": "Deposit-credit idempotency and finality bugs in fintech (Coinbase Christmas Day pattern)",
+      "what": "the ledger credits a deposit before the chain/payment rail is final, or credits the same transaction twice on webhook/retry/replay, so an attacker withdraws against money that returns or never settled - distinct from 31 Oct single-packet races, this is a state invariant failure (one credit per txid, credit only after finality, withdrawal locked until settlement, amount/asset/recipient bound to the credit); assessment checklist: replay deposit webhooks and txids, race duplicate callbacks, test reorg/return-to-sender after credit, mismatch amount/chain/token, and check negative/zero and partial-fill handling in a sandbox; fix is idempotency keys, a deposit state machine (seen -> confirmed -> credited -> withdrawable), and reconciliation that halts withdrawals when ledger and rail disagree"
+    },
     {
       "date": "2026-12-28",
       "topic": "AI/ML security",

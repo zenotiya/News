@@ -1,34 +1,34 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "sections": [
     {
       "items": [
         {
-          "action": "Block all inbound internet access to PaperCut NG/MF application servers now, including through reverse proxies, check for unknown admin accounts, and patch the same night the fix lands.",
-          "details": "The 24 December advance notice says targeted exploitation of internet-reachable servers is already happening, including servers on 26.0.7 and 25.0.14. Version 24 and earlier will not get a backport. No CVE IDs have been published yet.",
-          "image": "https://apoform.com/images/vendors/papercut-com-f7b31db15cdf.webp",
+          "action": "Inventory SMA1000, Movable Type and RTE Web exposure today; patch and hunt logs for pre-patch exploitation.",
+          "details": "Federal civilian agencies must remediate by Dec 31, 2026. Fixes: SMA 1000 firmware 12.4.3-04052 or later, Movable Type 9.3.3 / 9.0.13 / 8.8.9, Rocket RTE Web 10.3.1.5. CISA flags the SonicWall and Movable Type entries for forensic triage.",
+          "image": "https://www.stacklink.uk/cdn/shop/files/tz670.jpg?v=1687248707&width=533",
           "severity": "Critical",
-          "summary": "PaperCut says AI-generated multi-step attack chains are being used against internet-facing NG/MF print servers, with no fix released yet. Fixed versions 26.0.8 and 25.0.15 ship at 23:00 UTC today, 28 December (04:30 IST on 29 December).",
-          "title": "PaperCut NG/MF under targeted attack; patch lands tonight, keep exposed servers offline",
-          "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-papercut-second-ai-exploit-wave-20261226-c/"
+          "summary": "On Dec 28 CISA added three actively exploited flaws to its Known Exploited Vulnerabilities catalog: SonicWall SMA1000 auth bypass CVE-2026-152654 (CVSS 9.8), Movable Type code injection CVE-2026-139968 (9.8) and Rocket Terminal Emulator missing authentication CVE-2026-155261.",
+          "title": "CISA adds SonicWall, Movable Type and Rocket flaws to KEV, due Dec 31",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
         },
         {
-          "action": "Upgrade sshpiper to 1.6.4 or later and add authentication to every kubernetes/yaml route; audit upstream hosts and pods for unexpected logins.",
-          "details": "The CVE record was published 28 December with CVSS 10.0. Attackers can reach upstream hosts or Kubernetes pods using the proxy's stored keys, secrets or pods/exec access. The fix shipped in 1.6.4, though its release notes did not flag the security fix.",
-          "image": "https://www.netbits.id/media/uploads/2026/01/Cara-Menonaktifkan-Root-Login-SSH.png",
+          "action": "Apply the full customer-portal patch set without delay, restrict mediation server access, and review the appliance for changes.",
+          "details": "Chained with CVE-2026-145723, the flaw gives unauthenticated remote code execution as root. Patches are distributed through the Systancia customer portal with no public fixed version number; older releases are unsupported.",
+          "image": "https://rublon.com/wp-content/uploads/2023/03/how-rdg-works-1024x571.png?w=186",
           "severity": "Critical",
-          "summary": "sshpiper before 1.6.4 has an authentication bypass in its kubernetes and yaml plugins: when htpasswd or authorized_keys is not configured, the password check returns true, so an unauthenticated attacker who knows a matching username can log in with any password.",
-          "title": "sshpiper CVE-2026-160651 (CVSS 10.0): any password accepted in some configs",
-          "url": "https://kyberkit.com/en/articles/sshpiper-cve-2026-160651-any-password-accepted"
+          "summary": "Systancia disclosed on Dec 28 a pre-authentication RCE chain in CyberElements Gate (8.9.1 and earlier) and Cleanroom (4.6.1 and earlier); CVE-2026-145722 is rated CVSS 10.0 in the CVE record and Orange Cyberdefense reports in-the-wild exploitation.",
+          "title": "Systancia CyberElements Gate RCE CVE-2026-145722 exploited in the wild",
+          "url": "https://blog.ostorlab.co/systancia-cyberelements-gate-rce-cve-2026-145722.html"
         },
         {
-          "action": "Upgrade to 5.19.13 or 6.4.1; until then confirm no WebSocket connector is reachable from untrusted networks.",
-          "details": "Affected: 5.14.0 before 5.19.13 and 6.0.0 before 6.4.1, only where a WS/WSS connector is enabled and reachable. Apache announced the flaw on 26 December and the CVE record was published 27 December; no exploitation had been reported as of 27 December.",
-          "image": "https://techvccloud.mediacdn.vn/zoom/600_315/280518386289090560/2024/9/17/activemq-1726558521503697732020-0-30-315-591-crop-17265585272271792844956.png",
-          "severity": "Critical",
-          "summary": "Apache ActiveMQ Classic does not sufficiently restrict transport-factory selection during WebSocket subprotocol negotiation, letting a remote unauthenticated attacker load attacker-controlled broker configuration and run code before broker authentication.",
-          "title": "Apache ActiveMQ CVE-2026-149118: pre-auth RCE via WebSocket connector",
-          "url": "https://forethreat.com/news/apache-activemq-cve-2026-149118-websocket-unauthenticated-rce/"
+          "action": "Push Apple updates past the Dec 21 baseline - devices on 27.3 still need the newer 27.3.1 release.",
+          "details": "The high-severity advisory covers iOS/iPadOS older than 27.3.1 (plus older branches), macOS, tvOS, visionOS, watchOS, Safari and HomePod software. Flaws stem from SQLite handling, state management and certificate validation; exploitation uses specially crafted webpages.",
+          "image": "https://sortatechy.com/wp-content/uploads/2022/10/The-iPhone-will-download-the-update.jpg",
+          "severity": "High",
+          "summary": "CERT-In warned on Dec 28 that an Apple vulnerability, CVE-2026-145459, is being actively exploited, urging iPhone, iPad, Mac and other Apple device users to install the latest updates.",
+          "title": "CERT-In: Apple flaw CVE-2026-145459 actively exploited, second warning in a week",
+          "url": "https://www.thehindu.com/sci-tech/technology/cert-in-warns-of-apple-vulnerability-for-second-time-in-a-week/article71865753.ece"
         }
       ],
       "title": "Act on Today"
@@ -36,31 +36,31 @@
     {
       "items": [
         {
-          "action": "Treat calls or messages quoting partial card or account details as untrusted; affected customers should watch bank statements and direct debits from 22 December.",
-          "details": "Vodafone found the unauthorised access on 22 December and took affected systems offline. Affected customers were emailed on 27 December; PINs, online banking logins and passwords were not exposed, and communication services were not affected.",
-          "image": "https://piunikaweb.com/wp-content/uploads/2024/02/Vodafone-AUS-1024x538.png",
+          "action": "Treat as an unconfirmed claim; watch for samples or a Deloitte statement rather than assuming a new breach.",
+          "details": "Trackers flag the claim as unverified. Nothing public links it to the separate Deloitte US payroll breach the firm confirmed in December (389,450 people in a Texas filing, intrusion Sep 21). Wasp also listed Krka Pharma India the same day.",
+          "image": "https://www.bleepstatic.com/images/news/u/1220909/2023/Ransomware/lockbit(2).jpg",
           "severity": "High",
-          "summary": "Vodafone confirmed on 27 December that an intruder accessed limited customer information, including bank account numbers, sort codes and partial payment card details for some of fewer than 25,000 UK customers.",
-          "title": "Vodafone UK breach exposes bank details of fewer than 25,000 customers",
-          "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+          "summary": "The Wasp ransomware group added Deloitte to its leak site on Dec 28 with a Jan 11, 2027 publication deadline, but the listing shows no samples, data size or description, and Deloitte had not commented.",
+          "title": "Wasp ransomware lists Deloitte, no evidence shown (unverified claim)",
+          "url": "https://breachnews.com/ransomware/wasp-ransomware-17-victims-lausanne-fronius/"
         },
         {
-          "action": "Institutions on Blackboard should apply the vendor's SSO configuration changes before restoration and review tenant access logs once service returns.",
-          "details": "The platform was offline for about 35 hours before restoration started, with services expected back over 24 to 36 hours for most customers. Blackboard has not said what data, if any, was accessed, and some customers must make configuration changes before their environments return.",
-          "image": "https://www.altamira.ai/wp-content/uploads/2024/09/Blackboard-EdTech-HQ.275f99f42303f4b8b5a46fe6a7bd27dc868d8f33-768x574.png",
+          "action": "Flag semiconductor supply-chain claims as unverified until a victim confirms or samples appear.",
+          "details": "None of the eight descriptions says how much data was allegedly taken or what type, and no download links were recorded. None of the companies had issued a statement at publication; the pattern raises credibility questions.",
+          "image": "https://media.nownews.com/nn_media/thumbnail/2025/04/1744681592368-4271e7a3f74346fd853994e99f590935-800x450.webp",
           "severity": "High",
-          "summary": "Blackboard took its learning platform offline on 26 December and on 27 December confirmed unauthorized access to a limited number of customer LMS environments through a single sign-on configuration issue. Restoration began on the evening of 27 December US time.",
-          "title": "Blackboard LMS taken offline worldwide after SSO unauthorized access",
-          "url": "https://forethreat.com/news/blackboard-lms-security-incident-offline-dec-2026/"
+          "summary": "On Dec 28 The Gentlemen ransomware gang listed AMD, TSMC, IBM, Amkor, ASE, SPIL, ams OSRAM and Vishay on its leak site within about 25 minutes, with corporate profiles but no stated evidence of stolen data.",
+          "title": "The Gentlemen lists AMD, TSMC, IBM and 5 more chip firms, no evidence stated",
+          "url": "https://breachnews.com/ransomware/amd-tsmc-ibm-the-gentlemen-ransomware-claims/"
         },
         {
-          "action": "Healthcare defenders should treat AI-agent attack frameworks as a live intrusion route: tighten exposed services, credential hygiene and downtime procedures.",
-          "details": "Select IT systems were taken offline on the evening of 20 December. Emergency rooms remain open, but core clinical systems including Epic records were still offline pending an external clean-bill-of-health attestation; whether patient data was taken has not been confirmed.",
-          "image": "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,f_jpg,h_640,q_65,w_640/v1/clients/orlandofl/temp_ee50aa17-6235-4537-9ee2-b7edf080a0f1.jpg",
+          "action": "Correspondent and sovereign-finance teams should expect phishing and BEC attempts using any leaked BOAD material.",
+          "details": "LockBit 5.0 had listed boad.org on Dec 24 claiming 257 GB across 215,421 files, with a Jan 8, 2027 deadline; BOAD has not confirmed those figures. From Jan 1, WAEMU financial institutions must report major cyber incidents within 10 hours.",
+          "image": "https://www.financialafrik.com/wp-content/uploads/2026/12/boad-siege-lome-cybersecurite-decembre-2026.jpg",
           "severity": "High",
-          "summary": "Orlando Health confirmed the outage that forced its hospitals onto paper records was caused by ARTEX, an AI-enabled hacking tool, and said on 26 December it believes the incident is contained.",
-          "title": "Orlando Health says ARTEX AI attack is contained; hospitals still on paper",
-          "url": "https://securityaffairs.com/206556/ai/orlando-health-confirms-artex-ai-cyberattack-behind-hospital-it-outage.html"
+          "summary": "The West African Development Bank (BOAD) confirmed in a statement published Dec 27 a ransomware attack with unauthorised data disclosure, without naming attackers or data volume.",
+          "title": "BOAD confirms ransomware attack and data disclosure; LockBit 5.0 claims 257 GB",
+          "url": "https://www.ecofinagency.com/news/2812-62123-west-african-development-bank-confirms-data-leak-after-ransomware-attack"
         }
       ],
       "title": "Breaches & Ransomware"
@@ -68,36 +68,36 @@
     {
       "items": [
         {
-          "action": "Axis customers should stay alert for phishing that references the incident and verify any bank communication through official channels only.",
-          "details": "The bank said all banking services, including digital banking and payments, continue uninterrupted while a detailed assessment is under way. It has not said what kind of incident occurred, which systems were involved, or whether customer data was accessed. It is the latest in a run of December disclosures by Indian lenders.",
-          "image": "https://www.razpl.in/wp-content/uploads/2025/07/33.jpg",
+          "action": "For bank clients, prioritise incident disclosure readiness and CERT-In/RBI reporting timelines during the holiday window.",
+          "details": "At least nine Indian lenders have reported incidents since Dec 14, including Axis Bank and Saraswat Bank on Dec 27. The government met regulators and cyber agencies on Dec 28; no indication the incidents are one coordinated attack.",
+          "image": "https://www.equitypandit.com/wp-content/uploads/2018/07/bandhan-bank-logo-480x320.jpg",
           "severity": "High",
-          "summary": "Axis Bank told the stock exchanges on Sunday, 27 December that it had detected a cybersecurity incident and started precautionary and remedial measures, with a preliminary assessment showing no impact on operations or business continuity.",
-          "title": "Axis Bank detects cybersecurity incident; says operations unaffected",
-          "url": "https://www.channelnewsasia.com/business/axis-bank-says-it-detected-cybersecurity-incident-no-impact-operations-6738541"
+          "summary": "Bandhan Bank detected a cybersecurity incident on Dec 28 and said preliminary assessment found no impact on operations, with digital banking and payments running normally; CreditAccess Grameen disclosed a same-day incident with no financial impact.",
+          "title": "Bandhan Bank and CreditAccess Grameen disclose Dec 28 cyber incidents",
+          "url": "https://www.cnbctv18.com/market/stocks/bandhan-bank-share-price-detects-cybersecurity-incident-says-banking-services-unaffected-20061766.htm"
         },
         {
-          "action": "Saraswat customers should use only official helplines while digital channels are down and report any unauthorised transaction to the 1930 cybercrime helpline.",
-          "details": "The Mumbai-headquartered bank said services will be restored shortly after the necessary steps to safeguard all channels. It has not disclosed the nature of the incident or a restoration timeline.",
-          "image": "https://www.nicmar.ac.in/uploads/Saraswat-Bank.png",
+          "action": "Users should watch for phishing using matrimonial profile data and rotate reused passwords.",
+          "details": "Both platforms remain operational and do not store payment or banking information, the company said; no material financial or operational impact was reported. CERT-In notification is under way and the scope of records accessed is not yet stated.",
+          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/37/48/7f/37487ff3-4eea-b0a9-48d8-0beb803c61d0/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/400x400.png",
           "severity": "High",
-          "summary": "Saraswat Co-operative Bank temporarily suspended retail and corporate mobile banking, internet banking and its website on 27 December as a precaution after a cyber incident, saying no customer account was impacted.",
-          "title": "Saraswat Bank suspends mobile and internet banking after cyber incident",
-          "url": "https://www.cnbctv18.com/business/saraswat-bank-suspends-mobile-and-internet-banking-after-cyber-incident-20061136.htm"
+          "summary": "Info Edge disclosed in a Dec 28 exchange filing cybersecurity incidents involving unauthorised access to certain systems and information at matrimonial platform Jeevansathi and subsidiary Zwayam Digital.",
+          "title": "Info Edge reports unauthorised access at Jeevansathi and Zwayam",
+          "url": "https://www.cnbctv18.com/market/info-edge-india-share-price-cybersecurity-incident-jeevansathi-zwayam-platforms-naukri-reaction-issues-20061781.htm"
         },
         {
-          "action": "Treat the claim as unverified, but Ventura clients should watch for targeted phishing using KYC or trading details and enable strong authentication on trading accounts.",
-          "details": "The claim, first seen on the group's leak site on 27 December, has not been independently verified and the organisation has not confirmed it. The group alleges the stolen data includes KYC documents, signed contract notes, PAN cards, Aadhaar IDs and trading history.",
-          "image": "https://public-docs.fyers.in/Blog/is-india-a-good-investment-destination-for-nris.jpg",
-          "severity": "High",
-          "summary": "On 27 December the ransomware group Ammit claimed to have compromised Ventura Securities Limited, alleging it exfiltrated 19.5 GB of data and wiped all backups, with a publication deadline of 2 January 2027.",
-          "title": "Ammit ransomware group claims breach of Ventura Securities (unverified)",
-          "url": "https://qpulse.quasarcybertech.com/news/11899/ammit-ransomware-group-claims-breach-of-ventura-securities-limited"
+          "action": "Pharma clients should verify exposure claims against their own telemetry before treating leak-site listings as breaches.",
+          "details": "The listing shows no photos or description of allegedly stolen data, and the company has not confirmed the claim. Wasp is a new operation listing victims since Dec 24.",
+          "image": "https://www.krka.biz/_assets/MS29SI1.jpg",
+          "severity": "Medium",
+          "summary": "On Dec 28 the Wasp ransomware group claimed an attack on Krka Pharma India (krkapharmaindia.com) and threatened to leak data unless negotiations begin before Jan 11, 2027.",
+          "title": "Wasp ransomware claims Krka Pharma India, Jan 11 deadline (unverified)",
+          "url": "https://malware.news/t/wasp-ransomware-strikes-krka-pharma-india/128778"
         }
       ],
       "title": "India"
     }
   ],
-  "subtitle": "Monday, December 28 - Here's what's worth your attention today.",
+  "subtitle": "Tuesday, December 29 - Here's what's worth your attention today.",
   "title": "Morning Cybersecurity Digest"
 }

@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-29",
+  "sections": [
+    {
+      "items": [
+        {
+          "action": "Inventory SMA1000, Movable Type and RTE Web exposure today; patch and hunt logs for pre-patch exploitation.",
+          "details": "Federal civilian agencies must remediate by Dec 31, 2026. Fixes: SMA 1000 firmware 12.4.3-04052 or later, Movable Type 9.3.3 / 9.0.13 / 8.8.9, Rocket RTE Web 10.3.1.5. CISA flags the SonicWall and Movable Type entries for forensic triage.",
+          "image": "https://www.stacklink.uk/cdn/shop/files/tz670.jpg?v=1687248707&width=533",
+          "severity": "Critical",
+          "summary": "On Dec 28 CISA added three actively exploited flaws to its Known Exploited Vulnerabilities catalog: SonicWall SMA1000 auth bypass CVE-2026-152654 (CVSS 9.8), Movable Type code injection CVE-2026-139968 (9.8) and Rocket Terminal Emulator missing authentication CVE-2026-155261.",
+          "title": "CISA adds SonicWall, Movable Type and Rocket flaws to KEV, due Dec 31",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "action": "Apply the full customer-portal patch set without delay, restrict mediation server access, and review the appliance for changes.",
+          "details": "Chained with CVE-2026-145723, the flaw gives unauthenticated remote code execution as root. Patches are distributed through the Systancia customer portal with no public fixed version number; older releases are unsupported.",
+          "image": "https://rublon.com/wp-content/uploads/2023/03/how-rdg-works-1024x571.png?w=186",
+          "severity": "Critical",
+          "summary": "Systancia disclosed on Dec 28 a pre-authentication RCE chain in CyberElements Gate (8.9.1 and earlier) and Cleanroom (4.6.1 and earlier); CVE-2026-145722 is rated CVSS 10.0 in the CVE record and Orange Cyberdefense reports in-the-wild exploitation.",
+          "title": "Systancia CyberElements Gate RCE CVE-2026-145722 exploited in the wild",
+          "url": "https://blog.ostorlab.co/systancia-cyberelements-gate-rce-cve-2026-145722.html"
+        },
+        {
+          "action": "Push Apple updates past the Dec 21 baseline - devices on 27.3 still need the newer 27.3.1 release.",
+          "details": "The high-severity advisory covers iOS/iPadOS older than 27.3.1 (plus older branches), macOS, tvOS, visionOS, watchOS, Safari and HomePod software. Flaws stem from SQLite handling, state management and certificate validation; exploitation uses specially crafted webpages.",
+          "image": "https://sortatechy.com/wp-content/uploads/2022/10/The-iPhone-will-download-the-update.jpg",
+          "severity": "High",
+          "summary": "CERT-In warned on Dec 28 that an Apple vulnerability, CVE-2026-145459, is being actively exploited, urging iPhone, iPad, Mac and other Apple device users to install the latest updates.",
+          "title": "CERT-In: Apple flaw CVE-2026-145459 actively exploited, second warning in a week",
+          "url": "https://www.thehindu.com/sci-tech/technology/cert-in-warns-of-apple-vulnerability-for-second-time-in-a-week/article71865753.ece"
+        }
+      ],
+      "title": "Act on Today"
+    },
+    {
+      "items": [
+        {
+          "action": "Treat as an unconfirmed claim; watch for samples or a Deloitte statement rather than assuming a new breach.",
+          "details": "Trackers flag the claim as unverified. Nothing public links it to the separate Deloitte US payroll breach the firm confirmed in December (389,450 people in a Texas filing, intrusion Sep 21). Wasp also listed Krka Pharma India the same day.",
+          "image": "https://www.bleepstatic.com/images/news/u/1220909/2023/Ransomware/lockbit(2).jpg",
+          "severity": "High",
+          "summary": "The Wasp ransomware group added Deloitte to its leak site on Dec 28 with a Jan 11, 2027 publication deadline, but the listing shows no samples, data size or description, and Deloitte had not commented.",
+          "title": "Wasp ransomware lists Deloitte, no evidence shown (unverified claim)",
+          "url": "https://breachnews.com/ransomware/wasp-ransomware-17-victims-lausanne-fronius/"
+        },
+        {
+          "action": "Flag semiconductor supply-chain claims as unverified until a victim confirms or samples appear.",
+          "details": "None of the eight descriptions says how much data was allegedly taken or what type, and no download links were recorded. None of the companies had issued a statement at publication; the pattern raises credibility questions.",
+          "image": "https://media.nownews.com/nn_media/thumbnail/2025/04/1744681592368-4271e7a3f74346fd853994e99f590935-800x450.webp",
+          "severity": "High",
+          "summary": "On Dec 28 The Gentlemen ransomware gang listed AMD, TSMC, IBM, Amkor, ASE, SPIL, ams OSRAM and Vishay on its leak site within about 25 minutes, with corporate profiles but no stated evidence of stolen data.",
+          "title": "The Gentlemen lists AMD, TSMC, IBM and 5 more chip firms, no evidence stated",
+          "url": "https://breachnews.com/ransomware/amd-tsmc-ibm-the-gentlemen-ransomware-claims/"
+        },
+        {
+          "action": "Correspondent and sovereign-finance teams should expect phishing and BEC attempts using any leaked BOAD material.",
+          "details": "LockBit 5.0 had listed boad.org on Dec 24 claiming 257 GB across 215,421 files, with a Jan 8, 2027 deadline; BOAD has not confirmed those figures. From Jan 1, WAEMU financial institutions must report major cyber incidents within 10 hours.",
+          "image": "https://www.financialafrik.com/wp-content/uploads/2026/12/boad-siege-lome-cybersecurite-decembre-2026.jpg",
+          "severity": "High",
+          "summary": "The West African Development Bank (BOAD) confirmed in a statement published Dec 27 a ransomware attack with unauthorised data disclosure, without naming attackers or data volume.",
+          "title": "BOAD confirms ransomware attack and data disclosure; LockBit 5.0 claims 257 GB",
+          "url": "https://www.ecofinagency.com/news/2812-62123-west-african-development-bank-confirms-data-leak-after-ransomware-attack"
+        }
+      ],
+      "title": "Breaches & Ransomware"
+    },
+    {
+      "items": [
+        {
+          "action": "For bank clients, prioritise incident disclosure readiness and CERT-In/RBI reporting timelines during the holiday window.",
+          "details": "At least nine Indian lenders have reported incidents since Dec 14, including Axis Bank and Saraswat Bank on Dec 27. The government met regulators and cyber agencies on Dec 28; no indication the incidents are one coordinated attack.",
+          "image": "https://www.equitypandit.com/wp-content/uploads/2018/07/bandhan-bank-logo-480x320.jpg",
+          "severity": "High",
+          "summary": "Bandhan Bank detected a cybersecurity incident on Dec 28 and said preliminary assessment found no impact on operations, with digital banking and payments running normally; CreditAccess Grameen disclosed a same-day incident with no financial impact.",
+          "title": "Bandhan Bank and CreditAccess Grameen disclose Dec 28 cyber incidents",
+          "url": "https://www.cnbctv18.com/market/stocks/bandhan-bank-share-price-detects-cybersecurity-incident-says-banking-services-unaffected-20061766.htm"
+        },
+        {
+          "action": "Users should watch for phishing using matrimonial profile data and rotate reused passwords.",
+          "details": "Both platforms remain operational and do not store payment or banking information, the company said; no material financial or operational impact was reported. CERT-In notification is under way and the scope of records accessed is not yet stated.",
+          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/37/48/7f/37487ff3-4eea-b0a9-48d8-0beb803c61d0/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/400x400.png",
+          "severity": "High",
+          "summary": "Info Edge disclosed in a Dec 28 exchange filing cybersecurity incidents involving unauthorised access to certain systems and information at matrimonial platform Jeevansathi and subsidiary Zwayam Digital.",
+          "title": "Info Edge reports unauthorised access at Jeevansathi and Zwayam",
+          "url": "https://www.cnbctv18.com/market/info-edge-india-share-price-cybersecurity-incident-jeevansathi-zwayam-platforms-naukri-reaction-issues-20061781.htm"
+        },
+        {
+          "action": "Pharma clients should verify exposure claims against their own telemetry before treating leak-site listings as breaches.",
+          "details": "The listing shows no photos or description of allegedly stolen data, and the company has not confirmed the claim. Wasp is a new operation listing victims since Dec 24.",
+          "image": "https://www.krka.biz/_assets/MS29SI1.jpg",
+          "severity": "Medium",
+          "summary": "On Dec 28 the Wasp ransomware group claimed an attack on Krka Pharma India (krkapharmaindia.com) and threatened to leak data unless negotiations begin before Jan 11, 2027.",
+          "title": "Wasp ransomware claims Krka Pharma India, Jan 11 deadline (unverified)",
+          "url": "https://malware.news/t/wasp-ransomware-strikes-krka-pharma-india/128778"
+        }
+      ],
+      "title": "India"
+    }
+  ],
+  "subtitle": "Tuesday, December 29 - Here's what's worth your attention today.",
+  "title": "Morning Cybersecurity Digest"
+}
