@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-30",
+  "sections": [
+    {
+      "items": [
+        {
+          "action": "Inventory Nu Html Checker, CAREL boss, GLPI and the GenericObject plugin today; patch and hunt for pre-patch compromise.",
+          "details": "The additions are CVE-2026-161211 (Nu Html Checker, CVSS 9.8), CVE-2026-149358 (CAREL boss supervisors, predictable service credentials, CVSS 9.3), CVE-2026-52728 (GLPI GenericObject plugin) and CVE-2020-15175 (GLPI). Each is marked for forensic triage.",
+          "image": "https://pbs.twimg.com/media/GwUCHh1WgAAresZ.jpg?name=small&format=webp",
+          "severity": "Critical",
+          "summary": "On Dec 29 CISA added four vulnerabilities to its Known Exploited Vulnerabilities catalog based on evidence of active exploitation, with a federal remediation deadline of Jan 1, 2027.",
+          "title": "CISA adds four actively exploited flaws to KEV, due Jan 1",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "action": "Check ServiceNow, Apple device and Tomcat versions against the advisories and apply vendor patches now.",
+          "details": "CIVN-2026-0633 covers ServiceNow, including CVE-2026-138442 reported as actively exploited. CIVN-2026-0632 covers Apple products including CVE-2026-145459 in MobileBackup. CIVN-2026-0631 covers Tomcat 11.0.x, 10.1.x, 9.0.x and older branches, with patched releases including 11.0.30, 10.1.63 and 9.0.125.",
+          "image": "https://www.cyberkendra.com/wp-content/uploads/2026/10/CERT-IN.webp",
+          "severity": "Critical",
+          "summary": "CERT-In issued three advisories on Dec 29 covering the ServiceNow AI Platform, Apple products and Apache Tomcat, warning some flaws are being actively exploited.",
+          "title": "CERT-In flags critical flaws in ServiceNow, Apple and Apache Tomcat",
+          "url": "https://www.etnownews.com/technology/cybersecurity-advisory-cert-in-flags-critical-security-flaws-in-servicenow-apple-devices-and-apache-tomcat-article-156737299/amp"
+        },
+        {
+          "action": "Upgrade every PaperCut NG/MF server to 26.0.8 or 25.0.15, keep it off the internet until confirmed, and check for compromise.",
+          "details": "The top flaws are CVE-2026-160619 (unsafe deserialization) and CVE-2026-160620 (administrator rights via lookalike username). Version 24 and earlier get no fix and must move to 26.0.8.",
+          "image": "https://copiatel.fr/wp-content/uploads/2026/08/papercut-mf-dashboard.webp",
+          "severity": "Critical",
+          "summary": "PaperCut released NG/MF 26.0.8 and 25.0.15 on Dec 28 fixing seven vulnerabilities, two rated CVSS 9.2, after attackers chained flaws to run code on internet-facing servers.",
+          "title": "PaperCut NG/MF fixes seven flaws chained in targeted attacks",
+          "url": "https://cydentify.com/resources/blog/papercut-ng-mf-attacks-december-2026/"
+        }
+      ],
+      "title": "Act on Today"
+    },
+    {
+      "items": [
+        {
+          "action": "CEM cloud customers: rotate API keys and tokens, renew certificates, reset AD and Entra ID credentials provisioned through CEM, change Wi-Fi and VPN policy passwords, and review enrolled devices since Dec 24.",
+          "details": "Exposed data can include credentials, tokens, certificates and keys configured in the service, plus user names, emails, mobile numbers and device details. Citrix rebuilt the service and rotated its own secrets; customer-configured secrets remain the customer's job to replace.",
+          "image": "https://www.citrix.com/blogs/2020-03/media_184ad70503f434a7a4f08efebd4103e9377b2fa4a.png?width=750&format=png&optimize=medium",
+          "severity": "Critical",
+          "summary": "Citrix said an attacker accessed its Endpoint Management cloud production environment on Dec 24 and copied customer data, exploiting CVE-2026-90436 in Apache Axis 1.4.",
+          "title": "Citrix Endpoint Management cloud breached; rotate every stored credential",
+          "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+        },
+        {
+          "action": "Treat as unconfirmed; counterparties should watch for wire-redirection and phishing attempts referencing KKR deal material.",
+          "details": "The claim was tracked by Ransomware.live. KKR had not issued a public statement confirming an incident at publication, so this remains an unconfirmed threat-actor claim.",
+          "image": "https://aijourn.com/wp-content/uploads/2024/03/kkr-logo-780x470.jpg",
+          "severity": "High",
+          "summary": "On Dec 29 the Paradox ransomware and data-extortion group listed global investment firm KKR on its leak site, claiming 144.54 GB of exfiltrated data.",
+          "title": "Paradox extortion group lists KKR, claims 144.54 GB stolen (unconfirmed)",
+          "url": "https://neononsecurity.com/article/paradox-ransomware-lists-kkr-144gb-data-claim"
+        },
+        {
+          "action": "Treat as an unverified leak-site claim until the bureau confirms; watch for follow-on phishing using supplier and customer invoice data.",
+          "details": "The group claims 8 Exchange OST files with more than 17,000 messages from Dec 2025 to Dec 2026, plus 2 live SQL databases and 5 Sage system databases. The organisation has not confirmed the claim.",
+          "image": "https://cms.miamifilmfestival.com/wp-content/uploads/2025/03/GMCVB.png",
+          "severity": "High",
+          "summary": "On Dec 29 Rhysida claimed responsibility for an attack on the Greater Miami Convention & Visitors Bureau, threatening to expose SQL databases and thousands of email records.",
+          "title": "Rhysida claims attack on Greater Miami Convention & Visitors Bureau",
+          "url": "https://malware.news/t/rhysida-targets-greater-miami-convention-visitors-bureau/128820"
+        }
+      ],
+      "title": "Breaches & Ransomware"
+    },
+    {
+      "items": [
+        {
+          "action": "Users of Jeevansathi and Zwayam should watch for targeted phishing; banking customers should monitor accounts and ignore unsolicited verification requests.",
+          "details": "Info Edge said the affected platforms do not store payment or banking details, both remain operational, and Naukri was not affected. It is still assessing the nature and extent of information involved and is notifying CERT-In.",
+          "image": "https://colorcodehub.com/_next/image?url=%2Fuploads%2Fbrands%2Fbandhan-bank-logo.png%3Fv%3D1754028982403&w=3840&q=75",
+          "severity": "High",
+          "summary": "Bandhan Bank and CreditAccess Grameen reported incidents detected Dec 28, while Info Edge disclosed unauthorised access affecting Jeevansathi and Zwayam Digital on Dec 29.",
+          "title": "Bandhan Bank, CreditAccess Grameen and Info Edge disclose cyber incidents",
+          "url": "https://www.moneycontrol.com/news/business/markets/creditaccess-grameen-bandhan-bank-info-edge-shares-under-pressure-after-flagging-cybersecurity-incidents-here-s-what-companies-said-14112896.html"
+        },
+        {
+          "action": "No student action reported; the university says no data was compromised, pending the detailed technical assessment.",
+          "details": "AWS alerted the university on Dec 26 and temporarily restricted some services. Preliminary checks found suspected unauthorised changes in some cloud storage configurations, with impact limited to stored digital files. A complaint was filed with the Vadodara cyber crime police.",
+          "image": "https://www.khabarchhe.com/media-webp/c600x315/2019-05/1531491615ms-university-vadodara-01.jpg",
+          "severity": "Medium",
+          "summary": "Maharaja Sayajirao University of Baroda said AWS flagged suspected unauthorised access attempts on Dec 24 and 25, and that its admission and examination databases remain intact.",
+          "title": "MS University Vadodara investigates suspected cloud intrusion; student databases safe",
+          "url": "https://globalpulse.co.in/article/cyberattack-scare-at-ms-university-student-admission-and-exam-databases-remain-safe-say-of"
+        },
+        {
+          "action": "SBI customers should treat unexpected calls or messages referencing account or loan details as phishing and verify only through official bank channels.",
+          "details": "SBI said affected customers were notified by SMS, email and WhatsApp, and that an independent forensic investigation was conducted. The reply did not specify what personal or financial information was exposed.",
+          "image": "https://learn.grafisite.com/wp-content/uploads/2026/04/Brand_9.webp",
+          "severity": "High",
+          "summary": "The Finance Ministry told the Lok Sabha that CERT-In detected SBI records exposed on the dark web in October 2026 and that 4,280 customers were affected, with no material impact on operations.",
+          "title": "Government tells Lok Sabha October SBI dark-web exposure affected 4,280 customers",
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/government-updates-lok-sabha-on-sbi-data-breach-shares-all-that-bank-shares-with-impacted-customers/articleshow/137132683.cms"
+        }
+      ],
+      "title": "India"
+    }
+  ],
+  "subtitle": "Wednesday, December 30 - Here's what's worth your attention today.",
+  "title": "Morning Cybersecurity Digest"
+}

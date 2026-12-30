@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-29",
-  "count": 89,
+  "updated": "2026-12-30",
+  "count": 90,
   "items": [
+    {
+      "date": "2026-12-30",
+      "topic": "Cryptography & post-quantum",
+      "title": "Privacy Pass and anonymous credentials (IETF RFC 9576-9580)",
+      "what": "blind-signed tokens (VOPRF-based) prove a client passed a check - human, attested device, rate limit - without revealing which client or linking redemptions; issuer and origin are separated so the token is unlinkable even if they collude on logs alone;",
+      "takeaway": "in bot-defence / rate-limit / age-gate reviews ask whether the proof needs identity at all - a Privacy Pass token gives abuse control without building a tracking database, and the failure mode to test is token double-spend / issuer-origin linkability via timing and batch size"
+    },
     {
       "date": "2026-12-29",
       "topic": "Bug bounty techniques",
