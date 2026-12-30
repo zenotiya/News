@@ -5,37 +5,37 @@
   "worst_cvss": 10.0,
   "priorities": [
     {
-      "id": "CVE-2026-145722",
+      "id": "CVE-2026-161581",
       "cvss": 10.0,
-      "summary": "Systancia CyberElements Gate through 8.9.1 and CyberElements Cleanroom through 4.6.1 have a local file inclusion flaw that lets a remote attacker execute arbitrary commands, and as root when chained with CVE-2026-145723. Published 28 December 2026 and exploited in the wild; apply the vendor patch from the customer portal.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145722",
-      "plain": "Systancia CyberElements lets an outsider take over the remote-access server, and attacks are already happening - patch it now.",
-      "product": "Systancia CyberElements Gate / CyberElements Cleanroom",
-      "versions": "Gate through 8.9.1 · Cleanroom through 4.6.1"
+      "summary": "Mercury B360G 1.0.5 Build 20241220 Rel.16619 has an improper authorization flaw in the Dms Web Management Daemon password-setting function, published 30 December 2026. No fixed version is listed; restrict management access and watch for a vendor fix.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161581",
+      "plain": "Mercury B360G lets an outsider change its management password without permission - keep it off untrusted networks until a fix appears.",
+      "product": "Mercury B360G",
+      "versions": "1.0.5 Build 20241220 Rel.16619"
     },
     {
-      "id": "CVE-2026-152654",
-      "cvss": 9.8,
-      "summary": "SonicWall SMA 1000 Series appliances on firmware 12.4.x have a management console REST API authentication bypass that lets a remote unauthenticated attacker read and change appliance configuration, and take over the operating system where SSH is reachable. CISA added it to KEV on 28 December 2026 with a 31 December deadline; upgrade to firmware 12.4.3-04052 or later.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
-      "plain": "SonicWall SMA 1000 lets an outsider change its security settings without logging in, and it is being attacked - upgrade the firmware.",
-      "product": "SonicWall SMA 1000 Series",
-      "versions": "firmware 12.4.x"
+      "id": "CVE-2026-161538",
+      "cvss": 10.0,
+      "summary": "Star Micronics TSP100 up to 20261202 has hard-coded credentials in its Telnet Service and Web Management Interface, published 29-30 December 2026 with a public exploit. No fixed version is listed; disable those interfaces or isolate the printers.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161538",
+      "plain": "Star Micronics TSP100 printers let an outsider log in with a built-in password - turn off remote management or isolate them now.",
+      "product": "Star Micronics TSP100",
+      "versions": "up to 20261202"
     },
     {
-      "id": "CVE-2026-161211",
+      "id": "CVE-2026-65691",
       "cvss": 9.8,
-      "summary": "Nu Html Checker web-service deployments before 26.12.22 accepted untrusted schema locations through request parameters and compiled them, letting an unauthenticated remote attacker execute commands as the checker service account or disclose local files. Published 28 December 2026; upgrade to 26.12.22.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
-      "plain": "Nu Html Checker lets an outsider run commands on the checking server without logging in - upgrade it now.",
-      "product": "Nu Html Checker",
-      "versions": "before 26.12.22"
+      "summary": "Microweber CMS before 2.0.21 allows unauthenticated attackers to invoke methods of arbitrary already-loaded PHP classes through its API route, published 29 December 2026. Upgrade to 2.0.21 or later.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-65691",
+      "plain": "Microweber CMS lets an outsider take control of the website without logging in - upgrade it now.",
+      "product": "Microweber CMS",
+      "versions": "before 2.0.21"
     }
   ],
   "model": {
-    "name": "Kimi K3.2 Flash",
-    "summary": "Moonshot AI opened Kimi K3.2 Flash to developers through its own API on 28 December 2026, its first Flash model, built for fast, high-volume coding, reasoning and agent work with native image and video input. Thinking mode is always on, with five reasoning-effort levels, and open weights have not been announced.",
-    "url": "https://timesof.ai/2026/12/moonshot-launches-kimi-k3-2-flash",
-    "plain": "A fast, cheaper AI assistant for everyday coding and document work that businesses can now plug into their own software."
+    "name": "MiniCPM-o 5.5",
+    "summary": "OpenBMB released the MiniCPM-o 5.5 weights and code under Apache 2.0 on 29 December 2026, six days after its hosted API launch. The 35B-A3B model continuously processes live video and audio while speaking, reasoning and calling tools, with BF16, GGUF, GPTQ and AWQ checkpoints available.",
+    "url": "https://gpujournal.ai/story/openbmb-minicpm-o-5-5-open-weights-dec-29",
+    "plain": "A downloadable AI assistant that can watch, listen and talk at the same time, so businesses can build voice and camera agents on their own systems."
   }
 }

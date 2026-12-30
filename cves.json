@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "items": [
     {
-      "id": "CVE-2026-145722",
-      "summary": "Systancia CyberElements Gate through 8.9.1 and CyberElements Cleanroom through 4.6.1 have a local file inclusion flaw that lets a remote attacker execute arbitrary commands, and as root when chained with CVE-2026-145723. Published 28 December 2026 and exploited in the wild; apply the vendor patch from the customer portal.",
       "cvss": 10.0,
+      "id": "CVE-2026-161581",
+      "plain": "Mercury B360G lets an outsider change its management password without permission - keep it off untrusted networks until a fix appears.",
+      "product": "Mercury B360G",
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145722",
-      "plain": "Systancia CyberElements lets an outsider take over the remote-access server, and attacks are already happening - patch it now.",
-      "product": "Systancia CyberElements Gate / CyberElements Cleanroom",
-      "versions": "Gate through 8.9.1 · Cleanroom through 4.6.1"
+      "summary": "Mercury B360G 1.0.5 Build 20241220 Rel.16619 has an improper authorization flaw in the Dms Web Management Daemon password-setting function, published 30 December 2026. No fixed version is listed; restrict management access and watch for a vendor fix.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161581",
+      "versions": "1.0.5 Build 20241220 Rel.16619"
     },
     {
-      "id": "CVE-2026-152654",
-      "summary": "SonicWall SMA 1000 Series appliances on firmware 12.4.x have a management console REST API authentication bypass that lets a remote unauthenticated attacker read and change appliance configuration, and take over the operating system where SSH is reachable. CISA added it to KEV on 28 December 2026 with a 31 December deadline; upgrade to firmware 12.4.3-04052 or later.",
-      "cvss": 9.8,
+      "cvss": 10.0,
+      "id": "CVE-2026-161538",
+      "plain": "Star Micronics TSP100 printers let an outsider log in with a built-in password - turn off remote management or isolate them now.",
+      "product": "Star Micronics TSP100",
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
-      "plain": "SonicWall SMA 1000 lets an outsider change its security settings without logging in, and it is being attacked - upgrade the firmware.",
-      "product": "SonicWall SMA 1000 Series",
-      "versions": "firmware 12.4.x"
+      "summary": "Star Micronics TSP100 up to 20261202 has hard-coded credentials in its Telnet Service and Web Management Interface, published 29-30 December 2026 with a public exploit. No fixed version is listed; disable those interfaces or isolate the printers.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161538",
+      "versions": "up to 20261202"
     },
     {
-      "id": "CVE-2026-161211",
-      "summary": "Nu Html Checker web-service deployments before 26.12.22 accepted untrusted schema locations through request parameters and compiled them, letting an unauthenticated remote attacker execute commands as the checker service account or disclose local files. Published 28 December 2026; upgrade to 26.12.22.",
       "cvss": 9.8,
+      "id": "CVE-2026-65691",
+      "plain": "Microweber CMS lets an outsider take control of the website without logging in - upgrade it now.",
+      "product": "Microweber CMS",
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
-      "plain": "Nu Html Checker lets an outsider run commands on the checking server without logging in - upgrade it now.",
-      "product": "Nu Html Checker",
-      "versions": "before 26.12.22"
+      "summary": "Microweber CMS before 2.0.21 allows unauthenticated attackers to invoke methods of arbitrary already-loaded PHP classes through its API route, published 29 December 2026. Upgrade to 2.0.21 or later.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-65691",
+      "versions": "before 2.0.21"
     },
     {
-      "id": "CVE-2026-161269",
-      "summary": "ArangoDB from 3.12.8 until 3.12.11 trusts a token's algorithm header in ES256 JWT folder mode, so a remote unauthenticated attacker who knows the public key can forge a token accepted as a superuser or existing user. Published 28 December 2026; fixed in 3.12.11.",
       "cvss": 9.8,
+      "id": "CVE-2026-103052",
+      "plain": "RSA Authentication Manager lets an outsider run code on the login-token server without logging in - patch every server and Web Tier.",
+      "product": "RSA Authentication Manager",
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161269",
-      "plain": "ArangoDB lets an outsider pretend to be an administrator and reach the whole database - upgrade it now.",
-      "product": "ArangoDB",
-      "versions": "3.12.8 to before 3.12.11"
+      "summary": "RSA Authentication Manager has an unauthenticated remote code execution chain in its CT-KIP token-provisioning web service, with the CVE record published 25 December 2026. Upgrade every primary, replica and Web Tier to 8.9 P4 or later, 8.8 P5, or 8.7 SP2 P8.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103052",
+      "versions": "8.9-8.9 P3 · 8.8-8.8 P4 · 8.7-8.7 SP2 P7 · before 8.7"
     },
     {
-      "id": "CVE-2026-160777",
-      "summary": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, has an authentication bypass in its tickets endpoint that treats anonymous requests as trusted imports, letting attackers run arbitrary SQL as the database login, create an administrator API application and reset administrator passwords. Published 28 December 2026; upgrade to 2.250.115 or beta 2.264.9.",
       "cvss": 9.8,
+      "id": "CVE-2026-139968",
+      "plain": "Movable Type lets an outsider take over the website server without logging in, and attacks are confirmed - upgrade it now.",
+      "product": "Movable Type / Movable Type Premium",
       "severity": "Critical",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
-      "plain": "HaloPSA lets an outsider become an administrator of the helpdesk system without logging in - upgrade it now.",
-      "product": "HaloPSA",
-      "versions": "before 2.250.115 · beta before 2.264.9"
+      "summary": "Movable Type, including Advanced and Premium editions, has a code injection flaw that lets a remote unauthenticated attacker execute arbitrary Perl code; CISA added it to KEV on 28 December 2026. Upgrade to 9.3.3, 9.0.13 or 8.8.9, or Premium 2.21.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+      "versions": "9.3.2 and earlier · 9.0.12 and earlier · 8.8.8 and earlier · Premium 2.20 and earlier"
     }
   ]
 }

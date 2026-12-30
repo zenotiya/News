@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "items": [
     {
-      "name": "Kimi K3.2 Flash",
-      "summary": "Moonshot AI opened Kimi K3.2 Flash to developers through its own API on 28 December 2026, its first Flash model, built for fast, high-volume coding, reasoning and agent work with native image and video input. Thinking mode is always on, with five reasoning-effort levels, and open weights have not been announced.",
-      "plain": "A fast, cheaper AI assistant for everyday coding and document work that businesses can now plug into their own software.",
-      "url": "https://timesof.ai/2026/12/moonshot-launches-kimi-k3-2-flash",
-      "image": "https://cdn.timesof.ai/covers/2026/12/moonshot-launches-kimi-k3-2-flash.jpg?w=1200&q=80"
+      "image": "https://gpujournal.ai/assets/img/minicpm-o-5-5-dec-29.jpg",
+      "name": "MiniCPM-o 5.5",
+      "plain": "A downloadable AI assistant that can watch, listen and talk at the same time, so businesses can build voice and camera agents on their own systems.",
+      "summary": "OpenBMB released the MiniCPM-o 5.5 weights and code under Apache 2.0 on 29 December 2026, six days after its hosted API launch. The 35B-A3B model continuously processes live video and audio while speaking, reasoning and calling tools, with BF16, GGUF, GPTQ and AWQ checkpoints available.",
+      "url": "https://gpujournal.ai/story/openbmb-minicpm-o-5-5-open-weights-dec-29"
     },
     {
-      "name": "DM1-Flash",
-      "summary": "Dexmal released DM1-Flash on 28 December 2026, a 5B open-weight robot foundation model under Apache 2.0 that unifies reasoning and dexterous manipulation in one policy, with Thinking and Non-Thinking modes. Weights and inference code are on GitHub and Hugging Face; reported success rates are Dexmal's own.",
-      "plain": "A downloadable AI brain for robot arms that plans each move before acting, useful for labs testing warehouse and factory automation.",
-      "url": "https://therobotdaily.com/dexmal-dm1-flash-5b-open-robot-model-apache",
-      "image": "https://therobotdaily.com/og-dexmal-dm1-flash-5b-open-robot-model-apache.jpg"
+      "image": "https://cuddler.ai/brand/blog/magi-2-open-weights-v1/sequence.en.webp",
+      "name": "MAGI-2",
+      "plain": "An AI that creates video with matching sound in one pass, useful for studios and marketing teams that need draft clips faster.",
+      "summary": "Sand AI published MAGI-2 open weights on 29 December 2026, a 482B-parameter mixture-of-experts model that generates video and stereo sound together at 540p or 720p. Commercial use needs a written licence from Sand AI, and the hosted 1080p upscaler was not released.",
+      "url": "https://cuddler.ai/blog/magi-2-open-weights-technical-report"
     },
     {
-      "name": "DT-OCR-1.0",
-      "summary": "Ant Digital Technologies released DT-OCR-1.0 weights and code on 28 December 2026 under Apache 2.0, a lightweight 0.8B document model fine-tuned from Qwen3.5 to read printed text, transcribe formulas and reconstruct complex tables. Ant reports a leading OmniDocBench score, with the technical report still to come.",
-      "plain": "A small AI that turns scanned documents, tables and formulas into usable digital text, handy for back-office and records work.",
-      "url": "https://github.com/ant-research/DT-OCR",
-      "image": "https://opengraph.githubassets.com/a434e21d17f1cc5d04e5d420a7e4e635e7337f464e023225baf7b0a58e1a43ed/ant-research/DT-OCR"
+      "image": "https://supercrzy.com/uploads/1798602546229-26441587.webp",
+      "name": "AlphaBrain 2.0",
+      "plain": "An AI brain for robots that remembers long jobs instead of starting fresh at each step, useful for warehouse and factory automation trials.",
+      "summary": "AI2 Robotics released the AlphaBrain 2.0 technical report and announced open-sourcing on 29 December 2026. The embodied model pairs a vision-language backbone with an action expert and a fixed-size memory module for long robot tasks; headline results are company-reported and public weights carry their own licence terms.",
+      "url": "https://supercrzy.com/news/alphabrain-2-0-hour-long-robot-memory-at-1-6-of-the-model"
     },
     {
-      "name": "MOBIUS-1 Flash",
-      "summary": "The vLLM Semantic Router team released MOBIUS-1 Flash on 28 December 2026, a 9B open-weight decision model under Apache 2.0 that generates no text and instead returns structured answers with a confidence probability for text, image, video or PDF inputs. Speed and accuracy figures are maker-reported, and native serving support is still to come.",
-      "plain": "An AI that quickly answers yes-or-no and routing questions about documents and requests, so bigger assistants only handle the hard cases.",
-      "url": "https://supercrzy.com/news/mobius-1-flash-decides-in-70ms-on-a-server-gpu",
-      "image": "https://supercrzy.com/uploads/1798499579913-146035928.webp"
+      "image": "https://cdnx.premiumread.com/?url=https://www.manilatimes.net/manilatimes/uploads/images/2026/12/29/1409378.jpg&w=825&q=75&f=webp&t=3",
+      "name": "LoLR-TaxLexis (International Tax) Beta V0.8",
+      "plain": "A specialist AI for international tax questions that can run locally, so firms can check cross-border rules without sending client records outside.",
+      "summary": "LoLR.AI announced the global release of LoLR-TaxLexis Beta V0.8 on 29 December 2026, an open-source specialist model for cross-border taxation designed to run on local devices. It is aimed at corporate tax teams, advisers and researchers working across jurisdictions.",
+      "url": "https://www.manilatimes.net/2026/12/29/tmt-newswire/plentisoft/lolrai-launches-open-source-ai-model-for-international-taxation/2498485"
     },
     {
-      "name": "sci-llm-jp-4-8b-thinking",
-      "summary": "Japan's National Institute of Informatics released sci-llm-jp-4-8b-thinking on 28 December 2026, LLM-jp's first public model built for academic research, an 8B Japanese-English reasoning model with Apache 2.0 weights. The team labels it a research release and warns outputs, especially citations, need independent verification.",
-      "plain": "A free AI assistant for science and research questions in Japanese and English that universities can run and study themselves.",
-      "url": "https://llmc.nii.ac.jp/en/llm-jp/blog/sci-llm-jp-4-8b-thinking/",
-      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/llm-jp/sci-llm-jp-4-8b-thinking.png"
+      "image": "https://www.developersdigest.tech/images/blog/meta-stem-fission-open-source-music-separation-guide-2026/stem-fission-architecture.webp",
+      "name": "Stem Fission",
+      "plain": "An AI that splits a finished song into separate vocal and instrument tracks, useful for remixes, karaoke and audio editing work.",
+      "summary": "Meta's Stem Fission music separation models drew wide attention on 29 December 2026, with code and weights released under MIT. The v1-Large and faster v1-Small checkpoints split a song into vocals, drums, bass and other stems, plus a dereverb model for isolated vocals.",
+      "url": "https://www.developersdigest.tech/blog/meta-stem-fission-open-source-music-separation-guide-2026"
     }
   ]
 }
