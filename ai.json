@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "items": [
     {
-      "image": "https://gpujournal.ai/assets/img/minicpm-o-5-5-dec-29.jpg",
-      "name": "MiniCPM-o 5.5",
-      "plain": "A downloadable AI assistant that can watch, listen and talk at the same time, so businesses can build voice and camera agents on their own systems.",
-      "summary": "OpenBMB released the MiniCPM-o 5.5 weights and code under Apache 2.0 on 29 December 2026, six days after its hosted API launch. The 35B-A3B model continuously processes live video and audio while speaking, reasoning and calling tools, with BF16, GGUF, GPTQ and AWQ checkpoints available.",
-      "url": "https://gpujournal.ai/story/openbmb-minicpm-o-5-5-open-weights-dec-29"
+      "name": "Qwen-Image-3.5",
+      "summary": "Alibaba released Qwen-Image-3.5 on 30 December 2026, a hosted model that generates and edits images and claims pixel-level consistency through more than 100 edit rounds. It accepts up to 10 reference images, produces native transparent output, and is live through Alibaba Cloud Model Studio and QwenCloud with no open weights announced.",
+      "plain": "An image tool that keeps revising the same picture without changing the parts you did not ask it to touch, useful for marketing and design teams.",
+      "url": "https://finlume.me/posts/alibaba-qwen-image-3-5-launch-december-2026.html",
+      "image": "https://finlume.me/images/alibaba-qwen-image-3-5-launch-december-2026.jpg"
     },
     {
-      "image": "https://cuddler.ai/brand/blog/magi-2-open-weights-v1/sequence.en.webp",
-      "name": "MAGI-2",
-      "plain": "An AI that creates video with matching sound in one pass, useful for studios and marketing teams that need draft clips faster.",
-      "summary": "Sand AI published MAGI-2 open weights on 29 December 2026, a 482B-parameter mixture-of-experts model that generates video and stereo sound together at 540p or 720p. Commercial use needs a written licence from Sand AI, and the hosted 1080p upscaler was not released.",
-      "url": "https://cuddler.ai/blog/magi-2-open-weights-technical-report"
+      "name": "Qwen-Audio-4",
+      "summary": "Alibaba released the Qwen-Audio-4 speech family on 30 December 2026: Live for real-time full-duplex conversation, TTS for speech synthesis and voice cloning, and ASR for recognition across 153 languages. All three are offered through Qianwen AI platform APIs.",
+      "plain": "A voice family for talking with customers, generating spoken content and transcribing calls, so businesses can add natural voice to their services.",
+      "url": "https://www.knowflowhub.com/en/content/news/2026-12-31/qwen-audio-4-live-tts-asr-launch-2026-12-30",
+      "image": "https://www.knowflowhub.com/og/en/content/news/2026-12-31/qwen-audio-4-live-tts-asr-launch-2026-12-30.png"
     },
     {
-      "image": "https://supercrzy.com/uploads/1798602546229-26441587.webp",
-      "name": "AlphaBrain 2.0",
-      "plain": "An AI brain for robots that remembers long jobs instead of starting fresh at each step, useful for warehouse and factory automation trials.",
-      "summary": "AI2 Robotics released the AlphaBrain 2.0 technical report and announced open-sourcing on 29 December 2026. The embodied model pairs a vision-language backbone with an action expert and a fixed-size memory module for long robot tasks; headline results are company-reported and public weights carry their own licence terms.",
-      "url": "https://supercrzy.com/news/alphabrain-2-0-hour-long-robot-memory-at-1-6-of-the-model"
+      "name": "Xiaomi-Robotics-2",
+      "summary": "Xiaomi released Xiaomi-Robotics-2 on 30 December 2026, a generalist robot foundation model it says completes more than 200 open tasks in unseen scenes from one set of weights without extra fine-tuning. Xiaomi plans to open-source the model and offer an API, with no date given.",
+      "plain": "A robot brain meant to handle many different physical jobs from spoken instructions, useful for factories and warehouses testing flexible automation.",
+      "url": "https://www.knowflowhub.com/en/content/news/2026-12-31/xiaomi-robotics-2-general-robot-foundation-model-2026-12-30",
+      "image": "https://www.knowflowhub.com/og/en/content/news/2026-12-31/xiaomi-robotics-2-general-robot-foundation-model-2026-12-30.png"
     },
     {
-      "image": "https://cdnx.premiumread.com/?url=https://www.manilatimes.net/manilatimes/uploads/images/2026/12/29/1409378.jpg&w=825&q=75&f=webp&t=3",
-      "name": "LoLR-TaxLexis (International Tax) Beta V0.8",
-      "plain": "A specialist AI for international tax questions that can run locally, so firms can check cross-border rules without sending client records outside.",
-      "summary": "LoLR.AI announced the global release of LoLR-TaxLexis Beta V0.8 on 29 December 2026, an open-source specialist model for cross-border taxation designed to run on local devices. It is aimed at corporate tax teams, advisers and researchers working across jurisdictions.",
-      "url": "https://www.manilatimes.net/2026/12/29/tmt-newswire/plentisoft/lolrai-launches-open-source-ai-model-for-international-taxation/2498485"
+      "name": "LLaDA3.0-Air-Preview",
+      "summary": "Ant Group's inclusionAI published LLaDA3.0-Air-Preview on Hugging Face on 30 December 2026, a 124B-total / 5.5B-active vision-language model under the MIT licence. Its self-speculative decoding drafts tokens in parallel and verifies them in one pass, with maker-reported end-to-end speedups over ordinary decoding.",
+      "plain": "A downloadable AI that reads images and text and answers faster than usual, so businesses can run capable assistants on their own systems.",
+      "url": "https://gpujournal.ai/story/ant-llada3-0-air-preview-open-weights-dec-30",
+      "image": "https://gpujournal.ai/assets/img/llada3-0-air-preview-dec-30.jpg"
     },
     {
-      "image": "https://www.developersdigest.tech/images/blog/meta-stem-fission-open-source-music-separation-guide-2026/stem-fission-architecture.webp",
-      "name": "Stem Fission",
-      "plain": "An AI that splits a finished song into separate vocal and instrument tracks, useful for remixes, karaoke and audio editing work.",
-      "summary": "Meta's Stem Fission music separation models drew wide attention on 29 December 2026, with code and weights released under MIT. The v1-Large and faster v1-Small checkpoints split a song into vocals, drums, bass and other stems, plus a dereverb model for isolated vocals.",
-      "url": "https://www.developersdigest.tech/blog/meta-stem-fission-open-source-music-separation-guide-2026"
+      "name": "Xing4.1-Flash",
+      "summary": "China Telecom's AI unit published Xing4.1-Flash open weights on Hugging Face on 30 December 2026 under Apache 2.0, a 285B-total / 17B-active model for agentic coding and long-horizon agents. It was trained on 8,192 Huawei Ascend 910C chips with MindSpore and no Nvidia hardware.",
+      "plain": "A downloadable AI for coding and long multi-step office work that companies can adapt themselves instead of renting a closed service.",
+      "url": "https://trustthebench.com/news/xing4-1-flash-china-telecom-open-weights",
+      "image": "https://trustthebench.com/uploads/news/2026/12/social/social-a4192b6cc9066cb4d672.jpg"
     }
   ]
 }

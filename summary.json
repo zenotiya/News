@@ -5,37 +5,37 @@
   "worst_cvss": 10.0,
   "priorities": [
     {
-      "id": "CVE-2026-161581",
+      "id": "CVE-2026-162129",
       "cvss": 10.0,
-      "summary": "Mercury B360G 1.0.5 Build 20241220 Rel.16619 has an improper authorization flaw in the Dms Web Management Daemon password-setting function, published 30 December 2026. No fixed version is listed; restrict management access and watch for a vendor fix.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161581",
-      "plain": "Mercury B360G lets an outsider change its management password without permission - keep it off untrusted networks until a fix appears.",
-      "product": "Mercury B360G",
-      "versions": "1.0.5 Build 20241220 Rel.16619"
+      "summary": "Vantiva SBG10 9.1.103AA72 has a stack-based buffer overflow in the CM Web UI credential handler, published 30 December 2026 with a public proof of concept. The device is out of support and no fixed version is listed, so replace it with a supported product.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162129",
+      "plain": "The Vantiva SBG10 cable modem lets an outsider crash or take over the device without logging in - replace this unsupported modem.",
+      "product": "Vantiva SBG10",
+      "versions": "9.1.103AA72"
     },
     {
-      "id": "CVE-2026-161538",
-      "cvss": 10.0,
-      "summary": "Star Micronics TSP100 up to 20261202 has hard-coded credentials in its Telnet Service and Web Management Interface, published 29-30 December 2026 with a public exploit. No fixed version is listed; disable those interfaces or isolate the printers.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161538",
-      "plain": "Star Micronics TSP100 printers let an outsider log in with a built-in password - turn off remote management or isolate them now.",
-      "product": "Star Micronics TSP100",
-      "versions": "up to 20261202"
-    },
-    {
-      "id": "CVE-2026-65691",
+      "id": "CVE-2026-160458",
       "cvss": 9.8,
-      "summary": "Microweber CMS before 2.0.21 allows unauthenticated attackers to invoke methods of arbitrary already-loaded PHP classes through its API route, published 29 December 2026. Upgrade to 2.0.21 or later.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-65691",
-      "plain": "Microweber CMS lets an outsider take control of the website without logging in - upgrade it now.",
-      "product": "Microweber CMS",
-      "versions": "before 2.0.21"
+      "summary": "The oc-id account service in Cinc Server before 15.10.136 signs password-reset and email-change links with a fixed default key, letting an attacker take over accounts without a password; Progress Chef Infra Server 12.1.0 through 15.10.137 is also listed affected. Upgrade Cinc Server to 15.10.136 and apply the vendor workaround where no Progress fix is available.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160458",
+      "plain": "Cinc Server and Chef Infra Server let an outsider take over user accounts without a password - upgrade now or block the account pages.",
+      "product": "Cinc Server / Progress Chef Infra Server",
+      "versions": "Cinc 14.14.1-15.10.127 · Chef 12.1.0-15.10.137"
+    },
+    {
+      "id": "CVE-2026-162631",
+      "cvss": 9.8,
+      "summary": "eProsima Fast DDS before 2.6.13, 2.14.8, 3.2.6 and 3.6.3 lets a remote unauthenticated sender crash the process and potentially execute code through a malformed static endpoint property when Static Endpoint Discovery is enabled, published 30 December 2026. Upgrade to the fixed release for your line.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162631",
+      "plain": "eProsima Fast DDS lets an outsider crash connected systems and possibly run code on them - upgrade every affected installation.",
+      "product": "eProsima Fast DDS",
+      "versions": "<2.6.13 · 2.7.0-<2.14.8 · 3.0.0-<3.2.6 · 3.3.0-<3.6.3"
     }
   ],
   "model": {
-    "name": "MiniCPM-o 5.5",
-    "summary": "OpenBMB released the MiniCPM-o 5.5 weights and code under Apache 2.0 on 29 December 2026, six days after its hosted API launch. The 35B-A3B model continuously processes live video and audio while speaking, reasoning and calling tools, with BF16, GGUF, GPTQ and AWQ checkpoints available.",
-    "url": "https://gpujournal.ai/story/openbmb-minicpm-o-5-5-open-weights-dec-29",
-    "plain": "A downloadable AI assistant that can watch, listen and talk at the same time, so businesses can build voice and camera agents on their own systems."
+    "name": "Qwen-Image-3.5",
+    "summary": "Alibaba released Qwen-Image-3.5 on 30 December 2026, a hosted model that generates and edits images and claims pixel-level consistency through more than 100 edit rounds. It accepts up to 10 reference images, produces native transparent output, and is live through Alibaba Cloud Model Studio and QwenCloud with no open weights announced.",
+    "url": "https://finlume.me/posts/alibaba-qwen-image-3-5-launch-december-2026.html",
+    "plain": "An image tool that keeps revising the same picture without changing the parts you did not ask it to touch, useful for marketing and design teams."
   }
 }

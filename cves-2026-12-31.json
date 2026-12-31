@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-31",
+  "items": [
+    {
+      "id": "CVE-2026-162129",
+      "summary": "Vantiva SBG10 9.1.103AA72 has a stack-based buffer overflow in the CM Web UI credential handler, published 30 December 2026 with a public proof of concept. The device is out of support and no fixed version is listed, so replace it with a supported product.",
+      "cvss": 10.0,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162129",
+      "plain": "The Vantiva SBG10 cable modem lets an outsider crash or take over the device without logging in - replace this unsupported modem.",
+      "product": "Vantiva SBG10",
+      "versions": "9.1.103AA72"
+    },
+    {
+      "id": "CVE-2026-160458",
+      "summary": "The oc-id account service in Cinc Server before 15.10.136 signs password-reset and email-change links with a fixed default key, letting an attacker take over accounts without a password; Progress Chef Infra Server 12.1.0 through 15.10.137 is also listed affected. Upgrade Cinc Server to 15.10.136 and apply the vendor workaround where no Progress fix is available.",
+      "cvss": 9.8,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160458",
+      "plain": "Cinc Server and Chef Infra Server let an outsider take over user accounts without a password - upgrade now or block the account pages.",
+      "product": "Cinc Server / Progress Chef Infra Server",
+      "versions": "Cinc 14.14.1-15.10.127 · Chef 12.1.0-15.10.137"
+    },
+    {
+      "id": "CVE-2026-162631",
+      "summary": "eProsima Fast DDS before 2.6.13, 2.14.8, 3.2.6 and 3.6.3 lets a remote unauthenticated sender crash the process and potentially execute code through a malformed static endpoint property when Static Endpoint Discovery is enabled, published 30 December 2026. Upgrade to the fixed release for your line.",
+      "cvss": 9.8,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162631",
+      "plain": "eProsima Fast DDS lets an outsider crash connected systems and possibly run code on them - upgrade every affected installation.",
+      "product": "eProsima Fast DDS",
+      "versions": "<2.6.13 · 2.7.0-<2.14.8 · 3.0.0-<3.2.6 · 3.3.0-<3.6.3"
+    },
+    {
+      "id": "CVE-2026-162399",
+      "summary": "The redis resource agent in resource-agents, used to manage Redis or Valkey in Pacemaker clusters on Red Hat Enterprise Linux 9 and 10, processes the managed server INFO response unsafely and can let a client execute arbitrary commands as root, published 30 December 2026. No fixed package was published at disclosure; require authentication and restrict network access to the managed server.",
+      "cvss": 9.8,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162399",
+      "plain": "Red Hat cluster software for Redis lets a database client take full control of the server - lock down access until a fix arrives.",
+      "product": "Red Hat Enterprise Linux 9 / Red Hat Enterprise Linux 10",
+      "versions": "resource-agents, all shipped versions"
+    },
+    {
+      "id": "CVE-2026-93584",
+      "summary": "OTRS 2024.3.1 through 2026.8.1, plus 8.0.x and 2024.1.x-2024.2.x with the Survey module, allows unauthenticated SQL injection through the external Survey endpoint; on 30 December 2026 the vendor updated the advisory to say it is currently exploited and raised the rating to critical. Upgrade to OTRS 2026.8.2 or later and check for compromise.",
+      "cvss": 9.1,
+      "severity": "Critical",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93584",
+      "plain": "OTRS helpdesk software lets an outsider reach its database without logging in, and attacks are confirmed - upgrade it now.",
+      "product": "OTRS",
+      "versions": "2024.3.1-2026.8.1 · 8.0.x / 2024.1.x-2024.2.x with Survey module"
+    }
+  ]
+}
