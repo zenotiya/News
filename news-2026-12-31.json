@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-31",
+  "sections": [
+    {
+      "items": [
+        {
+          "action": "Inventory Trellix HX, VMware vCenter and PaperCut NG/MF today; patch to vendor-fixed versions and hunt for pre-patch compromise.",
+          "details": "Named entries include three Trellix HX Console flaws (CVE-2026-13403, CVE-2026-107101, CVE-2026-107105), Broadcom VMware vCenter OS command injection CVE-2026-149566, and PaperCut NG/MF flaws including CVE-2026-94182, CVE-2026-160616 and CVE-2026-160619.",
+          "image": "https://pbs.twimg.com/media/GwUCHh1WgAAresZ.jpg?name=small&format=webp",
+          "severity": "Critical",
+          "summary": "On Dec 30 CISA added eight vulnerabilities to its Known Exploited Vulnerabilities catalog based on evidence of active exploitation.",
+          "title": "CISA adds eight actively exploited flaws to KEV, including Trellix HX and vCenter",
+          "url": "https://community.opentextcybersecurity.com/vulnerability-vault-228/alert-cisa-adds-eight-known-exploited-vulnerabilities-to-catalog-release-date-december-30-2026-366606"
+        },
+        {
+          "action": "Update dual-stack Linux servers to a fixed distribution kernel and reboot; keep interim ICMP filtering until the fixed kernel is running.",
+          "details": "The Linux CNA rates it CVSS 9.8. Fixes are also in 7.4, 7.3.11 and 6.18.71; no fixed 5.10 or 5.15 release is listed, and distribution packages may lag the upstream release. No wild exploitation was reported as of Dec 30.",
+          "image": "https://webhosting.de/wp-content/uploads/2026/07/live-kernel-patching-server-5823-1024x683.png",
+          "severity": "Critical",
+          "summary": "Stable kernels 6.12.124, 6.6.167 and 6.1.197 released Dec 30 carry the fix for ConfusedTCP (CVE-2026-157840), a remote unauthenticated kernel memory-corruption flaw in IPv4 ICMP error handling on dual-stack hosts.",
+          "title": "ConfusedTCP Linux kernel flaw gets LTS fixes; patch dual-stack servers",
+          "url": "https://linuxupdates.org/article/confusedtcp-fix-reaches-lts-kernels-6-12-6-6-6-1"
+        },
+        {
+          "action": "Update Dream Machines, Cloud Gateways, Enterprise Firewalls and other UniFi OS devices to the fixed versions; no workaround was offered.",
+          "details": "Fixed versions are UniFi OS 6.1.13 for most devices, 5.2.18 for Express 7 and 6.0.27 for UniFi OS Server. No evidence of exploitation in the wild was reported.",
+          "image": "https://shopdoubleradius.com/cdn/shop/files/ucg-max-6_450b32ca-3fc9-4ed6-b156-756fbd8cf30a.jpg?v=1744217031&width=1100",
+          "severity": "Critical",
+          "summary": "Ubiquiti released UniFi OS updates on Dec 30 fixing ten flaws, including CVE-2026-162355 and CVE-2026-162356 (CVSS 9.6) and authentication bypass CVE-2026-162357 (CVSS 9.0).",
+          "title": "Ubiquiti patches ten UniFi OS flaws, three critical",
+          "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
+        }
+      ],
+      "title": "Act on Today"
+    },
+    {
+      "items": [
+        {
+          "action": "Customers should watch for targeted phishing using project or support details and verify any changed payment instructions out of band.",
+          "details": "The company said the pattern indicated suspected ransomware preparations, shut down corporate IT as a precaution, and reported production disruption at Blomberg. It saw no evidence critical business data or deployed industrial products were affected; the stolen data is still being assessed.",
+          "image": "https://mine.nridigital.com/mine/mine_australia_jul22/phoenix_contact_company_insight/1088822/Product_range.2048_0_1.jpg",
+          "severity": "High",
+          "summary": "German automation maker Phoenix Contact confirmed data was stolen in a cyberattack discovered Dec 25; on Dec 30 a spokesperson said no data was encrypted and the company was not being extorted.",
+          "title": "Phoenix Contact data theft: no encryption or extortion, company says",
+          "url": "https://skylancesecurity.com/briefings/global-2026-12-30-phoenix-contact-ransomware"
+        },
+        {
+          "action": "Treat as an unconfirmed claim; organisations exchanging data with US Conec should ask the company directly before acting on the claim.",
+          "details": "This is a leak-site claim reported from threat-intelligence sources; US Conec had not confirmed it in the reporting checked.",
+          "image": "https://www.ontrack.com/hs-fs/hubfs/ransomware-1.jpg?width=600&height=600&name=ransomware-1.jpg",
+          "severity": "High",
+          "summary": "On Dec 30 the Rhysida ransomware group claimed it attacked US Conec and exfiltrated 4.3 TB, including employee PII, identity documents, customer and financial data.",
+          "title": "Rhysida claims US Conec attack and 4.3 TB theft (unverified)",
+          "url": "https://malware.news/t/rhysida-ransomware-breach-targets-us-conec/128872"
+        },
+        {
+          "action": "RS customers in EMEA/APAC should expect phased service disruption and verify unusual order or payment requests through known channels.",
+          "details": "Digital commerce sites taken offline as a precaution have been restored; other services will return in phases over coming weeks. The company has not said whether customer data was accessed.",
+          "image": "https://my.easyfairs.com/backend/uploads/8/18/81836E34-66DC-C3EC-CAB1-CE60D308C8CE.jpg",
+          "severity": "High",
+          "summary": "RS Group said on Dec 30 a contained cyber incident affecting EMEA and Asia Pacific operations could bring a one-off revenue hit of up to £100 million.",
+          "title": "RS Group warns cyber incident could cut revenue by up to £100 million",
+          "url": "https://live.euronext.com/en/financial-news/uk-industrial-supplier-rs-group-expects-profit-sales-hit-after-cyber-security"
+        }
+      ],
+      "title": "Breaches & Ransomware"
+    },
+    {
+      "items": [
+        {
+          "action": "Zoho customers: verify invoice, renewal and bank-detail change requests independently; Zoho says it will never ask for passwords, OTPs or backup codes.",
+          "details": "Copied data may include names, job titles, emails, phone numbers, company details, subscription, invoice, payment and contract records, and sales/support interactions. Zoho says application data, card and bank numbers, and login credentials were not exposed; the affected customer count was not disclosed.",
+          "image": "https://themarketanatomy.com/assets/photos/zoho-chennai-hq.jpg?v=my41imza.r1a",
+          "severity": "High",
+          "summary": "Zoho disclosed on Dec 30 that two employees were socially engineered, their work accounts compromised, and one account used to copy customer records.",
+          "title": "Zoho customer records copied after two employee accounts compromised",
+          "url": "https://blog.zoho.com/general/security-notice.html"
+        },
+        {
+          "action": "Banking teams: review vendor access to payment and business-correspondent systems, transaction limits and mule-account monitoring.",
+          "details": "The filing says forensic investigation, root cause analysis and remediation are complete and the matter was reported to CERT-In and RBI CSITE, with no material impact on the parent. Media reports allege Rs 3.63 crore moved in about 17 minutes; the filing did not confirm that figure.",
+          "image": "https://images.gizbot.com/img/2020/12/jiobank-1606979856.jpg",
+          "severity": "High",
+          "summary": "Jio Financial Services told exchanges on Dec 30 that a vendor system managing Jio Payments Bank's Business Correspondent network was compromised on Dec 19 and shut down within 32 minutes of identification.",
+          "title": "Jio Payments Bank confirms vendor-system cyber incident",
+          "url": "https://www.moneycontrol.com/news/business/companies/jio-payments-bank-detects-cyber-incident-at-vendor-system-says-no-material-impact-on-operations-14113793.html/amp"
+        },
+        {
+          "action": "Bank security teams should prioritise credential, OTP, IMPS and RTGS abuse cases in tabletop and technical testing, with evidence ready for RBI reporting.",
+          "details": "Scenarios reportedly cover customer credential and OTP breaches and attacks on IMPS and RTGS, developed with CERT-In and finance ministry officials. Government told Parliament RBI-regulated entities reported 384 cyber incidents this year with losses of Rs 419 crore.",
+          "image": "https://optimindia.com/wp-content/uploads/2026/12/rbi-digital-payment-rules-failed-upi-refund-100-rupees-per-day-internal.jpg",
+          "severity": "High",
+          "summary": "Reuters reported Dec 30 that RBI issued a confidential advisory asking banks to simulate more than two dozen cyberattack and fraud scenarios and submit results within 10 days of completing the tests.",
+          "title": "RBI asks banks to simulate 24+ cyberattack scenarios, report in 10 days",
+          "url": "https://www.businessworld.in/article/rbi-mandates-cyberattack-stress-tests-for-banks-amid-rising-ai-threats-640658"
+        }
+      ],
+      "title": "India"
+    }
+  ],
+  "subtitle": "Thursday, December 31 - Here's what's worth your attention today.",
+  "title": "Morning Cybersecurity Digest"
+}

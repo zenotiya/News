@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-30",
-  "count": 90,
+  "updated": "2026-12-31",
+  "count": 91,
   "items": [
+    {
+      "date": "2026-12-31",
+      "topic": "Network security & pivoting",
+      "title": "SMB 3.1.1 AES-128-GMAC signing nonce reuse (CVE-2026-126983)",
+      "what": "multichannel session binding can reuse the GMAC nonce under the same signing key, so an on-path attacker who captures two signatures can recover the GHASH subkey and forge signed SMB requests inside the victim session - signing was meant to stop tampering/relay, nonce reuse turns the signature itself into the key leak;",
+      "takeaway": "in internal assessments check SMB signing algorithm + multichannel state, prefer SMB encryption for sensitive shares, patch Windows/Samba, and treat \"signing required\" as insufficient if the negotiated algorithm and channel binding are weak"
+    },
     {
       "date": "2026-12-30",
       "topic": "Cryptography & post-quantum",
