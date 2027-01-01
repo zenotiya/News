@@ -1,0 +1,55 @@
+{
+  "date": "2027-01-01",
+  "items": [
+    {
+      "cvss": 10.0,
+      "id": "CVE-2026-107101",
+      "plain": "Trellix HX Console: attackers can reach protected security-console information without signing in - apply the Trellix hotfixes now.",
+      "product": "Trellix HX Console",
+      "severity": "Critical",
+      "summary": "Authentication bypass via host header injection in Trellix HX Console 10.0.5 and all prior versions lets an attacker reach protected information. CISA added it to the Known Exploited Vulnerabilities catalog on 30 December 2026, with federal remediation due 2 January 2027.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
+      "versions": "10.0.5 and prior"
+    },
+    {
+      "cvss": 9.8,
+      "id": "CVE-2026-13403",
+      "plain": "Trellix HX Console: attackers can run commands on the security console without an account - update its Security Content now.",
+      "product": "Trellix HX Console",
+      "severity": "Critical",
+      "summary": "An unauthenticated server-side request forgery in the PDF generation endpoint of Trellix HX Console 10.0.5 and all prior versions lets a remote attacker execute arbitrary commands. CISA added it to the Known Exploited Vulnerabilities catalog on 30 December 2026, with federal remediation due 2 January 2027.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+      "versions": "10.0.5 and prior"
+    },
+    {
+      "cvss": 9.8,
+      "id": "CVE-2026-160777",
+      "plain": "HaloPSA: attackers can break into the helpdesk system without a login - upgrade self-hosted servers now.",
+      "product": "HaloPSA",
+      "severity": "Critical",
+      "summary": "HaloPSA before 2.250.115, and beta builds before 2.264.9, treat an anonymous request setting the Slack import flags as a trusted import, bypassing authentication in the /api/Tickets endpoint. CISA added it to the Known Exploited Vulnerabilities catalog on 31 December 2026.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+      "versions": "before 2.250.115 · beta before 2.264.9"
+    },
+    {
+      "cvss": 9.8,
+      "id": "CVE-2026-94182",
+      "plain": "PaperCut NG/MF: attackers can get into the print management server without proper login - upgrade to the latest release now.",
+      "product": "PaperCut NG/MF",
+      "severity": "Critical",
+      "summary": "A weak authentication vulnerability in the XML-RPC system of PaperCut NG/MF affects versions before 25.0.14 and 26.0.0 up to before 26.0.7. CISA added it to the Known Exploited Vulnerabilities catalog on 30 December 2026, with federal remediation due 2 January 2027.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
+      "versions": "before 25.0.14 · 26.0.0–before 26.0.7"
+    },
+    {
+      "cvss": 9.8,
+      "id": "CVE-2026-152654",
+      "plain": "SonicWall SMA 1000 Series: attackers can change remote-access appliance settings without signing in - upgrade the firmware now.",
+      "product": "SonicWall SMA 1000 Series",
+      "severity": "Critical",
+      "summary": "An authentication bypass in the management console REST API of SonicWall SMA 1000 Series appliances on 12.4.x firmware (12.4.3-03670 and older) can expose and change device configuration. CISA added it to the Known Exploited Vulnerabilities catalog on 28 December 2026.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+      "versions": "12.4.3-03670 and older 12.4.x"
+    }
+  ]
+}

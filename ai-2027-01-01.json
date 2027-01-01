@@ -1,0 +1,40 @@
+{
+  "date": "2027-01-01",
+  "items": [
+    {
+      "image": "https://spacexsi.com/images/news-covers/cards/grok-5.png",
+      "name": "Grok 5 (beta)",
+      "plain": "A top-end AI assistant for coding and engineering work that businesses can use to get complex technical tasks done faster.",
+      "summary": "SpaceX Super Intelligence launched Grok 5 in beta on 31 December 2026 as its new frontier model for coding, engineering and knowledge work. Access is limited to closed-beta and Ultra users and selected enterprise teams, with no general release date announced.",
+      "url": "https://spacexsi.com/news/grok-5"
+    },
+    {
+      "image": "https://river.ai/assets/river-1-base-og.jpg?v=4",
+      "name": "River-1-Base",
+      "plain": "A downloadable foundation model companies can adapt on their own data instead of depending entirely on a closed AI provider.",
+      "summary": "River AI released the open weights of River-1-Base on 31 December 2026, a 2.66-trillion-parameter base model with 52.8 billion parameters active per token and a native 1-million-token context. It is a raw pretrained checkpoint, not a chat model, so teams must post-train it before use.",
+      "url": "https://river.ai/river-1-base"
+    },
+    {
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Agnes-AI/Agnes-3.1-Pro.png",
+      "name": "Agnes 3.1 Pro and Flash",
+      "plain": "Open AI models that can work with documents, images and video, giving businesses a self-hosted option for agent-style work.",
+      "summary": "Agnes AI published Agnes 3.1 Pro and Agnes 3.1 Flash as open weights on 31 December 2026, two multimodal models taking text, images and video with native tool calling. Flash is Apache 2.0 licensed, while Pro carries extra licence conditions for hosted services.",
+      "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro"
+    },
+    {
+      "image": "https://img.alicdn.com/imgextra/i4/O1CN01OXv3EM1FN8t9W4P79_!!6000000000474-2-tps-80-80.png",
+      "name": "Qwen-Image-3.5",
+      "plain": "An image tool for marketing and design teams that can revise the same creative repeatedly without it falling apart.",
+      "summary": "Alibaba released Qwen-Image-3.5 on 30 December 2026 as a hosted API model that unifies image generation and multi-round editing, claiming consistency across more than 100 edits. It supports up to 10 reference images and native transparent output, with no open weights.",
+      "url": "https://qwen.ai/blog?id=qwen-image-3.5"
+    },
+    {
+      "image": "https://opengraph.githubassets.com/3c58c18c9053aa7f0a63a54c41af006197554b26d6857e2e6bfac0bb7f295722/OpenBMB/MiniCPM-o",
+      "name": "MiniCPM-o 5.5",
+      "plain": "A downloadable AI that can hold a live voice and video conversation while doing tasks, useful for support and hands-free work.",
+      "summary": "OpenBMB open-sourced MiniCPM-o 5.5 on 29 December 2026 under Apache 2.0, a 35B-A3B full-duplex omni-modal agent model that can listen, watch and speak while thinking and calling tools. The weights, blog and deployment guides are now public.",
+      "url": "https://github.com/OpenBMB/MiniCPM-o"
+    }
+  ]
+}

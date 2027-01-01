@@ -5,37 +5,37 @@
   "worst_cvss": 10.0,
   "priorities": [
     {
-      "id": "CVE-2026-162129",
+      "id": "CVE-2026-107101",
       "cvss": 10.0,
-      "summary": "Vantiva SBG10 9.1.103AA72 has a stack-based buffer overflow in the CM Web UI credential handler, published 30 December 2026 with a public proof of concept. The device is out of support and no fixed version is listed, so replace it with a supported product.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162129",
-      "plain": "The Vantiva SBG10 cable modem lets an outsider crash or take over the device without logging in - replace this unsupported modem.",
-      "product": "Vantiva SBG10",
-      "versions": "9.1.103AA72"
+      "summary": "Authentication bypass via host header injection in Trellix HX Console 10.0.5 and all prior versions lets an attacker reach protected information. CISA added it to the Known Exploited Vulnerabilities catalog on 30 December 2026, with federal remediation due 2 January 2027.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
+      "plain": "Trellix HX Console: attackers can reach protected security-console information without signing in - apply the Trellix hotfixes now.",
+      "product": "Trellix HX Console",
+      "versions": "10.0.5 and prior"
     },
     {
-      "id": "CVE-2026-160458",
+      "id": "CVE-2026-13403",
       "cvss": 9.8,
-      "summary": "The oc-id account service in Cinc Server before 15.10.136 signs password-reset and email-change links with a fixed default key, letting an attacker take over accounts without a password; Progress Chef Infra Server 12.1.0 through 15.10.137 is also listed affected. Upgrade Cinc Server to 15.10.136 and apply the vendor workaround where no Progress fix is available.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160458",
-      "plain": "Cinc Server and Chef Infra Server let an outsider take over user accounts without a password - upgrade now or block the account pages.",
-      "product": "Cinc Server / Progress Chef Infra Server",
-      "versions": "Cinc 14.14.1-15.10.127 · Chef 12.1.0-15.10.137"
+      "summary": "An unauthenticated server-side request forgery in the PDF generation endpoint of Trellix HX Console 10.0.5 and all prior versions lets a remote attacker execute arbitrary commands. CISA added it to the Known Exploited Vulnerabilities catalog on 30 December 2026, with federal remediation due 2 January 2027.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+      "plain": "Trellix HX Console: attackers can run commands on the security console without an account - update its Security Content now.",
+      "product": "Trellix HX Console",
+      "versions": "10.0.5 and prior"
     },
     {
-      "id": "CVE-2026-162631",
+      "id": "CVE-2026-160777",
       "cvss": 9.8,
-      "summary": "eProsima Fast DDS before 2.6.13, 2.14.8, 3.2.6 and 3.6.3 lets a remote unauthenticated sender crash the process and potentially execute code through a malformed static endpoint property when Static Endpoint Discovery is enabled, published 30 December 2026. Upgrade to the fixed release for your line.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162631",
-      "plain": "eProsima Fast DDS lets an outsider crash connected systems and possibly run code on them - upgrade every affected installation.",
-      "product": "eProsima Fast DDS",
-      "versions": "<2.6.13 · 2.7.0-<2.14.8 · 3.0.0-<3.2.6 · 3.3.0-<3.6.3"
+      "summary": "HaloPSA before 2.250.115, and beta builds before 2.264.9, treat an anonymous request setting the Slack import flags as a trusted import, bypassing authentication in the /api/Tickets endpoint. CISA added it to the Known Exploited Vulnerabilities catalog on 31 December 2026.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+      "plain": "HaloPSA: attackers can break into the helpdesk system without a login - upgrade self-hosted servers now.",
+      "product": "HaloPSA",
+      "versions": "before 2.250.115 · beta before 2.264.9"
     }
   ],
   "model": {
-    "name": "Qwen-Image-3.5",
-    "summary": "Alibaba released Qwen-Image-3.5 on 30 December 2026, a hosted model that generates and edits images and claims pixel-level consistency through more than 100 edit rounds. It accepts up to 10 reference images, produces native transparent output, and is live through Alibaba Cloud Model Studio and QwenCloud with no open weights announced.",
-    "url": "https://finlume.me/posts/alibaba-qwen-image-3-5-launch-december-2026.html",
-    "plain": "An image tool that keeps revising the same picture without changing the parts you did not ask it to touch, useful for marketing and design teams."
+    "name": "Grok 5 (beta)",
+    "summary": "SpaceX Super Intelligence launched Grok 5 in beta on 31 December 2026 as its new frontier model for coding, engineering and knowledge work. Access is limited to closed-beta and Ultra users and selected enterprise teams, with no general release date announced.",
+    "url": "https://spacexsi.com/news/grok-5",
+    "plain": "A top-end AI assistant for coding and engineering work that businesses can use to get complex technical tasks done faster."
   }
 }
