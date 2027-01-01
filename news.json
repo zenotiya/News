@@ -1,103 +1,103 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
+  "title": "Morning Cybersecurity Digest",
+  "subtitle": "Friday, January 1 — Here's what's worth your attention today.",
   "sections": [
     {
+      "title": "Act on Today",
       "items": [
         {
-          "action": "Inventory Trellix HX, VMware vCenter and PaperCut NG/MF today; patch to vendor-fixed versions and hunt for pre-patch compromise.",
-          "details": "Named entries include three Trellix HX Console flaws (CVE-2026-13403, CVE-2026-107101, CVE-2026-107105), Broadcom VMware vCenter OS command injection CVE-2026-149566, and PaperCut NG/MF flaws including CVE-2026-94182, CVE-2026-160616 and CVE-2026-160619.",
-          "image": "https://pbs.twimg.com/media/GwUCHh1WgAAresZ.jpg?name=small&format=webp",
+          "title": "CISA adds exploited HaloPSA flaw to KEV, due Jan 3",
           "severity": "Critical",
-          "summary": "On Dec 30 CISA added eight vulnerabilities to its Known Exploited Vulnerabilities catalog based on evidence of active exploitation.",
-          "title": "CISA adds eight actively exploited flaws to KEV, including Trellix HX and vCenter",
-          "url": "https://community.opentextcybersecurity.com/vulnerability-vault-228/alert-cisa-adds-eight-known-exploited-vulnerabilities-to-catalog-release-date-december-30-2026-366606"
+          "summary": "CISA added CVE-2026-160777, the Halo2Shell authentication bypass in HaloPSA, to its Known Exploited Vulnerabilities catalog on Dec 31 with a Jan 3 federal deadline and forensic triage required.",
+          "details": "CVSS 9.8 (v3.1). An unauthenticated request to /api/Tickets treated as a trusted Slack import can run attacker SQL as the HaloPSA database login, create an admin API application and reset admin passwords. Fixed in 2.250.115 (stable) and 2.264.9 (beta); hosted instances are patched, self-hosted ones are the exposure.",
+          "action": "Upgrade self-hosted HaloPSA now, preserve IIS logs first, and audit password resets and config changes back to Nov 1 - patching does not remove an intruder already in.",
+          "url": "https://thebreach.news/posts/halo-service-solutions-halopsa-cve-2026-160777-kev",
+          "image": "https://thebreach.news/og/halo-service-solutions-halopsa-cve-2026-160777-kev.png"
         },
         {
-          "action": "Update dual-stack Linux servers to a fixed distribution kernel and reboot; keep interim ICMP filtering until the fixed kernel is running.",
-          "details": "The Linux CNA rates it CVSS 9.8. Fixes are also in 7.4, 7.3.11 and 6.18.71; no fixed 5.10 or 5.15 release is listed, and distribution packages may lag the upstream release. No wild exploitation was reported as of Dec 30.",
-          "image": "https://webhosting.de/wp-content/uploads/2026/07/live-kernel-patching-server-5823-1024x683.png",
+          "title": "Four exploited flaws hit their KEV deadline today: Nu Validator, CAREL, GLPI",
           "severity": "Critical",
-          "summary": "Stable kernels 6.12.124, 6.6.167 and 6.1.197 released Dec 30 carry the fix for ConfusedTCP (CVE-2026-157840), a remote unauthenticated kernel memory-corruption flaw in IPv4 ICMP error handling on dual-stack hosts.",
-          "title": "ConfusedTCP Linux kernel flaw gets LTS fixes; patch dual-stack servers",
-          "url": "https://linuxupdates.org/article/confusedtcp-fix-reaches-lts-kernels-6-12-6-6-6-1"
+          "summary": "Jan 1 is the federal patch deadline for four actively exploited flaws CISA listed this week, led by CVE-2026-161211 (CVSS 9.8) in the Nu HTML Checker, the flaw used to breach W3C.",
+          "details": "The batch also covers CVE-2026-149358 (CVSS 9.3, predictable credentials in CAREL boss supervisors) and two GLPI flaws, CVE-2026-52728 and CVE-2020-15175. Nu Validator is fixed in 26.12.22.",
+          "action": "If you run a self-hosted Nu checker, CAREL boss supervisor or GLPI, patch today and check for prior compromise - all four are confirmed exploited, not theoretical.",
+          "url": "https://dfirwire.com/articles/federal-patch-deadlines-loom-as-seven-exploited-bugs-hit-kev-list",
+          "image": "https://dfirwire.com/og.png?t=Seven+Exploited+Bugs+Hit+CISA+KEV%3A+Federal+Patch+Deadlines+Loom&k=Incident+Response&l=en&v=1lbxffi"
         },
         {
-          "action": "Update Dream Machines, Cloud Gateways, Enterprise Firewalls and other UniFi OS devices to the fixed versions; no workaround was offered.",
-          "details": "Fixed versions are UniFi OS 6.1.13 for most devices, 5.2.18 for Express 7 and 6.0.27 for UniFi OS Server. No evidence of exploitation in the wild was reported.",
-          "image": "https://shopdoubleradius.com/cdn/shop/files/ucg-max-6_450b32ca-3fc9-4ed6-b156-756fbd8cf30a.jpg?v=1744217031&width=1100",
+          "title": "Citrix NetScaler flaw mass-exploited: 94 sessions taken without login",
           "severity": "Critical",
-          "summary": "Ubiquiti released UniFi OS updates on Dec 30 fixing ten flaws, including CVE-2026-162355 and CVE-2026-162356 (CVSS 9.6) and authentication bypass CVE-2026-162357 (CVSS 9.0).",
-          "title": "Ubiquiti patches ten UniFi OS flaws, three critical",
-          "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
+          "summary": "SOCRadar reports an operator scanned 9,337 NetScaler endpoints on Dec 24 for CVE-2026-19490 (CVSS 9.3) and obtained valid session cookies from 94 of them within seconds.",
+          "details": "The SAML authentication bypass was patched by Citrix in August and has been in CISA KEV since September, yet 98 endpoints still tested vulnerable. The operator's results were left publicly reachable, so unpatched gateways may be on a leaked list.",
+          "action": "Confirm NetScaler ADC/Gateway is on a fixed build, terminate all active sessions after upgrading, and check logs for sessions created without a login.",
+          "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYXEdywW0acKlyCGyiV7fuvLm3tPOBeQ5Qbs6iMzCRHE3Hfa008lspnDIXdzIvYsKV1jHSabL3Fdo5Dn-CNGTGvMNX22ea0Gn8RXgKgPp7KrotH121r-oblCHHbJOdU9H4pOWxHMPzGAEJ5pCVWXObJTZFC2t87uhHmqiBI1v7K64WpDP0epZipHQt-Kd9/s1600/citrix-breach.jpg"
         }
-      ],
-      "title": "Act on Today"
+      ]
     },
     {
+      "title": "Breaches & Ransomware",
       "items": [
         {
-          "action": "Customers should watch for targeted phishing using project or support details and verify any changed payment instructions out of band.",
-          "details": "The company said the pattern indicated suspected ransomware preparations, shut down corporate IT as a precaution, and reported production disruption at Blomberg. It saw no evidence critical business data or deployed industrial products were affected; the stolen data is still being assessed.",
-          "image": "https://mine.nridigital.com/mine/mine_australia_jul22/phoenix_contact_company_insight/1088822/Product_range.2048_0_1.jpg",
+          "title": "Singapore healthcare under attack, ransom demands received",
           "severity": "High",
-          "summary": "German automation maker Phoenix Contact confirmed data was stolen in a cyberattack discovered Dec 25; on Dec 30 a spokesperson said no data was encrypted and the company was not being extorted.",
-          "title": "Phoenix Contact data theft: no encryption or extortion, company says",
-          "url": "https://skylancesecurity.com/briefings/global-2026-12-30-phoenix-contact-ransomware"
+          "summary": "Singapore's health minister said on Dec 31 that the healthcare sector is a key target in a wave of cyberattacks, with ransom demands received and some personal information compromised.",
+          "details": "Core operating and data systems are reported intact; attacks so far hit internet-facing systems. Recent cases include NHG Health (about 1.1 million people), Mount Alvernia Hospital (about 12,300 patients) and Action for AIDS Singapore, which disclosed a ransom demand on Dec 29. Affected partners reportedly refused to pay.",
+          "action": "Healthcare clients: treat internet-facing patient systems as the attack surface, patch urgently, and warn patients about scam messages using leaked personal data.",
+          "url": "https://www.channelnewsasia.com/singapore/cyber-attack-incidents-ong-ye-kung-healthcare-6744271",
+          "image": "https://dam.mediacorp.sg/image/upload/s--9qs4g2Pv--/c_crop,h_720,w_1280,x_0,y_0/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/11/03/1793681533-image.jpg?itok=Jta1QkBh"
         },
         {
-          "action": "Treat as an unconfirmed claim; organisations exchanging data with US Conec should ask the company directly before acting on the claim.",
-          "details": "This is a leak-site claim reported from threat-intelligence sources; US Conec had not confirmed it in the reporting checked.",
-          "image": "https://www.ontrack.com/hs-fs/hubfs/ransomware-1.jpg?width=600&height=600&name=ransomware-1.jpg",
+          "title": "Blackledger claims Rogers breach, 4 million records (unverified)",
           "severity": "High",
-          "summary": "On Dec 30 the Rhysida ransomware group claimed it attacked US Conec and exfiltrated 4.3 TB, including employee PII, identity documents, customer and financial data.",
-          "title": "Rhysida claims US Conec attack and 4.3 TB theft (unverified)",
-          "url": "https://malware.news/t/rhysida-ransomware-breach-targets-us-conec/128872"
+          "summary": "Ransomware group Blackledger listed Canadian telecom Rogers on its leak site on Jan 1, claiming 20.90 GB and 4 million customer and employee records. Rogers has not confirmed it.",
+          "details": "The group claims names, emails, phone numbers, account and subscription data, device identifiers and authentication/session data, with the breach dated Dec 20. Trackers note Blackledger is an emerging group and the claim is unverified; it also claimed CEVA Logistics the same day.",
+          "action": "Treat as an unverified claim for now; Rogers customers should watch for phishing using account details and rotate reused passwords if the claim firms up.",
+          "url": "https://qpulse.quasarcybertech.com/news/12205/blackledger-ransomware-group-claims-breach-of-rogers",
+          "image": "https://qpulse.quasarcybertech.com/news/12205/blackledger-ransomware-group-claims-breach-of-rogers/opengraph-image?b69aa69f5fd8eccf"
         },
         {
-          "action": "RS customers in EMEA/APAC should expect phased service disruption and verify unusual order or payment requests through known channels.",
-          "details": "Digital commerce sites taken offline as a precaution have been restored; other services will return in phases over coming weeks. The company has not said whether customer data was accessed.",
-          "image": "https://my.easyfairs.com/backend/uploads/8/18/81836E34-66DC-C3EC-CAB1-CE60D308C8CE.jpg",
+          "title": "Apache Software Foundation breached via public Syncope demo",
           "severity": "High",
-          "summary": "RS Group said on Dec 30 a contained cyber incident affecting EMEA and Asia Pacific operations could bring a one-off revenue hit of up to £100 million.",
-          "title": "RS Group warns cyber incident could cut revenue by up to £100 million",
-          "url": "https://live.euronext.com/en/financial-news/uk-industrial-supplier-rs-group-expects-profit-sales-hit-after-cyber-security"
+          "summary": "The Apache Software Foundation confirmed an intruder reached internal systems, backups and stored credentials through a public Apache Syncope demo instance.",
+          "details": "The demo handed out admin credentials, and a default-bundled connector (CVE-2026-149407, CVSS 7.2) let an admin run server commands. ASF identified the access on Dec 8, took the demo offline and replaced exposed credentials; it does not believe project source code or releases were affected.",
+          "action": "Syncope users: upgrade to 4.1.5 or 4.2.0 and remove any leftover ConnId CMD connector JAR. Everyone: never expose demo instances with admin credentials to the internet.",
+          "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbc4NoscVtF67lvndXEJp3Zn7msKO-1d3Kw4KZPxcLa5iVbPjt1i4lFkZ89HKeail8PkKIEMYonqyH-sluAxTffhs1iCg7saUQr4upebdF-6liJKjXY_MlJb1uCSbvgMUph0FS6op6sXeNpKCUMXQC1EKxNIyJvSiLb3tsmiEIGCQBmc9PyosE7OAZCP4/s1600/apache-hacked.jpg"
         }
-      ],
-      "title": "Breaches & Ransomware"
+      ]
     },
     {
+      "title": "India",
       "items": [
         {
-          "action": "Zoho customers: verify invoice, renewal and bank-detail change requests independently; Zoho says it will never ask for passwords, OTPs or backup codes.",
-          "details": "Copied data may include names, job titles, emails, phone numbers, company details, subscription, invoice, payment and contract records, and sales/support interactions. Zoho says application data, card and bank numbers, and login credentials were not exposed; the affected customer count was not disclosed.",
-          "image": "https://themarketanatomy.com/assets/photos/zoho-chennai-hq.jpg?v=my41imza.r1a",
+          "title": "DCB Bank discloses cybersecurity incident, accounts unaffected",
           "severity": "High",
-          "summary": "Zoho disclosed on Dec 30 that two employees were socially engineered, their work accounts compromised, and one account used to copy customer records.",
-          "title": "Zoho customer records copied after two employee accounts compromised",
-          "url": "https://blog.zoho.com/general/security-notice.html"
+          "summary": "DCB Bank told the stock exchanges on Dec 31 it detected a cybersecurity incident and began precautionary and remedial measures, with no financial impact on customer accounts.",
+          "details": "Digital banking and payment services remain functional and a detailed assessment is under way; the bank did not disclose the nature or extent of the incident. It is the latest in a December run of Indian bank disclosures. ICICI Bank's same-day outage was separately clarified as an internal technical issue, not a cyberattack.",
+          "action": "Banking clients: expect regulator questions on detection and disclosure timelines; DCB customers need no action per the filing, but should watch statements.",
+          "url": "https://www.thehindubusinessline.com/money-and-banking/dcb-bank-detects-cybersecurity-incident-says-no-financial-impact-on-customers/article71877373.ece",
+          "image": "https://bl-i.thgim.com/public/news/3nsh9a/article70912603.ece/alternates/LANDSCAPE_1200/DCB_BANK_9.jpg"
         },
         {
-          "action": "Banking teams: review vendor access to payment and business-correspondent systems, transaction limits and mule-account monitoring.",
-          "details": "The filing says forensic investigation, root cause analysis and remediation are complete and the matter was reported to CERT-In and RBI CSITE, with no material impact on the parent. Media reports allege Rs 3.63 crore moved in about 17 minutes; the filing did not confirm that figure.",
-          "image": "https://images.gizbot.com/img/2020/12/jiobank-1606979856.jpg",
+          "title": "Subex reports suspected unauthorised data transfers, CERT-In notified",
           "severity": "High",
-          "summary": "Jio Financial Services told exchanges on Dec 30 that a vendor system managing Jio Payments Bank's Business Correspondent network was compromised on Dec 19 and shut down within 32 minutes of identification.",
-          "title": "Jio Payments Bank confirms vendor-system cyber incident",
-          "url": "https://www.moneycontrol.com/news/business/companies/jio-payments-bank-detects-cyber-incident-at-vendor-system-says-no-material-impact-on-operations-14113793.html/amp"
+          "summary": "Bengaluru telecom software firm Subex disclosed on Dec 31 suspected unauthorised data transfers involving certain employee systems, first flagged to it on Dec 27.",
+          "details": "Subex isolated potentially affected systems, temporarily restricted remote access to customer environments, engaged independent specialists and reported the matter to CERT-In. Preliminary assessment found no material operational or financial impact; what data, if any, was involved is still being verified.",
+          "action": "Telecom vendor-risk teams: ask Subex-facing contacts whether your environment's remote access was in scope and what credentials should rotate.",
+          "url": "https://kalkinemedia.com/in/news/announcements/subex-limited-nsesubexltd-reports-suspected-data-breach-prompting-security-measures-and-cert-in-notification",
+          "image": "https://kalkinemedia.com/storage/uploads/original/shutterstock_573121573_07_03_2026_00_17_53_851146.jpg"
         },
         {
-          "action": "Bank security teams should prioritise credential, OTP, IMPS and RTGS abuse cases in tabletop and technical testing, with evidence ready for RBI reporting.",
-          "details": "Scenarios reportedly cover customer credential and OTP breaches and attacks on IMPS and RTGS, developed with CERT-In and finance ministry officials. Government told Parliament RBI-regulated entities reported 384 cyber incidents this year with losses of Rs 419 crore.",
-          "image": "https://optimindia.com/wp-content/uploads/2026/12/rbi-digital-payment-rules-failed-upi-refund-100-rupees-per-day-internal.jpg",
+          "title": "CERT-In flags patient-report and cross-account flaws in CrelioHealth, KFinKart",
           "severity": "High",
-          "summary": "Reuters reported Dec 30 that RBI issued a confidential advisory asking banks to simulate more than two dozen cyberattack and fraud scenarios and submit results within 10 days of completing the tests.",
-          "title": "RBI asks banks to simulate 24+ cyberattack scenarios, report in 10 days",
-          "url": "https://www.businessworld.in/article/rbi-mandates-cyberattack-stress-tests-for-banks-amid-rising-ai-threats-640658"
+          "summary": "CERT-In published High-severity notes on Dec 30 for CrelioHealth LIMS, which may expose patient lab reports without sign-in, and KFinKart, where a signed-in user could see another user's information.",
+          "details": "CrelioHealth LIMS before 20.5.0 is affected (CIVN-2026-0638); KFinKart 4.5.174 carries the access-control gap (CIVN-2026-0637), fixed in 4.5.182 or later. Neither note confirms data was actually taken.",
+          "action": "Labs on CrelioHealth: move to LIMS 20.5.0 or later. KFinKart users: update to 4.5.182 or later through official channels.",
+          "url": "https://trackfuture.ai/article/cert-in-flags-high-severity-flaws-in-kfinkart-and-creliohealth-lims?layout=outline",
+          "image": "https://trackfuture.ai/img/articles/hero/certinflagshighseverityf.jpg?w=1200&q=85&fm=jpg"
         }
-      ],
-      "title": "India"
+      ]
     }
-  ],
-  "subtitle": "Thursday, December 31 - Here's what's worth your attention today.",
-  "title": "Morning Cybersecurity Digest"
+  ]
 }

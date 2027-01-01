@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-31",
-  "count": 91,
+  "updated": "2027-01-01",
+  "count": 92,
   "items": [
+    {
+      "date": "2027-01-01",
+      "topic": "Social engineering & physical security",
+      "title": "Adversary-in-the-middle (AiTM) phishing",
+      "what": "a reverse-proxy phish site relays the real login (including MFA prompts) in real time and steals the resulting session cookie, so password + TOTP/push MFA pass and the attacker replays the authenticated session - phishing-resistant FIDO2/passkeys are origin-bound and break the relay, while token binding/protection, Conditional Access device compliance, short session lifetimes and CAE revocation shrink replay value;",
+      "takeaway": "in identity reviews test whether a stolen session cookie alone works from a new device/IP, and push clients from push/TOTP to device-bound passkeys for privileged users"
+    },
     {
       "date": "2026-12-31",
       "topic": "Network security & pivoting",

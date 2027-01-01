@@ -1,0 +1,103 @@
+{
+  "date": "2027-01-01",
+  "title": "Morning Cybersecurity Digest",
+  "subtitle": "Friday, January 1 — Here's what's worth your attention today.",
+  "sections": [
+    {
+      "title": "Act on Today",
+      "items": [
+        {
+          "title": "CISA adds exploited HaloPSA flaw to KEV, due Jan 3",
+          "severity": "Critical",
+          "summary": "CISA added CVE-2026-160777, the Halo2Shell authentication bypass in HaloPSA, to its Known Exploited Vulnerabilities catalog on Dec 31 with a Jan 3 federal deadline and forensic triage required.",
+          "details": "CVSS 9.8 (v3.1). An unauthenticated request to /api/Tickets treated as a trusted Slack import can run attacker SQL as the HaloPSA database login, create an admin API application and reset admin passwords. Fixed in 2.250.115 (stable) and 2.264.9 (beta); hosted instances are patched, self-hosted ones are the exposure.",
+          "action": "Upgrade self-hosted HaloPSA now, preserve IIS logs first, and audit password resets and config changes back to Nov 1 - patching does not remove an intruder already in.",
+          "url": "https://thebreach.news/posts/halo-service-solutions-halopsa-cve-2026-160777-kev",
+          "image": "https://thebreach.news/og/halo-service-solutions-halopsa-cve-2026-160777-kev.png"
+        },
+        {
+          "title": "Four exploited flaws hit their KEV deadline today: Nu Validator, CAREL, GLPI",
+          "severity": "Critical",
+          "summary": "Jan 1 is the federal patch deadline for four actively exploited flaws CISA listed this week, led by CVE-2026-161211 (CVSS 9.8) in the Nu HTML Checker, the flaw used to breach W3C.",
+          "details": "The batch also covers CVE-2026-149358 (CVSS 9.3, predictable credentials in CAREL boss supervisors) and two GLPI flaws, CVE-2026-52728 and CVE-2020-15175. Nu Validator is fixed in 26.12.22.",
+          "action": "If you run a self-hosted Nu checker, CAREL boss supervisor or GLPI, patch today and check for prior compromise - all four are confirmed exploited, not theoretical.",
+          "url": "https://dfirwire.com/articles/federal-patch-deadlines-loom-as-seven-exploited-bugs-hit-kev-list",
+          "image": "https://dfirwire.com/og.png?t=Seven+Exploited+Bugs+Hit+CISA+KEV%3A+Federal+Patch+Deadlines+Loom&k=Incident+Response&l=en&v=1lbxffi"
+        },
+        {
+          "title": "Citrix NetScaler flaw mass-exploited: 94 sessions taken without login",
+          "severity": "Critical",
+          "summary": "SOCRadar reports an operator scanned 9,337 NetScaler endpoints on Dec 24 for CVE-2026-19490 (CVSS 9.3) and obtained valid session cookies from 94 of them within seconds.",
+          "details": "The SAML authentication bypass was patched by Citrix in August and has been in CISA KEV since September, yet 98 endpoints still tested vulnerable. The operator's results were left publicly reachable, so unpatched gateways may be on a leaked list.",
+          "action": "Confirm NetScaler ADC/Gateway is on a fixed build, terminate all active sessions after upgrading, and check logs for sessions created without a login.",
+          "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYXEdywW0acKlyCGyiV7fuvLm3tPOBeQ5Qbs6iMzCRHE3Hfa008lspnDIXdzIvYsKV1jHSabL3Fdo5Dn-CNGTGvMNX22ea0Gn8RXgKgPp7KrotH121r-oblCHHbJOdU9H4pOWxHMPzGAEJ5pCVWXObJTZFC2t87uhHmqiBI1v7K64WpDP0epZipHQt-Kd9/s1600/citrix-breach.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Breaches & Ransomware",
+      "items": [
+        {
+          "title": "Singapore healthcare under attack, ransom demands received",
+          "severity": "High",
+          "summary": "Singapore's health minister said on Dec 31 that the healthcare sector is a key target in a wave of cyberattacks, with ransom demands received and some personal information compromised.",
+          "details": "Core operating and data systems are reported intact; attacks so far hit internet-facing systems. Recent cases include NHG Health (about 1.1 million people), Mount Alvernia Hospital (about 12,300 patients) and Action for AIDS Singapore, which disclosed a ransom demand on Dec 29. Affected partners reportedly refused to pay.",
+          "action": "Healthcare clients: treat internet-facing patient systems as the attack surface, patch urgently, and warn patients about scam messages using leaked personal data.",
+          "url": "https://www.channelnewsasia.com/singapore/cyber-attack-incidents-ong-ye-kung-healthcare-6744271",
+          "image": "https://dam.mediacorp.sg/image/upload/s--9qs4g2Pv--/c_crop,h_720,w_1280,x_0,y_0/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/11/03/1793681533-image.jpg?itok=Jta1QkBh"
+        },
+        {
+          "title": "Blackledger claims Rogers breach, 4 million records (unverified)",
+          "severity": "High",
+          "summary": "Ransomware group Blackledger listed Canadian telecom Rogers on its leak site on Jan 1, claiming 20.90 GB and 4 million customer and employee records. Rogers has not confirmed it.",
+          "details": "The group claims names, emails, phone numbers, account and subscription data, device identifiers and authentication/session data, with the breach dated Dec 20. Trackers note Blackledger is an emerging group and the claim is unverified; it also claimed CEVA Logistics the same day.",
+          "action": "Treat as an unverified claim for now; Rogers customers should watch for phishing using account details and rotate reused passwords if the claim firms up.",
+          "url": "https://qpulse.quasarcybertech.com/news/12205/blackledger-ransomware-group-claims-breach-of-rogers",
+          "image": "https://qpulse.quasarcybertech.com/news/12205/blackledger-ransomware-group-claims-breach-of-rogers/opengraph-image?b69aa69f5fd8eccf"
+        },
+        {
+          "title": "Apache Software Foundation breached via public Syncope demo",
+          "severity": "High",
+          "summary": "The Apache Software Foundation confirmed an intruder reached internal systems, backups and stored credentials through a public Apache Syncope demo instance.",
+          "details": "The demo handed out admin credentials, and a default-bundled connector (CVE-2026-149407, CVSS 7.2) let an admin run server commands. ASF identified the access on Dec 8, took the demo offline and replaced exposed credentials; it does not believe project source code or releases were affected.",
+          "action": "Syncope users: upgrade to 4.1.5 or 4.2.0 and remove any leftover ConnId CMD connector JAR. Everyone: never expose demo instances with admin credentials to the internet.",
+          "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbc4NoscVtF67lvndXEJp3Zn7msKO-1d3Kw4KZPxcLa5iVbPjt1i4lFkZ89HKeail8PkKIEMYonqyH-sluAxTffhs1iCg7saUQr4upebdF-6liJKjXY_MlJb1uCSbvgMUph0FS6op6sXeNpKCUMXQC1EKxNIyJvSiLb3tsmiEIGCQBmc9PyosE7OAZCP4/s1600/apache-hacked.jpg"
+        }
+      ]
+    },
+    {
+      "title": "India",
+      "items": [
+        {
+          "title": "DCB Bank discloses cybersecurity incident, accounts unaffected",
+          "severity": "High",
+          "summary": "DCB Bank told the stock exchanges on Dec 31 it detected a cybersecurity incident and began precautionary and remedial measures, with no financial impact on customer accounts.",
+          "details": "Digital banking and payment services remain functional and a detailed assessment is under way; the bank did not disclose the nature or extent of the incident. It is the latest in a December run of Indian bank disclosures. ICICI Bank's same-day outage was separately clarified as an internal technical issue, not a cyberattack.",
+          "action": "Banking clients: expect regulator questions on detection and disclosure timelines; DCB customers need no action per the filing, but should watch statements.",
+          "url": "https://www.thehindubusinessline.com/money-and-banking/dcb-bank-detects-cybersecurity-incident-says-no-financial-impact-on-customers/article71877373.ece",
+          "image": "https://bl-i.thgim.com/public/news/3nsh9a/article70912603.ece/alternates/LANDSCAPE_1200/DCB_BANK_9.jpg"
+        },
+        {
+          "title": "Subex reports suspected unauthorised data transfers, CERT-In notified",
+          "severity": "High",
+          "summary": "Bengaluru telecom software firm Subex disclosed on Dec 31 suspected unauthorised data transfers involving certain employee systems, first flagged to it on Dec 27.",
+          "details": "Subex isolated potentially affected systems, temporarily restricted remote access to customer environments, engaged independent specialists and reported the matter to CERT-In. Preliminary assessment found no material operational or financial impact; what data, if any, was involved is still being verified.",
+          "action": "Telecom vendor-risk teams: ask Subex-facing contacts whether your environment's remote access was in scope and what credentials should rotate.",
+          "url": "https://kalkinemedia.com/in/news/announcements/subex-limited-nsesubexltd-reports-suspected-data-breach-prompting-security-measures-and-cert-in-notification",
+          "image": "https://kalkinemedia.com/storage/uploads/original/shutterstock_573121573_07_03_2026_00_17_53_851146.jpg"
+        },
+        {
+          "title": "CERT-In flags patient-report and cross-account flaws in CrelioHealth, KFinKart",
+          "severity": "High",
+          "summary": "CERT-In published High-severity notes on Dec 30 for CrelioHealth LIMS, which may expose patient lab reports without sign-in, and KFinKart, where a signed-in user could see another user's information.",
+          "details": "CrelioHealth LIMS before 20.5.0 is affected (CIVN-2026-0638); KFinKart 4.5.174 carries the access-control gap (CIVN-2026-0637), fixed in 4.5.182 or later. Neither note confirms data was actually taken.",
+          "action": "Labs on CrelioHealth: move to LIMS 20.5.0 or later. KFinKart users: update to 4.5.182 or later through official channels.",
+          "url": "https://trackfuture.ai/article/cert-in-flags-high-severity-flaws-in-kfinkart-and-creliohealth-lims?layout=outline",
+          "image": "https://trackfuture.ai/img/articles/hero/certinflagshighseverityf.jpg?w=1200&q=85&fm=jpg"
+        }
+      ]
+    }
+  ]
+}
