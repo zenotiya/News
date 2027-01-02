@@ -1,55 +1,55 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "items": [
     {
-      "cvss": 10.0,
-      "id": "CVE-2026-107101",
-      "plain": "Trellix HX Console: attackers can reach protected security-console information without signing in - apply the Trellix hotfixes now.",
-      "product": "Trellix HX Console",
+      "id": "CVE-2026-156884",
+      "summary": "Pexip Infinity before 41.3, plus 42.0 and 42.1, has improper input validation allowing a remote attacker to trigger an abort or execute code as an unprivileged user on a Conferencing Node. Fixed in 41.3 and 42.2.",
+      "cvss": 9.8,
       "severity": "Critical",
-      "summary": "Authentication bypass via host header injection in Trellix HX Console 10.0.5 and all prior versions lets an attacker reach protected information. CISA added it to the Known Exploited Vulnerabilities catalog on 30 December 2026, with federal remediation due 2 January 2027.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
-      "versions": "10.0.5 and prior"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156884",
+      "plain": "Pexip Infinity video systems can be crashed or taken over remotely without a login - upgrade to the fixed release now.",
+      "product": "Pexip Infinity",
+      "versions": "before 41.3 · 42.0 · 42.1"
     },
     {
+      "id": "CVE-2026-163905",
+      "summary": "NocoBase before 2.2.59 has incorrect authorization in the @nocobase/database Repository, letting authenticated users access unauthorized collections via a targetCollection or values.__collection override. Fixed in 2.2.59.",
       "cvss": 9.8,
-      "id": "CVE-2026-13403",
-      "plain": "Trellix HX Console: attackers can run commands on the security console without an account - update its Security Content now.",
-      "product": "Trellix HX Console",
       "severity": "Critical",
-      "summary": "An unauthenticated server-side request forgery in the PDF generation endpoint of Trellix HX Console 10.0.5 and all prior versions lets a remote attacker execute arbitrary commands. CISA added it to the Known Exploited Vulnerabilities catalog on 30 December 2026, with federal remediation due 2 January 2027.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
-      "versions": "10.0.5 and prior"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163905",
+      "plain": "NocoBase internal apps can let an ordinary signed-in user reach data and roles they should not - update to 2.2.59 or later.",
+      "product": "NocoBase",
+      "versions": "before 2.2.59"
     },
     {
+      "id": "CVE-2026-163740",
+      "summary": "Dolibarr ERP CRM 8.0.0 through 24.0.4 allows unauthenticated login with an empty password via LDAP where the directory accepts an unauthenticated bind. A fix rejecting empty passwords was merged Dec 29; no fixed release was named in the record.",
       "cvss": 9.8,
-      "id": "CVE-2026-160777",
-      "plain": "HaloPSA: attackers can break into the helpdesk system without a login - upgrade self-hosted servers now.",
-      "product": "HaloPSA",
       "severity": "Critical",
-      "summary": "HaloPSA before 2.250.115, and beta builds before 2.264.9, treat an anonymous request setting the Slack import flags as a trusted import, bypassing authentication in the /api/Tickets endpoint. CISA added it to the Known Exploited Vulnerabilities catalog on 31 December 2026.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
-      "versions": "before 2.250.115 · beta before 2.264.9"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163740",
+      "plain": "Dolibarr business systems using company-directory login may let anyone sign in as another user - apply the fix or switch login mode.",
+      "product": "Dolibarr ERP CRM",
+      "versions": "8.0.0–24.0.4"
     },
     {
+      "id": "CVE-2026-156503",
+      "summary": "TranslatePress up to and including 3.4.3 exposes password reset links to unauthenticated visitors via trp-ajax.php, enabling takeover of any account including administrators. Fixed in 3.4.4, with 3.4.5 current.",
       "cvss": 9.8,
-      "id": "CVE-2026-94182",
-      "plain": "PaperCut NG/MF: attackers can get into the print management server without proper login - upgrade to the latest release now.",
-      "product": "PaperCut NG/MF",
       "severity": "Critical",
-      "summary": "A weak authentication vulnerability in the XML-RPC system of PaperCut NG/MF affects versions before 25.0.14 and 26.0.0 up to before 26.0.7. CISA added it to the Known Exploited Vulnerabilities catalog on 30 December 2026, with federal remediation due 2 January 2027.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
-      "versions": "before 25.0.14 · 26.0.0–before 26.0.7"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156503",
+      "plain": "WordPress sites with TranslatePress can have any account, including the admin, taken over by a stranger - update the plugin today.",
+      "product": "TranslatePress - Translate Multilingual sites with AI Translation",
+      "versions": "up to 3.4.3"
     },
     {
+      "id": "CVE-2026-163973",
+      "summary": "Data-Analysis-Agent before 1.7.2 allows unauthenticated remote code execution by launching stdio MCP servers via POST /api/mcp/servers without credentials. Fixed in 1.7.2.",
       "cvss": 9.8,
-      "id": "CVE-2026-152654",
-      "plain": "SonicWall SMA 1000 Series: attackers can change remote-access appliance settings without signing in - upgrade the firmware now.",
-      "product": "SonicWall SMA 1000 Series",
       "severity": "Critical",
-      "summary": "An authentication bypass in the management console REST API of SonicWall SMA 1000 Series appliances on 12.4.x firmware (12.4.3-03670 and older) can expose and change device configuration. CISA added it to the Known Exploited Vulnerabilities catalog on 28 December 2026.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
-      "versions": "12.4.3-03670 and older 12.4.x"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163973",
+      "plain": "Self-hosted Data-Analysis-Agent installs can be taken over by anyone who can reach them - update to 1.7.2 or later.",
+      "product": "Data-Analysis-Agent",
+      "versions": "before 1.7.2"
     }
   ]
 }

@@ -1,40 +1,40 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "items": [
     {
-      "image": "https://spacexsi.com/images/news-covers/cards/grok-5.png",
       "name": "Grok 5 (beta)",
-      "plain": "A top-end AI assistant for coding and engineering work that businesses can use to get complex technical tasks done faster.",
-      "summary": "SpaceX Super Intelligence launched Grok 5 in beta on 31 December 2026 as its new frontier model for coding, engineering and knowledge work. Access is limited to closed-beta and Ultra users and selected enterprise teams, with no general release date announced.",
-      "url": "https://spacexsi.com/news/grok-5"
+      "summary": "SpaceX Super Intelligence launched Grok 5 in beta on Dec 31, a 1.8-trillion-parameter looped transformer trained on 100 trillion tokens and positioned for coding, engineering and knowledge work. Beta access expanded from 1,000 to 10,000 users on Jan 1.",
+      "plain": "A new frontier assistant for coding and engineering work that clients may soon ask about as an alternative to the current leading models.",
+      "url": "https://economictimes.indiatimes.com/tech/technology/spacexsi-launches-grok-5-in-beta-says-it-beats-rival-models-on-spacex-and-tesla-engineering-tests/articleshow/137215267.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-943550,resizemode-75,msid-137215267/tech/technology/spacexsi-launches-grok-5-in-beta-says-it-beats-rival-models-on-spacex-and-tesla-engineering-tests.jpg"
     },
     {
-      "image": "https://river.ai/assets/river-1-base-og.jpg?v=4",
       "name": "River-1-Base",
-      "plain": "A downloadable foundation model companies can adapt on their own data instead of depending entirely on a closed AI provider.",
-      "summary": "River AI released the open weights of River-1-Base on 31 December 2026, a 2.66-trillion-parameter base model with 52.8 billion parameters active per token and a native 1-million-token context. It is a raw pretrained checkpoint, not a chat model, so teams must post-train it before use.",
-      "url": "https://river.ai/river-1-base"
+      "summary": "River AI released River-1-Base on Dec 31, an open-weight 2.66-trillion-parameter base model with 52.8B active parameters per token and a 1M-token context, weights on Hugging Face. It is a fine-tuning starting point, not a chatbot.",
+      "plain": "A downloadable large model businesses can adapt on their own infrastructure instead of renting a hosted service, if they have the hardware and skills.",
+      "url": "https://mainframetimes.com/river-ai-releases-open-weight-river-1-base-model-with-2-66-trillion-parameters/",
+      "image": "https://mainframetimes.com/content/images/size/w1200/2027/01/mft-17181.jpg"
     },
     {
-      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Agnes-AI/Agnes-3.1-Pro.png",
-      "name": "Agnes 3.1 Pro and Flash",
-      "plain": "Open AI models that can work with documents, images and video, giving businesses a self-hosted option for agent-style work.",
-      "summary": "Agnes AI published Agnes 3.1 Pro and Agnes 3.1 Flash as open weights on 31 December 2026, two multimodal models taking text, images and video with native tool calling. Flash is Apache 2.0 licensed, while Pro carries extra licence conditions for hosted services.",
-      "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro"
+      "name": "Arcee Neo-Flash-Base and Neo-Lite-Base",
+      "summary": "Arcee AI released two open-weight base models on Jan 1 under OpenMDW-1.1: Neo-Flash-Base (426B parameters, looped mixture-of-experts) and Neo-Lite-Base (206B, trained on 65 trillion tokens). Both are pre-training checkpoints for fine-tuning, with post-trained versions promised.",
+      "plain": "Open models a company can fine-tune for its own coding or internal tasks while keeping control of the deployment.",
+      "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+      "image": "https://cdn.sanity.io/images/qmhg7q8j/prod/2e11b88f2296864cdfe8abef28a5cd8376f0c8f2-2400x1080.png?rect=172,0,2057,1080&w=1200&h=630&q=80&auto=format"
     },
     {
-      "image": "https://img.alicdn.com/imgextra/i4/O1CN01OXv3EM1FN8t9W4P79_!!6000000000474-2-tps-80-80.png",
-      "name": "Qwen-Image-3.5",
-      "plain": "An image tool for marketing and design teams that can revise the same creative repeatedly without it falling apart.",
-      "summary": "Alibaba released Qwen-Image-3.5 on 30 December 2026 as a hosted API model that unifies image generation and multi-round editing, claiming consistency across more than 100 edits. It supports up to 10 reference images and native transparent output, with no open weights.",
-      "url": "https://qwen.ai/blog?id=qwen-image-3.5"
+      "name": "Apodex Flash 1.0",
+      "summary": "Apodex announced Flash 1.0 on Jan 1, a 200B-parameter mixture-of-experts foundation model trained from scratch for scientific discovery and available through its API. It helps scientists review literature, test hypotheses, write code, analyse data and verify findings.",
+      "plain": "A specialist research assistant for science teams that need help checking literature, data and findings faster.",
+      "url": "https://www.prnewswire.com/news-releases/introducing-apodex-flash-1-0--the-first-foundation-model-of-2027--born-in-silicon-valley-and-built-for-scientific-discovery-302977212.html",
+      "image": "https://mmx.prnewswire.com/media/MS2059829/Apodex-vertical.jpg?id=OA3147746&p=facebook"
     },
     {
-      "image": "https://opengraph.githubassets.com/3c58c18c9053aa7f0a63a54c41af006197554b26d6857e2e6bfac0bb7f295722/OpenBMB/MiniCPM-o",
-      "name": "MiniCPM-o 5.5",
-      "plain": "A downloadable AI that can hold a live voice and video conversation while doing tasks, useful for support and hands-free work.",
-      "summary": "OpenBMB open-sourced MiniCPM-o 5.5 on 29 December 2026 under Apache 2.0, a 35B-A3B full-duplex omni-modal agent model that can listen, watch and speak while thinking and calling tools. The weights, blog and deployment guides are now public.",
-      "url": "https://github.com/OpenBMB/MiniCPM-o"
+      "name": "Agnes 3.1 Flash",
+      "summary": "Agnes AI published Agnes 3.1 Flash on Hugging Face on Dec 31 under Apache 2.0, a multimodal mixture-of-experts model of about 42B parameters accepting text, image and video input. It is self-hostable rather than hosted-only.",
+      "plain": "A downloadable model that can read documents, images and video, useful where a business wants that capability under its own control.",
+      "url": "https://technewslist.com/en/article/agnes-ai-agnes-3-1-flash-open-weight-model-2027-01-01-night",
+      "image": "https://technewslist.com/storage/v1/object/public/media/api/1798824644542-gl598c-agnes-ai-agnes-3-1-flash-open-weight-model-2027-01-01-night-cover-8e9c2d82a3.webp"
     }
   ]
 }
