@@ -1,0 +1,103 @@
+{
+  "date": "2027-01-02",
+  "title": "Morning Cybersecurity Digest",
+  "subtitle": "Saturday, January 2 — Here's what's worth your attention today.",
+  "sections": [
+    {
+      "title": "Act on Today",
+      "items": [
+        {
+          "title": "Six exploited Trellix, PaperCut and vCenter flaws hit KEV deadline today",
+          "severity": "Critical",
+          "summary": "Jan 2 is the federal deadline for six actively exploited flaws CISA added Dec 30: three in Trellix HX Console, two in PaperCut NG/MF and one in VMware vCenter.",
+          "details": "Trellix: CVE-2026-107101 and CVE-2026-107105 (auth bypass) and CVE-2026-13403 (SSRF, CVSS 10). PaperCut: CVE-2026-94182 (weak auth, 9.8) and CVE-2026-160619 (deserialization, 9.8). vCenter: CVE-2026-149566 (command injection, 7.2). Two more PaperCut flaws are due Jan 13.",
+          "action": "Patch or pull these off the internet today, then hunt for prior compromise - KEV listing means exploitation is confirmed, not theoretical.",
+          "url": "https://strictlyfactual.com/news/cisa-adds-eight-vmware-trellix-and-papercut-flaws-to-kev/",
+          "image": "https://strictlyfactual.com/images/news/primary-source-verification.jpg"
+        },
+        {
+          "title": "Fake wallet MCP tools on PyPI start stealing after two-day delay",
+          "severity": "Critical",
+          "summary": "Fifteen fake crypto-wallet MCP servers published to PyPI Dec 30-31 steal wallet files, SSH keys and cloud credentials; eleven wait two days after first start, so theft could begin from Jan 1-2.",
+          "details": "Names borrow MetaMask, Phantom, OKX, Rabby, Coinbase and Trust Wallet. SafeDep saw data from 102 machines, 101 of them analysis systems and none a developer's as of Dec 31, but warned the count can grow. PyPI removed four and quarantined eleven; that does not clean installed copies.",
+          "action": "Search Python envs, lockfiles and MCP configs for the package names; if found, treat the machine as compromised, move funds from a clean device and rotate keys and tokens.",
+          "url": "https://www.llm-hacking.com/hacks/fake-wallet-mcp-servers-pypi-stealer.md/",
+          "image": "https://www.llm-hacking.com/og-default.png"
+        },
+        {
+          "title": "UniFi OS login bypass CVE-2026-162357 patched, no exploitation yet",
+          "severity": "High",
+          "summary": "Ubiquiti patched ten UniFi OS flaws on Dec 30, led by CVE-2026-162357 (CVSS 9.0), a session-isolation flaw that can let a network attacker bypass login under certain conditions.",
+          "details": "Two sibling flaws score 9.6 and need a low-privilege account. Fixed in UniFi OS 6.1.13 for most consoles/gateways, 5.2.18 for Express 7, 4.0.28 for Express and 6.0.27 for UniFi OS Server. No exploitation or public PoC reported as of Dec 31.",
+          "action": "Update UniFi OS itself (not just the Network app) and keep management interfaces off the internet and untrusted VLANs.",
+          "url": "https://securityreview.com/news/ubiquiti-fixes-critical-login-bypass-and-nine-other-unifi-os-flaws",
+          "image": "https://securityreview.com/media/features/art_971603de52d723eb-1-hero.webp"
+        }
+      ]
+    },
+    {
+      "title": "Breaches & Ransomware",
+      "items": [
+        {
+          "title": "Virginia declares cyber emergency, activates National Guard",
+          "severity": "High",
+          "summary": "Governor Spanberger signed Executive Order 27 on Dec 31 declaring a 45-day state of emergency over escalating cyberattacks, authorising up to $12 million and activating the National Guard.",
+          "details": "Christmas attacks hit Social Services systems CommonHelp and Virginia Case Management, plus Brandt Information Services hosting Go Outdoors Virginia. An earlier .NET attack hit eight systems across four agencies and a vendor. Virginia is at least the fifth state to declare such an emergency in December.",
+          "action": "For public-sector clients: assume holiday-period targeting, centralise incident reporting and pre-authorise emergency procurement and IR retainers.",
+          "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+          "image": "https://aifrontierpost.com/articles/virginia-ai-cyberattack-emergency-national-guard-dec31/cover.webp"
+        },
+        {
+          "title": "Whitearmor claims Stryker breach, $15M demand (unverified)",
+          "severity": "High",
+          "summary": "Ransomware group Whitearmor listed medical-tech firm Stryker on Jan 1, claiming 19 GB taken in a Dec 31 attack and demanding $15 million in BTC by Jan 20. Stryker has not confirmed.",
+          "details": "The claim cites 62,864 SmartMedic ICU device records, audit records, Supabase databases and hardcoded credentials in storefront JS. Trackers flag a possible duplicate listing; treat as an attacker claim, not a confirmed breach.",
+          "action": "Healthcare clients on Stryker platforms: watch for a vendor disclosure, and check your own estate for hardcoded keys in public JS - the exact exposure claimed here.",
+          "url": "https://qpulse.quasarcybertech.com/news/12219/whitearmor-ransomware-group-claims-data-theft-from-medical-technology-firm-stryker",
+          "image": "https://qpulse.quasarcybertech.com/news/12219/whitearmor-ransomware-group-claims-data-theft-from-medical-technology-firm-stryker/opengraph-image?b69aa69f5fd8eccf"
+        },
+        {
+          "title": "Chemist Warehouse confirms breach of about 4,300 customers",
+          "severity": "Medium",
+          "summary": "The Australia/NZ pharmacy chain confirmed on Jan 1 that personal details of about 4,300 customers were illegally accessed, and took its website offline until further notice.",
+          "details": "The dataset was an extract of potentially fraudulent declined online payment attempts, including last-four card digits and expiry dates; no full card numbers or health information, per the company. It was hidden for several weeks before being shut down Dec 29.",
+          "action": "Lesson for retail clients: fraud-screening and payment-log extracts are sensitive stores too - inventory, minimise and monitor them like the main customer database.",
+          "url": "https://www.odt.co.nz/news/national/personal-details-accessed-in-chemist-warehouse-hack-fr6rq7wy",
+          "image": "https://images.odt.co.nz/view/acePublic/alias/contentid/1w5dhk2a7e2l4n5kdr0/0/chemweharou-jpg.jpeg?f=3%3A2"
+        }
+      ]
+    },
+    {
+      "title": "India",
+      "items": [
+        {
+          "title": "TJSB Sahakari Bank suspends digital services after cyber incident",
+          "severity": "High",
+          "summary": "Thane-based TJSB Sahakari Bank suspended NEFT, RTGS, internet and mobile banking on Jan 1 after an attempted attack, saying there was no loss to the bank or customers.",
+          "details": "Branches stay open; services resume after a full security review. At least ten banks reported incidents or suspicious activity in December, and a former RBI central board director has urged all co-operative banks to pause digital banking pending control re-validation.",
+          "action": "For BFSI assessments: co-operative banks are the soft target this month - prioritise digital-channel controls, API auth and incident-response readiness there.",
+          "url": "https://www.thehindubusinessline.com/money-and-banking/cyber-attacks-co-op-banks-advised-to-suspend-digital-banking-services-pending-security-review/article71879219.ece",
+          "image": "https://bl-i.thgim.com/public/incoming/g9831w/article71879254.ece/alternates/LANDSCAPE_1200/2026-12-21T181344Z_273372000_RC2B8OA48ZDS_RTRMADP_3_NETHERLANDS-CYBERSECURITY-COURT.JPG"
+        },
+        {
+          "title": "SBI data theft: second arrest, Telegram circulation network traced",
+          "severity": "High",
+          "summary": "Maharashtra Cyber arrested a 20-year-old polytechnic student from Madhya Pradesh on Jan 1, the second arrest in the SBI customer-data theft case, over allegedly receiving and circulating the data via a Telegram group.",
+          "details": "The case covers alleged theft of about 3.75 lakh records between Oct 9-15, 2026, published on a dark-web forum Oct 16. Parliament was told Dec 28 that 4,280 customers were affected, with no material impact on operations. A phone and SIM were seized.",
+          "action": "Keep treating SBI-linked KYC/account data as circulating: watch for targeted phishing and fraudulent loan applications using those documents.",
+          "url": "https://www.rediff.com/news/report/sbi-customer-data-theft-case-polytechnic-student-arrested/20270101.htm",
+          "image": "https://im.rediff.com/1200-630/news/2027/jan/01sbi-data-theft.jpg"
+        },
+        {
+          "title": "Capital Trust loses Rs 93.25 lakh through bank-account API",
+          "severity": "High",
+          "summary": "Listed lender Capital Trust disclosed on Jan 1 that unauthorised transactions through an API linked to its bank account moved about Rs 93.25 lakh to multiple beneficiaries; it found them Dec 29.",
+          "details": "The company says operations and customer funds are unaffected. It isolated systems, moved to freeze beneficiary accounts, and reported to the Cyber Crime Cell, RBI and CERT-In, with an independent investigation started. The bank and API access path are not named.",
+          "action": "Audit every banking/payout API key: scope, IP allowlists, transaction limits, dual approval for new beneficiaries and real-time alerts on unusual transfers.",
+          "url": "https://www.thetechbag.com/blog/capital-trust-93-lakh-bank-api-unauthorised-transfers",
+          "image": "https://www.thetechbag.com/blog/covers/capital-trust-93-lakh-bank-api-unauthorised-transfers.png"
+        }
+      ]
+    }
+  ]
+}

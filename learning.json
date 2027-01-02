@@ -1,7 +1,14 @@
 {
-  "updated": "2027-01-01",
-  "count": 92,
+  "updated": "2027-01-02",
+  "count": 93,
   "items": [
+    {
+      "date": "2027-01-02",
+      "topic": "Hardware & firmware security",
+      "title": "Rowhammer / RowPress in DDR4-DDR5",
+      "what": "repeatedly activating DRAM rows (or holding a row open longer, RowPress) disturbs charge in neighbouring rows until bits flip - Target Row Refresh (TRR) mitigations in DDR4/DDR5 have been bypassed by many-sided hammering patterns that exceed the tracker's row budget, and ECC corrects single-bit errors but not all multi-bit flips in the same word; a single flipped bit in a page-table entry can give an unprivileged process read/write to physical memory (classic PTE hammering), so memory isolation between tenants/processes rests on DRAM physics, not just the MMU;",
+      "takeaway": "on shared/cloud hosts you cannot patch this in software - mitigations are higher refresh rates, ECC + patrol scrubbing, physical isolation for sensitive workloads, and treating co-tenancy on unknown DRAM as a residual risk in cloud assessments"
+    },
     {
       "date": "2027-01-01",
       "topic": "Social engineering & physical security",
